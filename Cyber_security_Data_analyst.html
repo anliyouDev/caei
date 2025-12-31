@@ -1,0 +1,2007 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="utf-8" />
+    <link rel="Icon" href="img/logo-footer_IEC.png">
+    <title>International Elite Consulting </title>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700;900&family=Montserrat:wght@400;700;900&display=swap"
+        rel="stylesheet" />
+
+    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.15.4/css/all.css" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.4.1/font/bootstrap-icons.css" rel="stylesheet" />
+
+    <link href="lib/animate/animate.min.css" rel="stylesheet" />
+    <link href="lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet" />
+
+    <link href="css/bootstrap.min.css" rel="stylesheet" />
+
+    <!-- Google Web Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,400;0,700;0,900;1,400;1,700;1,900&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+
+    <!-- Icon Font Stylesheet -->
+    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.15.4/css/all.css" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.4.1/font/bootstrap-icons.css" rel="stylesheet">
+
+    <!-- Libraries Stylesheet -->
+    <link href="lib/animate/animate.min.css" rel="stylesheet">
+    <link href="lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet">
+
+
+    <!-- Customized Bootstrap Stylesheet -->
+    <link href="css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Template Stylesheet -->
+    <link href="css/style.css" rel="stylesheet">
+
+    <!-- template de contact et catalogue de formation -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css" />
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+        integrity="sha512-..." crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+        integrity="sha512-..." crossorigin="an1onymous" />
+
+
+    <style>
+        body {
+            font-family: 'Lato', sans-serif;
+        }
+
+        .category-buttons a {
+            margin: 5px;
+            cursor: pointer;
+            transition: background-color 0.3s, color 0.3s;
+        }
+
+        .category-buttons a.active,
+        .category-buttons a:hover {
+            background-color: #800000;
+            color: white !important;
+            border-color: #800000 !important;
+        }
+
+        /* Conteneur des cartes pour Flexbox */
+        .row.category-section {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1.5rem;
+            justify-content: flex-start;
+        }
+
+        .category-section .card-wrapper {
+            display: flex;
+            margin-bottom: 1.5rem;
+            height: 100%;
+            flex: 1 1 auto;
+        }
+
+        /* Responsive – largeur des cartes */
+        .category-section .card-wrapper {
+            flex: 0 0 100%;
+            max-width: 100%;
+        }
+
+        @media (min-width: 576px) {
+            .category-section .card-wrapper {
+                flex: 0 0 100%;
+                max-width: 100%;
+            }
+        }
+
+        @media (min-width: 768px) {
+            .category-section .card-wrapper {
+                flex: 0 0 calc(50% - 0.75rem);
+                max-width: calc(50% - 0.75rem);
+            }
+        }
+
+        @media (min-width: 992px) {
+            .category-section .card-wrapper {
+                flex: 0 0 calc(33.333% - 1rem);
+                max-width: calc(33.333% - 1rem);
+            }
+        }
+
+        /* Cartes */
+        .card {
+            display: flex;
+            flex-direction: column;
+            height: 100%;
+            width: 100%;
+            background-color: white;
+            color: #000;
+            border: none;
+            transition: transform 0.2s, background-color 0.3s, color 0.3s;
+        }
+
+        /* Image de la carte */
+        .card-img-top {
+            height: 200px;
+            width: 100%;
+            object-fit: cover;
+            border-top-left-radius: 0.25rem;
+            border-top-right-radius: 0.25rem;
+        }
+
+        /* Corps de la carte (titre + boutons) */
+        .card-body {
+            flex-grow: 1;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        /* Titre */
+        .card-title {
+            color: #000;
+            margin-bottom: 1rem;
+            transition: color 0.3s;
+        }
+
+        /* Groupe de boutons côte à côte */
+        .card-body .btn-group {
+            display: flex;
+            justify-content: space-between;
+            gap: 0.5rem;
+            margin-top: auto;
+        }
+
+        /* Bouton Détails en bleu */
+        .card-body .btn-primary {
+            background-color: #007bff;
+            border-color: #007bff;
+            color: white;
+            padding: 0.375rem 0.75rem;
+            flex: 1;
+            text-align: center;
+            text-decoration: none;
+            border-radius: 0.25rem;
+            transition: background-color 0.3s, border-color 0.3s;
+        }
+
+        .card-body .btn-primary:hover {
+            background-color: #0056b3;
+            border-color: #0056b3;
+            color: white;
+        }
+
+        /* Bouton S'inscrire en vert */
+        .card-body .btn-secondary {
+            background-color: #28a745;
+            border-color: #28a745;
+            color: white;
+            padding: 0.375rem 0.75rem;
+            flex: 1;
+            text-align: center;
+            text-decoration: none;
+            border-radius: 0.25rem;
+            transition: background-color 0.3s, border-color 0.3s;
+        }
+
+        .card-body .btn-secondary:hover {
+            background-color: #218838;
+            border-color: #1e7e34;
+            color: white;
+        }
+
+        /* Hover sur carte */
+        .card:hover {
+            transform: scale(1.03);
+            background-color: white;
+            color: #800000;
+        }
+
+        .card:hover .card-title {
+            color: #800000 !important;
+        }
+
+        .card:hover .btn-primary {
+            background-color: #800000;
+            border-color: #800000;
+            color: white;
+        }
+
+        /* topbar */
+        .topbar {
+            background: linear-gradient(90deg, #0b3a13, #800000);
+        }
+
+        /* Pour que le texte soit bien visible */
+        .topbar a {
+            color: #f8f9fa;
+            text-decoration: none;
+        }
+
+        .topbar a:hover {
+            color: #ffd6d6;
+        }
+
+        /* Petite amélioration des icônes */
+        .topbar i {
+            margin-right: 5px;
+        }
+
+        /* style des contenu details */
+
+        /* Centrer et styliser le titre du modal */
+        #detailsModal .modal-title {
+            text-align: center;
+            font-weight: bold;
+            color: #800000;
+            width: 100%;
+        }
+
+        #detailsModal .modal-dialog {
+            max-width: 600px;
+            width: 95%;
+            margin: auto;
+        }
+
+        #detailsModal .modal-body ul {
+            text-align: left;
+            margin: 0 0 1rem 0;
+            padding-left: 1.2rem;
+            list-style: disc inside;
+        }
+
+        #detailsModal .modal-body strong {
+            display: block;
+            margin-top: 1.2em;
+            margin-bottom: 0.5em;
+            font-size: 1.08em;
+            color: #800000;
+            text-align: left;
+        }
+
+        #detailsModal .modal-body {
+            text-align: center;
+            font-size: 1rem;
+            line-height: 1.6;
+            padding: 2rem;
+        }
+
+        /* Styliser le code */
+        #detailsModal .modal-body strong {
+            color: #111;
+            font-weight: bold;
+        }
+
+        /* Icônes pour durée et date */
+        #detailsModal .fa-clock,
+        #detailsModal .fa-calendar-alt {
+            color: #800000;
+            margin-right: 6px;
+            font-size: 1.1em;
+            vertical-align: middle;
+        }
+
+        #detailsModal .modal-content {
+            padding: 0.5rem 0;
+        }
+
+        /* Bouton Détails stylisé */
+        .btn-details {
+            font-weight: bold;
+            letter-spacing: 1px;
+            background: #fff;
+            color: #fefefe !important;
+            border: 2px solid #800000;
+            transition: background 0.3s, color 0.3s;
+        }
+
+        .btn-details:hover {
+            background: #800000;
+            color: #fff !important;
+        }
+
+        /* style du formulaire */
+
+        /* À placer dans ton fichier CSS ou dans un <style> */
+        .bg-light {
+            background: #f8f9fa !important;
+        }
+
+        .shadow {
+            box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, .10) !important;
+        }
+
+        .rounded {
+            border-radius: 1rem !important;
+        }
+
+        input,
+        select,
+        textarea {
+            background: #fff !important;
+        }
+
+        .form-wrapper {
+            background-color: #f8f9fa;
+            border-radius: 1rem;
+            padding: 2rem;
+            width: 100%;
+            max-width: 700px;
+            box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.1);
+            margin: 0 auto;
+        }
+
+        /* MODALE (POP-UP) GÉNÉRALE */
+        .modal {
+            display: none;
+            position: fixed;
+            z-index: 9999;
+            left: 0;
+            top: 0;
+            width: 100%;
+            height: 100%;
+            overflow: auto;
+            background-color: rgba(0, 0, 0, 0.6);
+
+
+        }
+
+        /* CONTENU DE LA MODALE */
+        .modal-content {
+            background-color: #fff;
+            padding: 30px;
+            padding: 30px;
+            border-radius: 10px;
+            width: 90%;
+            max-width: 500px;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+            font-family: 'Arial', sans-serif;
+        }
+
+        /* TITRE DE LA MODALE */
+        .modal-content h2 {
+            margin-bottom: 20px;
+            text-align: center;
+            color: #800000;
+        }
+
+        /* FORMULAIRE */
+        .modal-content form {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        /* LABELS */
+        .modal-content label {
+            font-weight: bold;
+            color: #333;
+        }
+
+        /* INPUTS */
+        .modal-content input,
+        .modal-content select {
+            padding: 10px;
+            border: 1px solid #ccc;
+            border-radius: 6px;
+            font-size: 14px;
+        }
+
+        /* BOUTON DE SOUMISSION */
+        .modal-content button {
+            background-color: #800000;
+            color: white;
+            border: none;
+            padding: 12px;
+            border-radius: 6px;
+            cursor: pointer;
+            font-weight: bold;
+            transition: background-color 0.3s ease;
+        }
+
+        .modal-content button:hover {
+            background-color: #a00000;
+        }
+
+        /* BOUTON FERMER */
+        .close {
+            color: #aaa;
+            float: right;
+            font-size: 28px;
+            font-weight: bold;
+            margin-top: -20px;
+            cursor: pointer;
+        }
+
+        .close:hover {
+            color: black;
+        }
+
+        /* pour les icones  */
+
+
+
+        .info-header {
+            background: #f8f9fa;
+            border-radius: 8px;
+            padding: 1.5rem;
+            margin-bottom: 2rem;
+        }
+
+        .info-row {
+            margin-bottom: 1rem;
+            text-align: left;
+        }
+
+        .info-row:last-child {
+            margin-bottom: 0;
+        }
+
+        .info-item {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .info-item i {
+            color: #800000;
+            font-size: 1.2em;
+            width: 25px;
+        }
+
+        .info-item strong {
+            margin-right: 0.5rem;
+            color: #333;
+        }
+
+        .section-block {
+            margin-bottom: 2rem;
+        }
+
+        .section-title {
+            display: flex;
+            align-items: center;
+            color: #800000;
+            border-bottom: 2px solid #800000;
+            padding-bottom: 0.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .section-title i {
+            margin-right: 0.5rem;
+            font-size: 1.2em;
+        }
+    </style>
+
+    <!-- autre style -->
+    <style>
+        /* Style pour la modale des détails */
+        .modal-info-header {
+            background-color: #f8f9fa;
+            border-radius: 8px;
+        }
+
+        .info-item {
+            color: #333;
+        }
+
+        .info-item i {
+            color: #800000;
+            width: 24px;
+        }
+
+        .section-block {
+            margin-bottom: 2rem;
+        }
+
+        .section-title {
+            display: flex;
+            align-items: center;
+            color: #800000;
+            border-bottom: 2px solid #800000;
+            padding-bottom: 0.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .section-title i {
+            margin-right: 0.5rem;
+            font-size: 1.2em;
+        }
+
+        .section-block ul {
+            margin-bottom: 0;
+        }
+
+        .section-block li {
+            margin-bottom: 0.5rem;
+            position: relative;
+            padding-left: 1.5rem;
+        }
+
+        .section-block li:before {
+            content: "•";
+            color: #800000;
+            position: absolute;
+            left: 0;
+        }
+
+
+
+        /* Style pour la modale d'inscription */
+        .modal-dialog.modal-dialog-centered {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            max-width: 800px;
+            /* Ajustez selon vos besoins */
+            margin: 1.75rem auto;
+        }
+
+        .modal-content {
+            width: 100%;
+            margin: auto;
+            border-radius: 15px;
+        }
+
+        .modal-body {
+            width: 100%;
+            max-width: 600px;
+            /* Ajustez selon vos besoins */
+            margin: auto;
+            padding: 2rem !important;
+        }
+
+        /* Assurer que le contenu du formulaire est bien centré */
+        .modal-body .w-100 {
+            max-width: 100%;
+            margin: auto;
+        }
+
+        /* Style pour le conteneur du formulaire */
+        .bg-light {
+            border-radius: 10px;
+            padding: 2rem;
+        }
+
+        /* Style responsive */
+        @media (max-width: 768px) {
+            .modal-dialog {
+                margin: 1rem;
+            }
+
+            .modal-body {
+                padding: 1rem !important;
+            }
+        }
+    </style>
+    <!-- couleurs des polices  -->
+
+    <style>
+        /* Texte général en noir */
+        #detailsModal .modal-body {
+            color: #000000;
+            /* Noir */
+            font-family: 'Arial', sans-serif;
+            font-size: 15px;
+        }
+
+        /* Titres en gras et bien visibles */
+        #detailsModal .modal-body strong {
+            color: #000000;
+            font-weight: bold;
+            display: block;
+            margin-top: 15px;
+            font-size: 16px;
+        }
+
+        /* Listes bien espacées */
+        #detailsModal .modal-body ul {
+            padding-left: 20px;
+            color: #000000;
+            margin-bottom: 15px;
+        }
+
+        #detailsModal .modal-body ul li {
+            margin-bottom: 6px;
+        }
+
+        /* Icônes et dates */
+        #detailsModal .modal-body i {
+            color: #000000;
+            margin-right: 6px;
+        }
+
+        /* Centrage du haut */
+        #detailsModal .modal-body div[style*="text-align:center"] {
+            margin-bottom: 15px;
+        }
+
+        /* Paragraphes */
+        #detailsModal .modal-body p {
+            color: #000000;
+        }
+    </style>
+
+
+</head>
+
+<body>
+
+    <!-- Spinner Start -->
+    <div id="spinner"
+        class="show bg-white position-fixed translate-middle w-100 vh-100 top-50 start-50 d-flex align-items-center justify-content-center">
+        <div class="spinner-border text-primary" style="width: 3rem; height: 3rem;" role="status">
+            <span class="sr-only">Loading...</span>
+        </div>
+    </div>
+    <!-- Spinner End -->
+
+    <!-- Topbar Start -->
+    <div class="container-fluid topbar bg-secondary d-none d-xl-block w-100">
+        <div class="container">
+            <div class="row gx-0 align-items-center" style="height: 45px;">
+                <div class="col-lg-6 text-center text-lg-start mb-lg-0">
+                    <div class="d-flex flex-wrap">
+                        <a href="#" class="text-muted me-4"><i class="fas fa-envelope"></i>Contactez-nous</a>
+                        <a href="tel:+216 55 968 927" class="text-muted me-4"><i
+                                class="fas fa-phone-alt text-primary me-2"></i> +216 55 968 927 </a>
+                        <a href="CATALOGUE IEC -2024 IEC.pdf" class="text-muted me-0" target="_blank"><i
+                                class="fas fa-download"></i>Catalogue Des Formations 2024</a>
+                    </div>
+                </div>
+                <div class="col-lg-6 text-center text-lg-end">
+                    <div class="d-flex align-items-center justify-content-end">
+                        <a href="https://www.facebook.com/InternationalEliteConsulting/"
+                            class="btn btn-light btn-sm-square rounded-circle me-3"><i
+                                class="fab fa-facebook-f"></i></a>
+                        <a href="https://x.com/iecconsulting" class="btn btn-light btn-sm-square rounded-circle me-3"><i
+                                class="fab fa-twitter"></i></a>
+                        <a href="https://www.instagram.com/internationaleliteconsulting/?hl=fr"
+                            class="btn btn-light btn-sm-square rounded-circle me-3"><i class="fab fa-instagram"></i></a>
+                        <a href="https://www.linkedin.com/company/international-%C3%A9lite-consulting/?originalSubdomain=tn"
+                            class="btn btn-light btn-sm-square rounded-circle me-3"><i
+                                class="fab fa-linkedin-in"></i></a>
+                        <a href="https://www.youtube.com/channel/UCd79H53vNvVFnfIXey6L8IA"
+                            class="btn btn-light btn-sm-square rounded-circle me-0"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Topbar End -->
+
+    <!-- Navbar & Hero Start -->
+    <div class="container-fluid nav-bar sticky-top px-0 px-lg-4 py-2 py-lg-0">
+        <div class="container">
+            <nav class="navbar navbar-expand-lg navbar-light">
+                <a href="" class="navbar-brand p-0">
+                    <img src="img/LOGO IEC COVE 01.png" alt="Logo" width="150" height="150">
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse">
+                    <span class="fa fa-bars"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarCollapse">
+                    <div class="navbar-nav d-flex align-items-center mx-auto py-0">
+                        <a href="index.html" class="nav-item nav-link">Accueil</a>
+
+                        <!-- liste déroulante de Domaine des Formations -->
+                        <div class="nav-item dropdown">
+                            <a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown">Domaines des
+                                Formations</a>
+                            <div class="dropdown-menu m-0">
+                                <a href="Assistance_des_entreprises.html" class="dropdown-item">assistance des
+                                    entreprises</a>
+                                <a href="Formations_entrepreneuriales.html" class="dropdown-item">Formations
+                                    entrepreneuriales</a>
+                                <a href="formation_technique.html" class="dropdown-item">Formations techniques</a>
+                                <a href="informatique.html" class="dropdown-item">Informatique</a>
+                                <a href="Ingenierie_telecommunications.html" class="dropdown-item">Ingénierie de la
+                                    télécommunications</a>
+                                <a href="Cyber_security_Data_analyst.html" class="dropdown-item">Cyber security & Data
+                                    analyst</a>
+                                <a href="BTP_Génie_civil.html" class="dropdown-item">BTP & Génie civil</a>
+                                <a href="#" class="dropdown-item">Audit, Comptabilité & Finance</a>
+                                <a href="Gestion_des_projets.html" class="dropdown-item">Gestion des projets</a>
+                                <a href="Marchée_publics.html" class="dropdown-item">Marchés publics</a>
+                                <a href="Secretariat_Archive_Bureau_ordre.html" class="dropdown-item">Sécretariat,
+                                    Archives & Bureau d'ordre</a>
+                                <a href="GRH_Leadership_Management_des_organisations.html" class="dropdown-item">GRH,
+                                    Leadership & Management des organisations</a>
+                                <a href="QUALITE_HYGIÈNE_SÉCURITE_ENVIRONNEMENTALE.html" class="dropdown-item">Qualité,
+                                    Hygiène & Sécurité environnementale</a>
+                                <a href="Droit_travail_Securite_Sociale.html" class="dropdown-item">Droit de travail &
+                                    Sécurité sociale</a>
+                                <a href="Digitalisation_administration_publique.html"
+                                    class="dropdown-item">Digitalisation de l'administration publique</a>
+                                <a href="Douanes_Logistique_Transport.html" class="dropdown-item">Douanes, Logistiques &
+                                    Transports</a>
+                                <a href="Marketing_Communication_Distribution.html" class="dropdown-item">Marketing,
+                                    Communication & Distribution</a>
+                            </div>
+                        </div>
+
+                        <!-- liste déroulante de Formations en ligne -->
+                        <div class="nav-item dropdown">
+                            <a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown">Formations en
+                                ligne</a>
+                            <div class="dropdown-menu m-0">
+                                <a href="FORMATIONS_E-LEARNING.html" class="dropdown-item">
+                                    <i class="fas fa-laptop-code me-2"></i> Formations E-learning
+                                </a>
+                                <a href="Reservation_salle_virtuelle.html" class="dropdown-item">
+                                    <i class="fas fa-chalkboard-teacher me-2"></i> Réservation salle virtuelle
+                                </a>
+                                <a href="Abonnement_E-learning.html" class="dropdown-item">
+                                    <i class="fas fa-id-card me-2"></i> Abonnement E-learning
+                                </a>
+                            </div>
+                        </div>
+
+                        <!-- liste déroulante de Normes ISO -->
+                        <div class="nav-item dropdown">
+                            <a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown">Normes ISO</a>
+                            <div class="dropdown-menu m-0">
+                                <a href="Abonnement_E-learning.html" class="dropdown-item">En partenariat avec PECB</a>
+                            </div>
+                        </div>
+
+                        <a href="EXECUTIVE_MBA_INTERNATIONAL.html" class="nav-item nav-link">Exécutive MBA</a>
+                        <a href="FORMATIONS_PERSONNALISEES.html" class="nav-item nav-link">Formations personnalisées</a>
+                    </div>
+                </div>
+            </nav>
+        </div>
+    </div>
+    <!-- Navbar & Hero End -->
+
+
+    <!-- code start -->
+    <div class="container py-5">
+        <h2 class="text-center mb-4">CYBER SECURITY & DATA ANALYST</h2>
+
+
+
+        <div class="row category-section active" data-category="all">
+
+            <!-- Microsoft -->
+            <div class="card-wrapper" data-category-item="Microsoft">
+                <div class="card text-center">
+                    <img src="img/Cyber_security_Data_analyst/C1.jpg" class="card-img-top"
+                        alt="Sécuriser un système Linux" />
+                    <div class="card-body">
+                        <h5 class="card-title">Sécuriser un système Linux</h5>
+                        <div class="btn-group">
+                            <button type="button" class="btn btn-primary btn-sm btn-details" data-bs-toggle="modal"
+                                data-bs-target="#detailsModal" data-title="Sécuriser un système Linux" data-description='
+                                    <div style="text-align:center;">
+                                        <strong>CODE:</strong> IEC-CS01<br>
+                                        <span style="display:inline-block;margin:8px 0;">
+                                            <i class="fas fa-clock"></i> <span style="font-weight:500;">Durée:</span> 01 Semaine
+                                        </span><br>
+                                        <span style="display:inline-block;margin-bottom:8px;">
+                                            <i class="fas fa-calendar-alt"></i> <span style="font-weight:500;">Date:</span> Du 07 au 11 Mars
+                                        </span>
+                                    </div>
+                                    <strong>OBJECTIFS</strong>
+                                    <ul>
+                                        <li> Comprendre les fondamentaux de la sécurité informatique et notamment de la sécurité réseau</li>
+                                        <li> Comprendre comment bâtir une sécurité forte autour de Linux</li>
+                                        <li> Connaître les solutions de sécurisation du système</li>
+                                        <li> Savoir mettre en place la sécurité d’une application Linux</li>
+                                        <li> Être capable de sécuriser les échanges réseaux en environnement hétérogène grâce à Linux</li>
+                                    </ul>
+                                    <strong>CIBLE</strong>
+                                    <ul>
+                                         <li> Administrateurs systèmes et réseaux expérimentés</li>
+                                         <li> Techniciens et administrateurs systèmes et réseaux.</li>
+                                    </ul>
+                                    <strong>SUIVI POST FORMATION:</strong>
+                                    <ul>
+                                        <li>Les services d’IEC ne s’arrêtent pas au moment de la remise du certificat. L&apos;institut met à votre disposition un accompagnement personnalisé continu qui prendra effet à compte de la clôture de la session des formations</li>
+                                    </ul>
+
+                                    <strong>PRE-REQUIS</strong>
+                                    <ul>
+                                        <li>Bonnes connaissances en administration des systèmes et réseaux.</li>
+                                    </ul>
+                                    '>Détails</button>
+                            <button type="button" class="btn btn-secondary btn-sm btn-inscrire" data-bs-toggle="modal"
+                                data-bs-target="#inscriptionModal"
+                                data-title="Sécuriser un système Linux">S'inscrire</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- Modal Détails -->
+            <div class="modal fade" id="detailsModal" tabindex="-1" aria-labelledby="detailsModalLabel"
+                aria-hidden="true">
+                <div class="modal-dialog modal-dialog-centered">
+                    <div class="modal-content">
+                        <div class="modal-header">
+                            <h5 class="modal-title" id="detailsModalLabel">Détails</h5>
+                            <button type="button" class="btn-close" data-bs-dismiss="modal"
+                                aria-label="Fermer"></button>
+                        </div>
+                        <div class="modal-body" id="detailsModalBody"></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Modal S'inscrire -->
+            <div class="modal fade" id="inscriptionModal" tabindex="-1" aria-labelledby="inscriptionModalLabel"
+                aria-hidden="true">
+                <div class="modal-dialog modal-dialog-centered modal-lg">
+                    <div class="modal-content">
+                        <div class="modal-header">
+                            <h5 class="modal-title" id="inscriptionModalLabel">S'inscrire</h5>
+                            <button type="button" class="btn-close" data-bs-dismiss="modal"
+                                aria-label="Fermer"></button>
+                        </div>
+                        <div class="d-flex justify-content-center">
+                            <div class="modal-body p-0">
+                                <div class="w-100 h-100">
+                                    <div class="p-4 shadow-none bg-light ">
+                                        <h5 class="text-uppercase fw-bold mb-4 " style="color:#800000;">
+                                            Formation demandée</h5>
+                                        <form>
+                                            <!-- Sélection séminaire -->
+                                            <div class="mb-3">
+                                                <select class="form-select">
+                                                    <option>Entreprenariat a l'état pure</option>
+                                                </select>
+                                            </div>
+                                            <!-- Type -->
+                                            <div class="mb-3">
+                                                <label class="form-label">Type*</label>
+                                                <div class="d-flex gap-3">
+                                                    <div>
+                                                        <input type="radio" id="civiliteP" name="civilite"
+                                                            value="Presientiel">
+                                                        <label for="civiliteP">Présentiel</label>
+                                                    </div>
+                                                    <div>
+                                                        <input type="radio" id="civiliteL" name="civilite"
+                                                            value="ligne">
+                                                        <label for="civiliteL">En ligne</label>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <!-- Civilité -->
+                                            <div class="mb-3">
+                                                <label class="form-label">Civilité*</label>
+                                                <div class="d-flex gap-3">
+                                                    <div>
+                                                        <input type="radio" id="civiliteM" name="civilite2" value="M">
+                                                        <label for="civiliteM">M.</label>
+                                                    </div>
+                                                    <div>
+                                                        <input type="radio" id="civiliteMme" name="civilite2"
+                                                            value="Mme">
+                                                        <label for="civiliteMme">Mme</label>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <!-- Champs avec icônes -->
+                                            <div class="mb-3 input-group">
+                                                <span class="input-group-text"><i class="fas fa-user"></i></span>
+                                                <input type="text" class="form-control" placeholder="Nom*" required>
+                                            </div>
+                                            <div class="mb-3 input-group">
+                                                <span class="input-group-text"><i class="fas fa-user"></i></span>
+                                                <input type="text" class="form-control" placeholder="Prénom*" required>
+                                            </div>
+                                            <div class="mb-3 input-group">
+                                                <span class="input-group-text"><i class="fas fa-flag"></i></span>
+                                                <select name="pays" class="form-select" required>
+                                                    <option value="">-- Sélectionnez un pays --</option>
+                                                    <option value="">-- Choisir un pays --</option>
+                                                    <option value="Afghanistan">Afghanistan</option>
+                                                    <option value="Afrique du Sud">Afrique du Sud</option>
+                                                    <option value="Albanie">Albanie</option>
+                                                    <option value="Algérie">Algérie</option>
+                                                    <option value="Allemagne">Allemagne</option>
+                                                    <option value="Andorre">Andorre</option>
+                                                    <option value="Angola">Angola</option>
+                                                    <option value="Arabie Saoudite">Arabie Saoudite</option>
+                                                    <option value="Argentine">Argentine</option>
+                                                    <option value="Arménie">Arménie</option>
+                                                    <option value="Australie">Australie</option>
+                                                    <option value="Autriche">Autriche</option>
+                                                    <option value="Azerbaïdjan">Azerbaïdjan</option>
+                                                    <option value="Bahamas">Bahamas</option>
+                                                    <option value="Bahreïn">Bahreïn</option>
+                                                    <option value="Bangladesh">Bangladesh</option>
+                                                    <option value="Belgique">Belgique</option>
+                                                    <option value="Bénin">Bénin</option>
+                                                    <option value="Bhoutan">Bhoutan</option>
+                                                    <option value="Biélorussie">Biélorussie</option>
+                                                    <option value="Bolivie">Bolivie</option>
+                                                    <option value="Bosnie-Herzégovine">Bosnie-Herzégovine</option>
+                                                    <option value="Botswana">Botswana</option>
+                                                    <option value="Brésil">Brésil</option>
+                                                    <option value="Brunei">Brunei</option>
+                                                    <option value="Bulgarie">Bulgarie</option>
+                                                    <option value="Burkina Faso">Burkina Faso</option>
+                                                    <option value="Burundi">Burundi</option>
+                                                    <option value="Cameroun">Cameroun</option>
+                                                    <option value="Canada">Canada</option>
+                                                    <option value="Chili">Chili</option>
+                                                    <option value="Chine">Chine</option>
+                                                    <option value="Chypre">Chypre</option>
+                                                    <option value="Colombie">Colombie</option>
+                                                    <option value="Comores">Comores</option>
+                                                    <option value="Congo">Congo</option>
+                                                    <option value="Corée du Sud">Corée du Sud</option>
+                                                    <option value="Côte d'Ivoire">Côte d'Ivoire</option>
+                                                    <option value="Croatie">Croatie</option>
+                                                    <option value="Danemark">Danemark</option>
+                                                    <option value="Djibouti">Djibouti</option>
+                                                    <option value="Égypte">Égypte</option>
+                                                    <option value="Émirats arabes unis">Émirats arabes unis</option>
+                                                    <option value="Équateur">Équateur</option>
+                                                    <option value="Espagne">Espagne</option>
+                                                    <option value="Estonie">Estonie</option>
+                                                    <option value="États-Unis">États-Unis</option>
+                                                    <option value="Éthiopie">Éthiopie</option>
+                                                    <option value="Finlande">Finlande</option>
+                                                    <option value="France">France</option>
+                                                    <option value="Gabon">Gabon</option>
+                                                    <option value="Gambie">Gambie</option>
+                                                    <option value="Géorgie">Géorgie</option>
+                                                    <option value="Ghana">Ghana</option>
+                                                    <option value="Grèce">Grèce</option>
+                                                    <option value="Guinée">Guinée</option>
+                                                    <option value="Guinée-Bissau">Guinée-Bissau</option>
+                                                    <option value="Guinée équatoriale">Guinée équatoriale</option>
+                                                    <option value="Haïti">Haïti</option>
+                                                    <option value="Hongrie">Hongrie</option>
+                                                    <option value="Inde">Inde</option>
+                                                    <option value="Indonésie">Indonésie</option>
+                                                    <option value="Irak">Irak</option>
+                                                    <option value="Iran">Iran</option>
+                                                    <option value="Irlande">Irlande</option>
+                                                    <option value="Islande">Islande</option>
+                                                    <option value="Israël">Israël</option>
+                                                    <option value="Italie">Italie</option>
+                                                    <option value="Japon">Japon</option>
+                                                    <option value="Jordanie">Jordanie</option>
+                                                    <option value="Kazakhstan">Kazakhstan</option>
+                                                    <option value="Kenya">Kenya</option>
+                                                    <option value="Koweït">Koweït</option>
+                                                    <option value="Lettonie">Lettonie</option>
+                                                    <option value="Liban">Liban</option>
+                                                    <option value="Libye">Libye</option>
+                                                    <option value="Lituanie">Lituanie</option>
+                                                    <option value="Luxembourg">Luxembourg</option>
+                                                    <option value="Madagascar">Madagascar</option>
+                                                    <option value="Malaisie">Malaisie</option>
+                                                    <option value="Mali">Mali</option>
+                                                    <option value="Maroc">Maroc</option>
+                                                    <option value="Maurice">Maurice</option>
+                                                    <option value="Mauritanie">Mauritanie</option>
+                                                    <option value="Mexique">Mexique</option>
+                                                    <option value="Monaco">Monaco</option>
+                                                    <option value="Mongolie">Mongolie</option>
+                                                    <option value="Mozambique">Mozambique</option>
+                                                    <option value="Namibie">Namibie</option>
+                                                    <option value="Népal">Népal</option>
+                                                    <option value="Niger">Niger</option>
+                                                    <option value="Nigéria">Nigéria</option>
+                                                    <option value="Norvège">Norvège</option>
+                                                    <option value="Nouvelle-Zélande">Nouvelle-Zélande</option>
+                                                    <option value="Oman">Oman</option>
+                                                    <option value="Ouzbékistan">Ouzbékistan</option>
+                                                    <option value="Pakistan">Pakistan</option>
+                                                    <option value="Palestine">Palestine</option>
+                                                    <option value="Panama">Panama</option>
+                                                    <option value="Pays-Bas">Pays-Bas</option>
+                                                    <option value="Pérou">Pérou</option>
+                                                    <option value="Philippines">Philippines</option>
+                                                    <option value="Pologne">Pologne</option>
+                                                    <option value="Portugal">Portugal</option>
+                                                    <option value="Qatar">Qatar</option>
+                                                    <option value="République centrafricaine">République centrafricaine
+                                                    </option>
+                                                    <option value="République tchèque">République tchèque</option>
+                                                    <option value="Roumanie">Roumanie</option>
+                                                    <option value="Royaume-Uni">Royaume-Uni</option>
+                                                    <option value="Russie">Russie</option>
+                                                    <option value="Rwanda">Rwanda</option>
+                                                    <option value="Sénégal">Sénégal</option>
+                                                    <option value="Serbie">Serbie</option>
+                                                    <option value="Singapour">Singapour</option>
+                                                    <option value="Slovaquie">Slovaquie</option>
+                                                    <option value="Slovénie">Slovénie</option>
+                                                    <option value="Somalie">Somalie</option>
+                                                    <option value="Soudan">Soudan</option>
+                                                    <option value="Sri Lanka">Sri Lanka</option>
+                                                    <option value="Suède">Suède</option>
+                                                    <option value="Suisse">Suisse</option>
+                                                    <option value="Syrie">Syrie</option>
+                                                    <option value="Tadjikistan">Tadjikistan</option>
+                                                    <option value="Tanzanie">Tanzanie</option>
+                                                    <option value="Tchad">Tchad</option>
+                                                    <option value="Thaïlande">Thaïlande</option>
+                                                    <option value="Tunisie">Tunisie</option>
+                                                    <option value="Turquie">Turquie</option>
+                                                    <option value="Ukraine">Ukraine</option>
+                                                    <option value="Uruguay">Uruguay</option>
+                                                    <option value="Venezuela">Venezuela</option>
+                                                    <option value="Vietnam">Vietnam</option>
+                                                    <option value="Yémen">Yémen</option>
+                                                    <option value="Zambie">Zambie</option>
+                                                    <option value="Zimbabwe">Zimbabwe</option>
+                                                </select>
+                                            </div>
+                                            <div class="mb-3 input-group">
+                                                <span class="input-group-text"><i class="fas fa-phone"></i></span>
+                                                <input type="text" class="form-control" placeholder="N° Téléphone"
+                                                    required>
+                                            </div>
+                                            <div class="mb-3 input-group">
+                                                <span class="input-group-text"><i class="fas fa-envelope"></i></span>
+                                                <input type="email" class="form-control" placeholder="Email*" required>
+                                            </div>
+                                            <div class="mb-3 input-group">
+                                                <span class="input-group-text"><i class="fas fa-briefcase"></i></span>
+                                                <input type="text" class="form-control" placeholder="Poste occupé*"
+                                                    required>
+                                            </div>
+                                            <div class="mb-3 input-group">
+                                                <span class="input-group-text"><i class="fas fa-building"></i></span>
+                                                <input type="text" class="form-control"
+                                                    placeholder="Organisme/Employeur*" required>
+                                            </div>
+                                            <div class="mb-3 input-group">
+                                                <span class="input-group-text"><i
+                                                        class="fas fa-calendar-alt"></i></span>
+                                                <input type="date" class="form-control" required>
+                                            </div>
+                                            <div class="mb-3 input-group">
+                                                <span class="input-group-text"><i
+                                                        class="fas fa-comment-dots"></i></span>
+                                                <textarea class="form-control" rows="3"
+                                                    placeholder="Commentaire"></textarea>
+                                            </div>
+                                            <!-- Captcha factice -->
+                                            <div class="form-check mb-3">
+                                                <input class="form-check-input" type="checkbox" id="notRobot">
+                                                <label class="form-check-label" for="notRobot">
+                                                    <i class="fa-solid fa-robot"
+                                                        style="color:#4CAF50; margin-right: 8px;"></i>
+                                                    Je ne suis pas un robot
+                                                </label>
+                                            </div>
+                                            <!-- Bouton -->
+                                            <div class="text-center">
+                                                <button class="btn btn-secondary px-5" type="submit">S'inscrire</button>
+                                            </div>
+                                        </form>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+
+                    </div>
+                </div>
+            </div>
+
+
+            <div class="card-wrapper" data-category-item="Microsoft">
+                <div class="card text-center">
+                    <img src="img/Cyber_security_Data_analyst/C2.jpeg" width="10" height="10" class="card-img-top"
+                        alt=" Optimiser la performance & la sécurité des réseaux" />
+                    <div class="card-body">
+                        <h5 class="card-title">Optimiser la performance & la sécurité des réseaux</h5>
+                        <!-- ...existing code... -->
+                        <div class="btn-group">
+                            <button type="button" class="btn btn-primary btn-sm btn-details" data-bs-toggle="modal"
+                                data-bs-target="#detailsModal"
+                                data-title="Optimiser la performance & la sécurité des réseaux" data-description="
+                                    <strong>CODE :</strong>   IEC-CS02<br>
+                                    <strong>Durée :</strong> 0 Semaine<br>
+                                    <strong>Date :</strong> Du 14 au 18 Mars<br>
+                                    <strong>OBJECTIFS</strong><br>
+                                    <p>À l'issue de cette formation, vous serez en mesure de :
+                                    <ul>
+                                      <li> Proposer des solutions répondant à de nouveaux besoins du parc informatique</li>
+                                      <li> Participer aux audits de sécurité et à l’analyse de la gestion des risques</li>
+                                      <li> Piloter les indicateurs associés aux performances et à la disponibilité des infrastructures</li>
+                                      <li> Réaliser des reporting sur les résultats de la supervision et l’exploitation</li>
+                                      <li> Proposer des actions correctives et préventives</li>
+                                      <li> Evaluer le niveau de sécurité, la capacité de résilience et détecter les vulnérabilités</li>
+                                      <li> Elaborer des mesures de sécurité informatique</li>
+                                    </ul>
+                                    </p>
+                                    <strong>SUIVI POST FORMATION :</strong>
+                                        <ul>
+                                            <li> Les services d’IEC ne s’arrêtent pas au moment de la remise du certificat. l'institut met à votre disposition un accompagnement personnalisé continu qui prendra effet à compte de la cloture de la session des formations</li>
+                                         </ul>
+                                    <strong>CIBLES</strong>
+                                     
+                                    <strong>PRE-REQUISS</strong>
+                                    
+                                    ">Détails</button>
+                            <button type="button" class="btn btn-secondary btn-sm btn-inscrire" data-bs-toggle="modal"
+                                data-bs-target="#inscriptionModal"
+                                data-title="Optimiser la performance & la sécurité des réseaux">S'inscrire</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card-wrapper" data-category-item="Microsoft">
+                <div class="card text-center">
+                    <img src="img/Cyber_security_Data_analyst/C3.jpg" class="card-img-top"
+                        alt="Investigation Numérique" />
+                    <div class="card-body">
+                        <h5 class="card-title">Investigation Numérique</h5>
+                        <!-- ...existing code... -->
+                        <div class="btn-group">
+                            <button type="button" class="btn btn-primary btn-sm btn-details" data-bs-toggle="modal"
+                                data-bs-target="#detailsModal" data-title="Investigation Numérique" data-description="
+                                        <strong>CODE :</strong> IEC-CS03<br>
+                                        <strong>Durée :</strong> 02 Semaines<br>
+                                        <strong>Date :</strong>Du 04 au 15 Avril<br>
+                                        <strong>OBJECTIFS</strong><br>
+                                        
+                                        <ul>
+                                         <li> Comprendre le rôle de l'investigation numérique judiciaire</li>
+                                         <li> Explorer les méthodes de la prévention des incidents</li>
+                                         <li> Apprendre les principales compétences d'investigation numérique qui peuvent être appliquées dans diverses situations</li>
+                                         <li> Améliorer vos techniques et outils d'investigation numérique afin d'identifier et de répondre aux crimes cybernétiques</li>
+                                        </ul>
+                                        <strong>CIBLE</strong>
+                                        <ul>
+                                       <li>Développeurs</li>
+                                       <li>Toutes personnes vise à acquérir de nouvelle connaissances et souhaite être certifiée dans l'investigation numérique.</li>
+                                       
+                                        </ul>
+                                        <strong>SUIVI POST FORMATION :</strong>
+                                        <ul>
+                                        <li> Les services d’IEC ne s’arrêtent pas au moment de la remise du certificat. l'institut met à votre disposition un accompagnement personnalisé continu qui prendra effet à compte de la cloture de la session des formations</li>
+                                        </ul>
+                                        <strong>PRE-REQUIS</strong>
+                                        <ul>
+                                            <li>Avoir des connaissances généralistes en programmation, réseau et système.</li>
+                                        </ul>
+                                        ">Détails</button>
+                            <button type="button" class="btn btn-secondary btn-sm btn-inscrire" data-bs-toggle="modal"
+                                data-bs-target="#inscriptionModal"
+                                data-title="Investigation Numérique">S'inscrire</button>
+                        </div>
+                        <!-- ...existing code... -->
+                    </div>
+                </div>
+            </div>
+
+            <div class="card-wrapper" data-category-item="Microsoft">
+                <div class="card text-center">
+                    <img src="img/Cyber_security_Data_analyst/C4.jpg" class="card-img-top"
+                        alt="Mise en oeuvres et exploitation des infrastructures à clés publiques" />
+                    <div class="card-body">
+                        <h5 class="card-title">Mise en oeuvres et exploitation des infrastructures à clés publiques</h5>
+                        <div class="btn-group">
+                            <button type="button" class="btn btn-primary btn-sm btn-details" data-bs-toggle="modal"
+                                data-bs-target="#detailsModal"
+                                data-title="Mise en oeuvres et exploitation des infrastructures à clés publiques"
+                                data-description="
+                                        <strong>CODE :</strong>  IEC-CS04<br>
+                                        <strong>Durée :</strong> 02 semaines<br>
+                                        <strong>Date :</strong> Du 16 au 27 Mai<br>
+                                        <strong>OBJECTIFS</strong><br>
+                                        <ul>
+                                          <li> Définir l'architecture et mettre en place une infrastructure à clés publique</li>
+                                          <li> Maitriser les concepts techniques et les outils de certification, de chiffrement, de signature et d’horodatage électronique.</li>
+                                          <li> Gérer le cycle de vie d'un certificat et Monitorer les modules de l'ICP</li>
+                                          <li> Délivrer une signature électronique et signer un document</li>
+                                          <li> Faire de l'horodatage</li>
+                                          <li> Gérer un AC intermédiaire</li>
+                                          <li> Valider leurs dispositifs de sécurité</li>
+                                          <li> S'assurer de l'interopérabilité conférée par leurs dispositifs de sécurité</li>
+                                        </ul>
+                                        <strong>CIBLE</strong>
+                                        <ul>
+                                        <li> Directeurs des Systèmes d'Information (DSI)</li>
+                                        <li> Responsables de la Sécurité des Systèmes d'Information (RSSI)</li>
+                                        <li> Ingénieurs et Administrateurs de la Sécurité</li>
+                                        <li>  Auditeurs, Architectes et Consultant en Sécurité</li>
+                                        <li> Chercheurs en Sécurité, etc.</li>
+                                        </ul>
+                                        <strong>SUIVI POST FORMATION :</strong>
+                                        <ul>
+                                        <li>Les services d’IEC ne s’arrêtent pas au moment de la remise du certificat. l'institut met à votre disposition un accompagnement personnalisé continu qui prendra effet à compte de la cloture de la session des formations</li>
+                                        </ul>
+                                        <strong>PRE-REQUIS</strong>
+                                        <ul>
+                                            <li>Bonnes connaissances en systèmes, réseaux et sécurité informatique</li>
+                                        </ul>
+                                        ">Détails</button>
+                            <button type="button" class="btn btn-secondary btn-sm btn-inscrire" data-bs-toggle="modal"
+                                data-bs-target="#inscriptionModal"
+                                data-title="Mise en oeuvres et exploitation des infrastructures à clés publiques">S'inscrire</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+
+            <div class="card-wrapper" data-category-item="Microsoft">
+                <div class="card text-center">
+                    <img src="img/Cyber_security_Data_analyst/C6.png" class="card-img-top"
+                        alt="Sécurité dans l’intranet & l’internet des objectifs" />
+                    <div class="card-body">
+                        <h5 class="card-title">Sécurité dans l’intranet & l’internet des objectifs</h5>
+                        <div class="btn-group">
+                            <button type="button" class="btn btn-primary btn-sm btn-details" data-bs-toggle="modal"
+                                data-bs-target="#detailsModal"
+                                data-title="Sécurité dans l’intranet & l’internet des objectifs" data-description="
+                            <strong>CODE :</strong> IEC-CS05<br>
+                            <strong>Durée :</strong> 02 Semaines<br>
+                            <strong>Date :</strong> Du 06 au 17 Juin<br>
+                            <strong>OBJECTIFS</strong><br>
+                             <ul>
+                                <li> Modéliser des données pour mieux intégrer les services web, concevoir et réaliser des sites web Intranet et Internet, CMS, programmer côté client et serveur.</li>
+                                <li> Configurer un réseau local pour un ensemble de postes informatiques, dans un environnement hétérogène (Windows, Linux) et assurer l’interconnexion avec le monde extérieur.</li>
+                                <li> Administrer au quotidien un parc hétérogène de postes serveurs et bureautiques rattachés au réseau informatique pour garantir, en permanence, leur disponibilité et leur sécurité.</li>
+                                <li> Intégrer des solutions de sécurité des applications et des données.</li>
+                             </ul>
+                             
+                            <strong>  CIBLES</strong>
+                            <ul>
+                            <li>Ingénieurs prenant les fonctions de RSSI</li>
+                            <li>Directeurs ou responsables informatique</li>
+                            <li>Ingénieurs ou correspondants sécurité</li>
+                            <li>Chefs de projet intégrant des contraintes de sécurité, etc.</li>
+                            </ul>
+                            <strong>SUIVI POST FORMATION :</strong>
+                            <ul>
+                            <li>Les services d’IEC ne s’arrêtent pas au moment de la remise du certificat. l'institut met à votre disposition un accompagnement personnalisé continu qui prendra effet à compte de la cloture de la session des formations</li>
+                            </ul>
+                            <strong>PRE-REQUIS</strong>
+                            <ul>
+                                <li>Aucune connaissance particulière.</li>
+                            </ul>
+                            ">Détails</button>
+                            <a href="Formation_e_inscription.html" class="btn btn-secondary btn-sm">S'inscrire</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card-wrapper" data-category-item="Microsoft">
+                <div class="card text-center">
+                    <img src="img/Cyber_security_Data_analyst/C7.jpg" class="card-img-top"
+                        alt="Sécurité des applications Web" />
+                    <div class="card-body">
+                        <h5 class="card-title">Sécurité des applications Web</h5>
+                        <div class="btn-group">
+                            <button type="button" class="btn btn-primary btn-sm btn-details" data-bs-toggle="modal"
+                                data-bs-target="#detailsModal" data-title="Sécurité des applications Web"
+                                data-description="
+                                        <strong>CODE :</strong>  IEC-CS06<br>
+                                        <strong>Durée :</strong> 01 Semaines<br>
+                                        <strong>Date :</strong>  Du 20 au 24 juin<br>
+                                        <strong>OBJECTIFS</strong><br>
+                                         <ul>
+                                            <li> Comprendre les problématiques de sécurité des applications web</li>
+                                            <li> Connaitre les principales menaces et vulnérabilité</li>
+                                            <li> Appréhender les méthodologies et les technologies de protection et de contrôle de la sécurité des applications</li>
+                                         </ul>
+                                        <strong>CIBLE</strong>
+                                        <ul>
+                                            <li> Architectes</li>
+                                            <li> Développeurs</li>
+                                            <li> Analystes</li>
+                                            <li> Chefs de projets, etc.</li>
+                                        </ul>
+                                        <strong>SUIVI POST FORMATION :</strong>
+                                        <ul>
+                                        <li>Les services d’IEC ne s’arrêtent pas au moment de la remise du certificat. l'institut met à votre disposition un accompagnement personnalisé continu qui prendra effet à compte de la cloture de la session des formations</li>
+                                        </ul>
+                                        <strong>PRE-REQUIS</strong>
+                                        <ul>
+                                            <li>Disposer d’une bonne connaissance de la programmation d’applications Web</li>
+                                        </ul>
+                                        ">Détails</button>
+                            <button type="button" class="btn btn-secondary btn-sm btn-inscrire" data-bs-toggle="modal"
+                                data-bs-target="#inscriptionModal"
+                                data-title="Sécurité des applications Web">S'inscrire</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card-wrapper" data-category-item="Microsoft">
+                <div class="card text-center">
+                    <img src="img/Cyber_security_Data_analyst/C8.jpg" class="card-img-top"
+                        alt="Sécurité des systèmes d’informations" />
+                    <div class="card-body">
+                        <h5 class="card-title">Sécurité des systèmes d’informations</h5>
+                        <div class="btn-group">
+                            <button type="button" class="btn btn-primary btn-sm btn-details" data-bs-toggle="modal"
+                                data-bs-target="#detailsModal" data-title="Sécurité des systèmes d’informations"
+                                data-description="
+                                        <strong>CODE :</strong>IEC-CS07<br>
+                                        <strong>Durée :</strong> 02 semaines<br>
+                                        <strong>Date :</strong> Du 04 au 15 Juillet<br>
+                                        <strong>OBJECTIFS</strong><br>
+                                        <ul>
+                                         <li> Apprendre à définir et mettre en œuvre la politique de sécurité</li>
+                                         <li> Planifier un plan d’actions pour atteindre les objectifs de la politique de sécurité</li>
+                                         <li> Procéder à un audit des systèmes d'information</li>
+                                         <li> Gérer les risques de l'entreprise dans le respect des réglementations (GDPR…)  </li>
+                                         <li> Conduire et accompagner des projets de sécurité des SI</li>
+                                         <li> Mettre en place des techniques de sécurité afin de détecter les intrusions</li>
+                                         <li> Organiser les processus de traitement et de gestion des incidents</li>
+                                         <li> Apprendre à sécuriser les infrastructures réseaux et systèmes et les applications web</li>
+                                        </ul>
+                                        <strong>CIBLE</strong>
+                                        <ul>
+                                             <li>Ingénieurs prenant les fonctions de RSSI</li>
+                                             <li>Directeurs ou responsables informatique</li>
+                                             <li>Ingénieurs ou correspondants sécurité</li>
+                                             <li>Chefs de projet intégrant des contraintes de sécurité, etc.</li>
+                                        </ul>
+                                        <strong>SUIVI POST FORMATION :</strong>
+                                        <ul>
+                                        <li>Les services d’IEC ne s’arrêtent pas au moment de la remise du certificat. l'institut met à votre disposition un accompagnement personnalisé continu qui prendra effet à compte de la cloture de la session des formations</li>
+                                        </ul>
+                                        <strong>PRE-REQUIS</strong>
+                                        <ul>
+                                            <li>Aucune connaissance particulière.</li>
+                                        </ul>
+                                        ">Détails</button>
+                            <button type="button" class="btn btn-secondary btn-sm btn-inscrire" data-bs-toggle="modal"
+                                data-bs-target="#inscriptionModal"
+                                data-title="Sécurité des systèmes d’informations">S'inscrire</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+
+
+
+            <div class="card-wrapper" data-category-item="Microsoft">
+                <div class="card text-center">
+                    <img src="img/Cyber_security_Data_analyst/C5.jpg" class="card-img-top"
+                        alt="Sécurité des transactions électroniques" />
+                    <div class="card-body">
+                        <h5 class="card-title">Sécurité des transactions électroniques</h5>
+                        <div class="btn-group">
+                            <button type="button" class="btn btn-primary btn-sm btn-details" data-bs-toggle="modal"
+                                data-bs-target="#detailsModal" data-title=" Sécurité des transactions électroniques"
+                                data-description="
+                                        <strong>CODE :</strong>   IEC-CS08<br>
+                                        <strong>Durée :</strong>01 Semaine<br>
+                                        <strong>Date :</strong> Du 18 au 22 Juillet<br>
+                                        <strong>OBJECTIFSS</strong><br>
+                                         
+                                        <strong>CIBLESS</strong>
+                                         
+                                        <strong>SUIVI POST FORMATION :</strong>
+                                        <ul>
+                                        <li>Les services d’IEC ne s’arrêtent pas au moment de la remise du certificat. l'institut met à votre disposition un accompagnement personnalisé continu qui prendra effet à compte de la cloture de la session des formations</li>
+                                        </ul>
+                                        ">Détails</button>
+                            <button type="button" class="btn btn-secondary btn-sm btn-inscrire" data-bs-toggle="modal"
+                                data-bs-target="#inscriptionModal"
+                                data-title="Sécurité des transactions électroniques">S'inscrire</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+
+
+
+
+
+            <div class="card-wrapper" data-category-item="Microsoft">
+                <div class="card text-center">
+                    <img src="img/Cyber_security_Data_analyst/C9.jpg" class="card-img-top"
+                        alt="Solutions et protocoles cryptographiques" />
+                    <div class="card-body">
+                        <h5 class="card-title">Solutions et protocoles cryptographiques</h5>
+                        <div class="btn-group">
+                            <button type="button" class="btn btn-primary btn-sm btn-details" data-bs-toggle="modal"
+                                data-bs-target="#detailsModal" data-title=" Solutions et protocoles cryptographiques"
+                                data-description="
+                                        <strong>CODE :</strong>  IEC-CS09<br>
+                                        <strong>Durée :</strong> 02 semaines<br>
+                                        <strong>Date :</strong> Du 18 au 29 Juillet<br>
+                                        <strong>OBJECTIFSS</strong><br>
+                                        <ul>
+                                            <li> Maîtriser les fondements de la cryptographie et du codage de l’information, de la cryptanalyse</li>
+                                            <li> Maitriser le vocabulaire associé à la cryptologie : algorithme, hachage, clé</li>
+                                            <li> Découvrir les algorithmes les plus utilisés en cryptologie</li>
+                                            <li> Identifier les méthodes d’échange, gestion et certification des clés publiques</li>
+                                            <li> Utiliser des outils de chiffrement symétrique et asymétrique</li>
+                                        </ul>
+                                        <strong>CIBLESS</strong>
+                                        <ul>
+                                           <li> Responsables sécurité</li>
+                                           <li> Développeurs</li>
+                                           <li> Chefs de projets.</li>
+                                           <li> Personnels d’entreprise et de la fonction publique</li>
+                                           <li> Ingénieurs</li>
+                                           <li> Techniciens spécialisés</li>
+                                           <li> Managers</li>
+                                           <li> Toute personne souhaitant se former en cryptologie.</li>
+                                        </ul>
+                                        <strong>SUIVI POST FORMATION :</strong>
+                                        <ul>
+                                        <li>Les services d’IEC ne s’arrêtent pas au moment de la remise du certificat. l'institut met à votre disposition un accompagnement personnalisé continu qui prendra effet à compte de la cloture de la session des formations</li>
+                                        </ul>
+                                        <strong>PRE-REQUIS</strong>
+                                        <ul>
+                                            <li>Aucune connaissance particulière.</li>
+                                        </ul>
+                                        ">Détails</button>
+                            <button type="button" class="btn btn-secondary btn-sm btn-inscrire" data-bs-toggle="modal"
+                                data-bs-target="#inscriptionModal"
+                                data-title="Solutions et protocoles cryptographiques">S'inscrire</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+
+            <!-- Développement -->
+
+            <div class="card-wrapper" data-category-item="Développement">
+                <div class="card text-center">
+                    <img src="img/Cyber_security_Data_analyst/C10.jpg" class="card-img-top"
+                        alt="Audit et consulting en cyber securité" />
+                    <div class="card-body">
+                        <h5 class="card-title">Audit et consulting en cyber securité</h5>
+                        <div class="btn-group">
+                            <button type="button" class="btn btn-primary btn-sm btn-details" data-bs-toggle="modal"
+                                data-bs-target="#detailsModal" data-title=" Audit et consulting en cyber securité"
+                                data-description="
+                                        <strong>CODE :</strong> IEC-CS10<br>
+                                        <strong>Durée :</strong> 02 semaines<br>
+                                        <strong>Date :</strong>Du 01 au 12 Aout<br>
+                                        <strong>OBJECTIFS</strong><br>
+                                        <ul>
+                                          <li> Développer des compétences qui vous permettront d’assurer la protection des données</li>
+                                          <li> Identifier les risques et les menaces</li>
+                                          <li> Examiner diverses avenues de résolution de problèmes de sécurité en fonction de vos contextes, vos besoins et vos contraintes.</li>
+                                          <li> Apprendre à respecter les grands objectifs de la cybersécurité.</li>
+                                        </ul>
+                                        <strong>CIBLE</strong>
+                                        <ul>
+                                         <li>Toute personne impliquée, directement ou indirectement, dans le domaine de la sécurité informatique </li>
+                                        </ul>
+                                        <strong>SUIVI POST FORMATION :</strong>
+                                        <ul>
+                                        <li>Les services d’IEC ne s’arrêtent pas au moment de la remise du certificat. l'institut met à votre disposition un accompagnement personnalisé continu qui prendra effet à compte de la cloture de la session des formations</li>
+                                        </ul>
+                                        ">Détails</button>
+                            <button type="button" class="btn btn-secondary btn-sm btn-inscrire" data-bs-toggle="modal"
+                                data-bs-target="#inscriptionModal"
+                                data-title="Audit et consulting en cyber securité">S'inscrire</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+
+            <div class="card-wrapper" data-category-item="Développement">
+                <div class="card text-center">
+                    <img src="img/Cyber_security_Data_analyst/C15.jpg" class="card-img-top"
+                        alt="Comment bien sécuriser ses données contre les cyber-attaques sur Internet" />
+                    <div class="card-body">
+                        <h5 class="card-title">Comment bien sécuriser ses données contre les cyber-attaques sur Internet
+                        </h5>
+                        <div class="btn-group">
+                            <button type="button" class="btn btn-primary btn-sm btn-details" data-bs-toggle="modal"
+                                data-bs-target="#detailsModal"
+                                data-title="Comment bien sécuriser ses données contre les cyber-attaques sur Internet"
+                                data-description="
+                                        <strong>CODE :</strong> IEC-CS11<br>
+                                        <strong>Durée :</strong> 02 semaines<br>
+                                        <strong>Date :</strong>  Du 15 au 26 Aout<br>
+                                        <strong>OBJECTIFSS</strong><br>
+                                         
+                                        <strong>CIBLESS </strong>
+                                        
+                                        <strong>SUIVI POST FORMATION :</strong>
+                                        <ul>
+                                        <li>Les services d’IEC ne s’arrêtent pas au moment de la remise du certificat. l'institut met à votre disposition un accompagnement personnalisé continu qui prendra effet à compte de la cloture de la session des formations</li>
+                                        </ul>
+                                        ">Détails</button>
+                            <button type="button" class="btn btn-secondary btn-sm btn-inscrire" data-bs-toggle="modal"
+                                data-bs-target="#inscriptionModal"
+                                data-title="Comment bien sécuriser ses données contre les cyber-attaques sur Internet">S'inscrire</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card-wrapper" data-category-item="Développement">
+                <div class="card text-center">
+                    <img src="img/Cyber_security_Data_analyst/C11.png" class="card-img-top"
+                        alt="Architecture de securité de l'information gouvernementale" />
+                    <div class="card-body">
+                        <h5 class="card-title">Architecture de securité de l'information gouvernementale</h5>
+                        <div class="btn-group">
+                            <button type="button" class="btn btn-primary btn-sm btn-details" data-bs-toggle="modal"
+                                data-bs-target="#detailsModal"
+                                data-title="Architecture de securité de l'information gouvernementale" data-description="
+                                        <strong>CODE :</strong>  IEC-CS12<br>
+                                        <strong>Durée :</strong> 02 semaines<br>
+                                        <strong>Date :</strong> Du 15 au 26 Aout<br>
+                                        <strong>OBJECTIFS</strong><br>
+                                        <ul>
+                                        <li>définir, concevoir, renforcer et mettre en place les mesures requises pour sécuriser une architecture de réseau d’entreprise tout en assurant la gestion des ressources informationnelles, humaines et budgétaires nécessaires.</li>
+                                        </ul>
+                                        <strong>CIBLE</strong>
+                                        <ul>
+                                        <li> Professionnels de la sécurité informatique qui veulent se perfectionner dans le domaine de l’architecture des systèmes informatiques ou de la prise de décisions en sécurité de l’information.</li>
+                                        
+                                        </ul>
+                                        <strong>SUIVI POST FORMATION :</strong>
+                                        <ul>
+                                        <li>Les services d’IEC ne s’arrêtent pas au moment de la remise du certificat. l'institut met à votre disposition un accompagnement personnalisé continu qui prendra effet à compte de la cloture de la session des formations</li>
+                                        </ul>
+                                        <strong>PRE-REQUIS</strong>
+                                        <ul><li>
+                                           Connaissances générales en sécurité
+                                        </li></ul>
+                                        ">Détails</button>
+                            <button type="button" class="btn btn-secondary btn-sm btn-inscrire" data-bs-toggle="modal"
+                                data-bs-target="#inscriptionModal"
+                                data-title="Architecture de securité de l'information gouvernementale">S'inscrire</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card-wrapper" data-category-item="Développement">
+                <div class="card text-center">
+                    <img src="img/Cyber_security_Data_analyst/C12.jpg" class="card-img-top"
+                        alt="Lutte contre la cybercriminalité et sécurité informatique" />
+                    <div class="card-body">
+                        <h5 class="card-title">Lutte contre la cybercriminalité et sécurité informatique</h5>
+                        <div class="btn-group">
+                            <button type="button" class="btn btn-primary btn-sm btn-details" data-bs-toggle="modal"
+                                data-bs-target="#detailsModal"
+                                data-title="Lutte contre la cybercriminalité et sécurité informatique" data-description="
+                                    <strong>CODE :</strong>  IEC-CS13<br>
+                                    <strong>Durée :</strong> 02 semaines<br>
+                                    <strong>Date :</strong> Du 05 au 09 Septembre<br>
+                                    <strong>OBJECTIFS</strong><br>
+                                    <ul>
+                                         <li> Comprendre les fraudes informatiques et leurs modes opératoires.</li>
+                                         <li> Anticiper les risques numériques et choisir les solutions adaptées face aux cyberfraudes. </li>
+                                         <li> Comprendre les enjeux liés à la cybersécurité</li>
+                                         <li> Définir les acteurs</li>
+                                         <li> Savoir mettre en place les solutions adaptées</li>
+                                    </ul>
+                                    <strong>CIBLE</strong>
+                                    <ul>
+                                        <li>Risk managers</li>
+                                        <li>DSI et RSSI</li>
+                                        <li>Compliance officer, etc.</li>
+                                    </ul>
+                                    
+                                    <strong>SUIVI POST FORMATION :</strong>
+                                    <ul>
+                                    <li>Les services d’IEC ne s’arrêtent pas au moment de la remise du certificat. l'institut met à votre disposition un accompagnement personnalisé continu qui prendra effet à compte de la cloture de la session des formations</li>
+                                    </ul>
+                                    <strong>PRE-REQUIS</strong>
+                                    <ul>
+                                        <li>Connaissances générales en sécurité</li>
+                                    </ul>
+                                    ">Détails</button>
+                            <button type="button" class="btn btn-secondary btn-sm btn-inscrire" data-bs-toggle="modal"
+                                data-bs-target="#inscriptionModal"
+                                data-title="Lutte contre la cybercriminalité et sécurité informatique">S'inscrire</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+
+
+            <div class="card-wrapper" data-category-item="Développement">
+                <div class="card text-center">
+                    <img src="img/Cyber_security_Data_analyst/C13.jpg" class="card-img-top" alt="Cloud, SDN & NFV" />
+                    <div class="card-body">
+                        <h5 class="card-title">Cloud, SDN & NFV</h5>
+                        <div class="btn-group">
+                            <button type="button" class="btn btn-primary btn-sm btn-details" data-bs-toggle="modal"
+                                data-bs-target="#detailsModal" data-title="Cloud, SDN & NFV" data-description="
+                                        <strong>CODE :</strong>  IEC-CS14<br>
+                                        <strong>Durée :</strong> 02 semaines<br>
+                                        <strong>Date :</strong>  Du 05 au 16 Septembre<br>
+                                        <strong>OBJECTIFS</strong><br>
+                                        <ul>
+                                             <li> Comprendre les changements majeurs apportés vis-à-vis des architectures réseaux classiques.</li>
+                                             <li> Appréhender un nouveau modèle de traitement et de transport des données sur les réseaux.</li>
+                                             <li> Découvrir les technologies du SDN et NFV</li>
+                                             <li> Définir les principes fondamentaux de la virtualisation des réseaux</li>
+                                             <li> Appréhender les concepts liés à la virtualisation des réseaux.</li>
+                                             <li> Comprendre et évaluer les aspects principaux des réseaux logiciels</li>
+                                             <li> Identifier la problématique et les solutions techniques inhérentes</li>
+                                             <li> Découvrir et implémenter les solutions existantes</li>
+                                             <li> Appréhender les opportunités économiques et d'innovations apportées par le SDN</li>
+                                        </ul>
+                                        <strong>CIBLE</strong>
+                                        <ul>
+                                             <li> Responsables d’équipe</li>
+                                             <li> Architectes et ingénieurs réseaux</li>
+                                             <li> Directeurs informatiques ou de production</li>
+                                             <li> Responsables d'exploitation, des relations, d'applications.</li>
+                                             <li> Administrateurs système ou réseau.</li>
+                                             <li> Chefs de projet</li>
+                                             <li> Toute personne souhaitant se familiariser avec les concepts de virtualisation des réseaux.</li>
+                                        </ul>
+                                        <strong>SUIVI POST FORMATION :</strong>
+                                        <ul>
+                                        <li>Les services d’IEC ne s’arrêtent pas au moment de la remise du certificat. l'institut met à votre disposition un accompagnement personnalisé continu qui prendra effet à compte de la cloture de la session des formations</li>
+                                        </ul>
+                                        <strong>PRE-REQUIS</strong>
+                                        <ul><li>
+                                           Connaissances générales sur les réseaux Ethernet/IP et connaître les commandes de base sous Linux
+                                        </li></ul>
+                                        ">Détails</button>
+                            <button type="button" class="btn btn-secondary btn-sm btn-inscrire" data-bs-toggle="modal"
+                                data-bs-target="#inscriptionModal" data-title="Cloud, SDN & NFV">S'inscrire</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Logiciels -->
+
+            <div class="card-wrapper" data-category-item="Logiciels">
+                <div class="card text-center">
+                    <img src="img/Cyber_security_Data_analyst/C14.jpeg" class="card-img-top"
+                        alt="Les solutions & protocoles cryptographiques" />
+                    <div class="card-body">
+                        <h5 class="card-title">Les solutions & protocoles cryptographiques</h5>
+                        <div class="btn-group">
+                            <button type="button" class="btn btn-primary btn-sm btn-details" data-bs-toggle="modal"
+                                data-bs-target="#detailsModal" data-title="Les solutions & protocoles cryptographiques"
+                                data-description="
+                                            <strong>CODE :</strong> IEC-CS15<br>
+                                            <strong>Durée :</strong> 02 semaines<br>
+                                            <strong>Date :</strong> Du 19 au 30 septembre<br>
+                                            <strong>OBJECTIFSS</strong><br>
+                                             
+                                            <strong>CIBLESS</strong>
+                                             
+                                            <strong>SUIVI POST FORMATION :</strong>
+                                            <ul>
+                                            <li>Les services d’IEC ne s’arrêtent pas au moment de la remise du certificat. l'institut met à votre disposition un accompagnement personnalisé continu qui prendra effet à compte de la cloture de la session des formations</li>
+                                            </ul>
+                                            <strong>PRE-REQUISS</strong>
+                                            ">Détails</button>
+                            <button type="button" class="btn btn-secondary btn-sm btn-inscrire" data-bs-toggle="modal"
+                                data-bs-target="#inscriptionModal"
+                                data-title="Les solutions & protocoles cryptographiques">S'inscrire</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+
+
+
+
+
+    <!-- code end -->
+
+
+
+    <!-- Footer Start -->
+    <div class="footer-video-wrapper position-relative overflow-hidden text-white">
+        <!-- Vidéo en arrière-plan -->
+        <video class="footer-video position-absolute w-100 h-100 object-fit-cover" autoplay muted loop playsinline>
+            <source src="videos_IEC/videos_footer.mp4" type="video/mp4">
+            Votre navigateur ne supporte pas la vidéo.
+        </video>
+
+        <!-- Contenu réel du footer -->
+        <div class="footer-content position-relative" style="z-index: 1;">
+            <div class="container py-5">
+                <div class="row g-5">
+                    <!-- Colonne 1 -->
+                    <div class="col-md-6 col-lg-6 col-xl-3 d-flex justify-content-end align-items-start">
+                        <img src="img/LOGO_IEC_COVE_011_IEC png.png" alt="Description de l'image" class="img-fluid"
+                            style="color: white;" width="250" height="250">
+                    </div>
+
+                    <!-- Colonne 2 -->
+                    <div class="col-md-6 col-lg-6 col-xl-3">
+                        <div class="footer-item d-flex flex-column">
+                            <h4 class="text-white mb-4">EXPLORER</h4>
+                            <a href="index.html" class="text-white mb-2">Accueil</a>
+                            <a href="Formation.html" class="text-white mb-2">Formations</a>
+                            <a href="nos_cycles.html" class="text-white mb-2">Cycles</a>
+                            <a href="nos-seminaires.html" class="text-white mb-2">Séminaires</a>
+                            <a href="contact.html" class="text-white">Contact</a>
+                        </div>
+                    </div>
+
+                    <!-- Colonne 3 -->
+                    <div class="col-md-6 col-lg-6 col-xl-3">
+                        <div class="footer-item d-flex flex-column">
+                            <h4 class="text-white mb-4">CONTACTS</h4>
+                            <a href="#" class="text-white"><i class="fa fa-map-marker-alt me-2"></i> 53-55
+                                Avenue de
+                                Paris, Tunis</a>
+                            <a href="mailto:contact@internationaleliteconsulting.com" class="text-white"><i
+                                    class="fas fa-envelope me-2"></i>
+                                contact@internationaleliteconsulting.com</a>
+                            <a href="tel:+21655968927" class="text-white"><i class="fas fa-phone me-2"></i> +216
+                                55
+                                968
+                                927</a>
+                            <a href="#" class="text-white"><i class="fas fa-lock me-2"></i> Lundi - Samedi</a>
+                            <a href="#" class="text-white"><i class="fas fa-clock me-2"></i> 08:00 – 20:00</a>
+                        </div>
+                    </div>
+
+                    <!-- Colonne 4 -->
+                    <div class="col-md-6 col-lg-6 col-xl-3">
+                        <div class="footer-item d-flex flex-column align-items-end">
+                            <p class="mb-3">S'INSCRIRE A LA NEWSLETTER</p>
+                            <div class="position-relative w-100" style="max-width: 400px;">
+                                <input class="form-control rounded-pill w-100 py-3 ps-4 pe-5" type="text"
+                                    placeholder="Enter your email">
+                                <button type="button"
+                                    class="btn btn-secondary rounded-pill position-absolute top-0 end-0 py-2 mt-2 me-2">Subscribe</button>
+                            </div>
+                            <div class="mt-4 d-flex justify-content-end w-100" style="max-width: 400px;">
+                                <a class="btn btn-secondary btn-md-square rounded-circle me-3"
+                                    href="https://www.facebook.com/InternationalEliteConsulting/"><i
+                                        class="fab fa-facebook-f text-white"></i></a>
+                                <a class="btn btn-secondary btn-md-square rounded-circle me-3"
+                                    href="https://x.com/iecconsulting"><i class="fab fa-twitter text-white"></i></a>
+                                <a class="btn btn-secondary btn-md-square rounded-circle me-3"
+                                    href="https://www.instagram.com/internationaleliteconsulting/?hl=fr"><i
+                                        class="fab fa-instagram text-white"></i></a>
+                                <a class="btn btn-secondary btn-md-square rounded-circle me-3"
+                                    href="https://www.linkedin.com/company/international-%C3%A9lite-consulting/?originalSubdomain=tn"><i
+                                        class="fab fa-linkedin-in text-white"></i></a>
+                                <a class="btn btn-secondary btn-md-square rounded-circle me-0"
+                                    href="https://www.youtube.com/channel/UCd79H53vNvVFnfIXey6L8IA"><i
+                                        class="fab fa-youtube text-white"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer End -->
+
+    <!-- Copyright Start -->
+    <div class="container-fluid copyright py-4">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-auto text-center">
+                    <span class="text-body">
+                        <a href="#" class="border-bottom text-white">
+                            <i class="fas fa-copyright text-light me-2"></i>
+                            International Elite Consulting
+                        </a>, Tous droits réservés.
+                    </span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <!-- Copyright End -->
+
+
+    <!-- Back to Top -->
+    <a href="#" class="btn btn-secondary btn-lg-square rounded-circle back-to-top"><i class="fa fa-arrow-up"></i></a>
+
+
+    <!-- JavaScript Libraries -->
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.4/jquery.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="lib/wow/wow.min.js"></script>
+    <script src="lib/easing/easing.min.js"></script>
+    <script src="lib/waypoints/waypoints.min.js"></script>
+    <script src="lib/counterup/counterup.min.js"></script>
+    <script src="lib/owlcarousel/owl.carousel.min.js"></script>
+
+
+    <!-- Template Javascript -->
+    <script src="js/main.js"></script>
+
+
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            const filterBtns = document.querySelectorAll('.filter-btn');
+            // Cibler maintenant les .card-wrapper à l'intérieur de .category-section[data-category="all"]
+            const allCardWrappers = document.querySelectorAll('.category-section[data-category="all"] .card-wrapper');
+
+            // Function to filter content
+            function filterContent(category) {
+                allCardWrappers.forEach(cardWrapper => {
+                    const cardCategory = cardWrapper.getAttribute('data-category-item');
+                    if (category === 'all' || cardCategory === category) {
+                        cardWrapper.style.display = 'flex'; // Use flex to maintain card layout
+                        setTimeout(() => {
+                            cardWrapper.style.opacity = '1';
+                        }, 50); // Small delay for fade-in effect
+                    } else {
+                        cardWrapper.style.display = 'none';
+                        cardWrapper.style.opacity = '0';
+                    }
+                });
+            }
+
+            // Initial display: show all content when the page loads
+            filterContent('all');
+
+            // Add event listeners to filter buttons
+            filterBtns.forEach(btn => {
+                btn.addEventListener('click', function () {
+                    // Remove 'active' class from all buttons
+                    filterBtns.forEach(b => b.classList.remove('active'));
+                    // Add 'active' class to the clicked button
+                    this.classList.add('active');
+
+                    const category = this.getAttribute('data-category');
+                    filterContent(category);
+                });
+            });
+        });
+    </script>
+
+
+    <script>
+        document.querySelectorAll('.btn-details').forEach(btn => {
+            btn.addEventListener('click', function () {
+                const titre = this.getAttribute('data-title');
+                let description = this.getAttribute('data-description');
+                document.getElementById('detailsModalLabel').textContent = titre;
+                if (description) {
+                    // Ajout des icônes pour Durée et Date
+                    description = description
+                        .replace(/Durée\s*:/gi, '<i class="fas fa-clock"></i> <strong>Durée :</strong>')
+                        .replace(/Date\s*:/gi, '<i class="fas fa-calendar-alt"></i> <strong>Date :</strong>');
+                    document.getElementById('detailsModalBody').innerHTML = description;
+                } else {
+                    document.getElementById('detailsModalBody').innerHTML = "<p>Contenu détaillé pour <b>" + titre + "</b>.</p>";
+                }
+            });
+        });
+        document.querySelectorAll('.btn-inscrire').forEach(btn => {
+            btn.addEventListener('click', function () {
+                const titre = this.getAttribute('data-title');
+                document.getElementById('inscriptionModalLabel').textContent = "S'inscrire à " + titre;
+            });
+        });
+    </script>
+
+
+    <!-- les icones -->
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            document.querySelectorAll('.btn-details').forEach(btn => {
+                btn.addEventListener('click', function () {
+                    const titre = this.getAttribute('data-title');
+                    const description = this.getAttribute('data-description');
+
+                    const modalTitle = document.getElementById('detailsModalLabel');
+                    modalTitle.textContent = titre;
+
+                    const modalBody = document.getElementById('detailsModalBody');
+                    if (modalBody && description) {
+                        const codeMatch = description.match(/<strong>\s*CODE\s*:?\s*<\/strong>\s*([^<]*)/i);
+                        const dureeMatch = description.match(/<(strong|span)[^>]*>\s*Durée\s*:?\s*<\/\1>\s*([^<]*)/i);
+                        const dateMatch = description.match(/<(strong|span)[^>]*>\s*Date\s*:?\s*<\/\1>\s*([^<]*)/i);
+                        const objectifsMatch = description.match(/<strong>\s*OBJECTIFS\s*<\/strong>(.*?)<ul>(.*?)<\/ul>/is);
+                        const cibleMatch = description.match(/<strong>\s*CIBLE[S]?\s*<\/strong>(.*?)<ul>(.*?)<\/ul>/is);
+                        const suiviMatch = description.match(/<strong>\s*SUIVI POST FORMATION\s*:?\s*<\/strong>(.*?)<ul>(.*?)<\/ul>/is);
+                        const PRE_REQUIS = description.match(/<strong>\s*PRE-REQUIS\s*:?\s*<\/strong>(.*?)<ul>(.*?)<\/ul>/is);
+
+                        const formattedContent = `
+                                                                                            <div class="modal-info-header bg-light p-4 mb-4 rounded">
+                                                                                                <div class="info-item mb-3 d-flex align-items-center">
+                                                                                                    <i class="fas fa-bookmark text-primary me-2"></i>
+                                                                                                    <span><strong>CODE:</strong> ${codeMatch ? codeMatch[1].trim() : ''}</span>
+                                                                                                </div>
+                                                                                                <div class="info-item mb-3 d-flex align-items-center">
+                                                                                                    <i class="fas fa-clock text-primary me-2"></i>
+                                                                                                    <span><strong>Durée:</strong> ${dureeMatch ? dureeMatch[2].trim() : ''}</span>
+                                                                                                </div>
+                                                                                                <div class="info-item d-flex align-items-center">
+                                                                                                    <i class="fas fa-calendar-alt text-primary me-2"></i>
+                                                                                                    <span><strong>Date:</strong> ${dateMatch ? dateMatch[2].trim() : ''}</span>
+                                                                                                </div>
+                                                                                            </div>
+
+                                                                                            <div class="section-block">
+                                                                                                <div class="section-title">
+                                                                                                    <i class="fas fa-bullseye"></i>
+                                                                                                    <h5 class="mb-0">OBJECTIFS</h5>
+                                                                                                </div>
+                                                                                                <ul class="list-unstyled ps-4">
+                                                                                                    ${objectifsMatch ? objectifsMatch[2] : ''}
+                                                                                                </ul>
+                                                                                            </div>
+
+                                                                                            <div class="section-block">
+                                                                                                <div class="section-title">
+                                                                                                    <i class="fas fa-users"></i>
+                                                                                                    <h5 class="mb-0">CIBLE</h5>
+                                                                                                </div>
+                                                                                                <ul class="list-unstyled ps-4">
+                                                                                                    ${cibleMatch ? cibleMatch[2] : ''}
+                                                                                                </ul>
+                                                                                            </div>
+
+                                                                                            <div class="section-block">
+                                                                                                <div class="section-title">
+                                                                                                    <i class="fas fa-graduation-cap"></i>
+                                                                                                    <h5 class="mb-0">SUIVI POST FORMATION</h5>
+                                                                                                </div>
+                                                                                                <ul class="list-unstyled ps-4">
+                                                                                                    ${suiviMatch ? suiviMatch[2] : ''}
+                                                                                                </ul>
+                                                                                            </div>
+
+                                                                                            <div class="section-block">
+                                                                                                <div class="section-title">
+                                                                                                    <i class="fas fa-graduation-cap"></i>
+                                                                                                    <h5 class="mb-0">PRE-REQUIS</h5>
+                                                                                                </div>
+                                                                                                <ul class="list-unstyled ps-4">
+                                                                                                    ${PRE_REQUIS ? PRE_REQUIS[2] : ''}
+                                                                                                </ul>
+                                                                                            </div>
+                                                                                        `;
+
+                        modalBody.innerHTML = formattedContent;
+                    }
+                });
+            });
+        });
+
+    </script>
+
+
+    <script>
+        // Sélectionne tous les boutons "Détails"
+        document.querySelectorAll('.btn-details').forEach(button => {
+            button.addEventListener('click', () => {
+                // Récupère le titre et la description
+                const title = button.getAttribute('data-title');
+                const description = button.getAttribute('data-description');
+
+                // Met à jour le contenu de la modale
+                document.getElementById('detailsModalLabel').innerHTML = title;
+                document.getElementById('detailsModalBody').innerHTML = description;
+            });
+        });
+    </script>
+
+</body>
+
+</html>

@@ -1,0 +1,1697 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="utf-8" />
+    <link rel="Icon" href="img/logo-footer_IEC.png">
+    <title>International Elite Consulting </title>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700;900&family=Montserrat:wght@400;700;900&display=swap"
+        rel="stylesheet" />
+
+    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.15.4/css/all.css" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.4.1/font/bootstrap-icons.css" rel="stylesheet" />
+
+    <link href="lib/animate/animate.min.css" rel="stylesheet" />
+    <link href="lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet" />
+
+    <link href="css/bootstrap.min.css" rel="stylesheet" />
+
+    <!-- Google Web Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,400;0,700;0,900;1,400;1,700;1,900&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+
+    <!-- Icon Font Stylesheet -->
+    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.15.4/css/all.css" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.4.1/font/bootstrap-icons.css" rel="stylesheet">
+
+    <!-- Libraries Stylesheet -->
+    <link href="lib/animate/animate.min.css" rel="stylesheet">
+    <link href="lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet">
+
+
+    <!-- Customized Bootstrap Stylesheet -->
+    <link href="css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Template Stylesheet -->
+    <link href="css/style.css" rel="stylesheet">
+
+    <!-- template de contact et catalogue de formation -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css" />
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+        integrity="sha512-..." crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+        integrity="sha512-..." crossorigin="an1onymous" />
+
+
+    <style>
+        body {
+            font-family: 'Lato', sans-serif;
+        }
+
+        .category-buttons a {
+            margin: 5px;
+            cursor: pointer;
+            transition: background-color 0.3s, color 0.3s;
+        }
+
+        .category-buttons a.active,
+        .category-buttons a:hover {
+            background-color: #800000;
+            color: white !important;
+            border-color: #800000 !important;
+        }
+
+        /* Conteneur des cartes pour Flexbox */
+        .row.category-section {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1.5rem;
+            justify-content: flex-start;
+        }
+
+        .category-section .card-wrapper {
+            display: flex;
+            margin-bottom: 1.5rem;
+            height: 100%;
+            flex: 1 1 auto;
+        }
+
+        /* Responsive – largeur des cartes */
+        .category-section .card-wrapper {
+            flex: 0 0 100%;
+            max-width: 100%;
+        }
+
+        @media (min-width: 576px) {
+            .category-section .card-wrapper {
+                flex: 0 0 100%;
+                max-width: 100%;
+            }
+        }
+
+        @media (min-width: 768px) {
+            .category-section .card-wrapper {
+                flex: 0 0 calc(50% - 0.75rem);
+                max-width: calc(50% - 0.75rem);
+            }
+        }
+
+        @media (min-width: 992px) {
+            .category-section .card-wrapper {
+                flex: 0 0 calc(33.333% - 1rem);
+                max-width: calc(33.333% - 1rem);
+            }
+        }
+
+        /* Cartes */
+        .card {
+            display: flex;
+            flex-direction: column;
+            height: 100%;
+            width: 100%;
+            background-color: white;
+            color: #000;
+            border: none;
+            transition: transform 0.2s, background-color 0.3s, color 0.3s;
+        }
+
+        /* Image de la carte */
+        .card-img-top {
+            height: 200px;
+            width: 100%;
+            object-fit: cover;
+            border-top-left-radius: 0.25rem;
+            border-top-right-radius: 0.25rem;
+        }
+
+        /* Corps de la carte (titre + boutons) */
+        .card-body {
+            flex-grow: 1;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        /* Titre */
+        .card-title {
+            color: #000;
+            margin-bottom: 1rem;
+            transition: color 0.3s;
+        }
+
+        /* Groupe de boutons côte à côte */
+        .card-body .btn-group {
+            display: flex;
+            justify-content: space-between;
+            gap: 0.5rem;
+            margin-top: auto;
+        }
+
+        /* Bouton Détails en bleu */
+        .card-body .btn-primary {
+            background-color: #007bff;
+            border-color: #007bff;
+            color: white;
+            padding: 0.375rem 0.75rem;
+            flex: 1;
+            text-align: center;
+            text-decoration: none;
+            border-radius: 0.25rem;
+            transition: background-color 0.3s, border-color 0.3s;
+        }
+
+        .card-body .btn-primary:hover {
+            background-color: #0056b3;
+            border-color: #0056b3;
+            color: white;
+        }
+
+        /* Bouton S'inscrire en vert */
+        .card-body .btn-secondary {
+            background-color: #28a745;
+            border-color: #28a745;
+            color: white;
+            padding: 0.375rem 0.75rem;
+            flex: 1;
+            text-align: center;
+            text-decoration: none;
+            border-radius: 0.25rem;
+            transition: background-color 0.3s, border-color 0.3s;
+        }
+
+        .card-body .btn-secondary:hover {
+            background-color: #218838;
+            border-color: #1e7e34;
+            color: white;
+        }
+
+        /* Hover sur carte */
+        .card:hover {
+            transform: scale(1.03);
+            background-color: white;
+            color: #800000;
+        }
+
+        .card:hover .card-title {
+            color: #800000 !important;
+        }
+
+        .card:hover .btn-primary {
+            background-color: #800000;
+            border-color: #800000;
+            color: white;
+        }
+
+        /* topbar */
+        .topbar {
+            background: linear-gradient(90deg, #0b3a13, #800000);
+        }
+
+        /* Pour que le texte soit bien visible */
+        .topbar a {
+            color: #f8f9fa;
+            text-decoration: none;
+        }
+
+        .topbar a:hover {
+            color: #ffd6d6;
+        }
+
+        /* Petite amélioration des icônes */
+        .topbar i {
+            margin-right: 5px;
+        }
+
+        /* style des contenu details */
+
+        /* Centrer et styliser le titre du modal */
+        #detailsModal .modal-title {
+            text-align: center;
+            font-weight: bold;
+            color: #800000;
+            width: 100%;
+        }
+
+        #detailsModal .modal-dialog {
+            max-width: 600px;
+            width: 95%;
+            margin: auto;
+        }
+
+        #detailsModal .modal-body ul {
+            text-align: left;
+            margin: 0 0 1rem 0;
+            padding-left: 1.2rem;
+            list-style: disc inside;
+        }
+
+        #detailsModal .modal-body strong {
+            display: block;
+            margin-top: 1.2em;
+            margin-bottom: 0.5em;
+            font-size: 1.08em;
+            color: #800000;
+            text-align: left;
+        }
+
+        #detailsModal .modal-body {
+            text-align: center;
+            font-size: 1rem;
+            line-height: 1.6;
+            padding: 2rem;
+        }
+
+        /* Styliser le code */
+        #detailsModal .modal-body strong {
+            color: #111;
+            font-weight: bold;
+        }
+
+        /* Icônes pour durée et date */
+        #detailsModal .fa-clock,
+        #detailsModal .fa-calendar-alt {
+            color: #800000;
+            margin-right: 6px;
+            font-size: 1.1em;
+            vertical-align: middle;
+        }
+
+        #detailsModal .modal-content {
+            padding: 0.5rem 0;
+        }
+
+        /* Bouton Détails stylisé */
+        .btn-details {
+            font-weight: bold;
+            letter-spacing: 1px;
+            background: #fff;
+            color: #fefefe !important;
+            border: 2px solid #800000;
+            transition: background 0.3s, color 0.3s;
+        }
+
+        .btn-details:hover {
+            background: #800000;
+            color: #fff !important;
+        }
+
+        /* style du formulaire */
+
+        /* À placer dans ton fichier CSS ou dans un <style> */
+        .bg-light {
+            background: #f8f9fa !important;
+        }
+
+        .shadow {
+            box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, .10) !important;
+        }
+
+        .rounded {
+            border-radius: 1rem !important;
+        }
+
+        input,
+        select,
+        textarea {
+            background: #fff !important;
+        }
+
+        .form-wrapper {
+            background-color: #f8f9fa;
+            border-radius: 1rem;
+            padding: 2rem;
+            width: 100%;
+            max-width: 700px;
+            box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.1);
+            margin: 0 auto;
+        }
+
+        /* MODALE (POP-UP) GÉNÉRALE */
+        .modal {
+            display: none;
+            position: fixed;
+            z-index: 9999;
+            left: 0;
+            top: 0;
+            width: 100%;
+            height: 100%;
+            overflow: auto;
+            background-color: rgba(0, 0, 0, 0.6);
+
+
+        }
+
+        /* CONTENU DE LA MODALE */
+        .modal-content {
+            background-color: #fff;
+            padding: 30px;
+            padding: 30px;
+            border-radius: 10px;
+            width: 90%;
+            max-width: 500px;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+            font-family: 'Arial', sans-serif;
+        }
+
+        /* TITRE DE LA MODALE */
+        .modal-content h2 {
+            margin-bottom: 20px;
+            text-align: center;
+            color: #800000;
+        }
+
+        /* FORMULAIRE */
+        .modal-content form {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        /* LABELS */
+        .modal-content label {
+            font-weight: bold;
+            color: #333;
+        }
+
+        /* INPUTS */
+        .modal-content input,
+        .modal-content select {
+            padding: 10px;
+            border: 1px solid #ccc;
+            border-radius: 6px;
+            font-size: 14px;
+        }
+
+        /* BOUTON DE SOUMISSION */
+        .modal-content button {
+            background-color: #800000;
+            color: white;
+            border: none;
+            padding: 12px;
+            border-radius: 6px;
+            cursor: pointer;
+            font-weight: bold;
+            transition: background-color 0.3s ease;
+        }
+
+        .modal-content button:hover {
+            background-color: #a00000;
+        }
+
+        /* BOUTON FERMER */
+        .close {
+            color: #aaa;
+            float: right;
+            font-size: 28px;
+            font-weight: bold;
+            margin-top: -20px;
+            cursor: pointer;
+        }
+
+        .close:hover {
+            color: black;
+        }
+
+        /* pour les icones  */
+
+
+
+        .info-header {
+            background: #f8f9fa;
+            border-radius: 8px;
+            padding: 1.5rem;
+            margin-bottom: 2rem;
+        }
+
+        .info-row {
+            margin-bottom: 1rem;
+            text-align: left;
+        }
+
+        .info-row:last-child {
+            margin-bottom: 0;
+        }
+
+        .info-item {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .info-item i {
+            color: #800000;
+            font-size: 1.2em;
+            width: 25px;
+        }
+
+        .info-item strong {
+            margin-right: 0.5rem;
+            color: #333;
+        }
+
+        .section-block {
+            margin-bottom: 2rem;
+        }
+
+        .section-title {
+            display: flex;
+            align-items: center;
+            color: #800000;
+            border-bottom: 2px solid #800000;
+            padding-bottom: 0.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .section-title i {
+            margin-right: 0.5rem;
+            font-size: 1.2em;
+        }
+    </style>
+
+    <!-- autre style -->
+    <style>
+        /* Style pour la modale des détails */
+        .modal-info-header {
+            background-color: #f8f9fa;
+            border-radius: 8px;
+        }
+
+        .info-item {
+            color: #333;
+        }
+
+        .info-item i {
+            color: #800000;
+            width: 24px;
+        }
+
+        .section-block {
+            margin-bottom: 2rem;
+        }
+
+        .section-title {
+            display: flex;
+            align-items: center;
+            color: #800000;
+            border-bottom: 2px solid #800000;
+            padding-bottom: 0.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .section-title i {
+            margin-right: 0.5rem;
+            font-size: 1.2em;
+        }
+
+        .section-block ul {
+            margin-bottom: 0;
+        }
+
+        .section-block li {
+            margin-bottom: 0.5rem;
+            position: relative;
+            padding-left: 1.5rem;
+        }
+
+        .section-block li:before {
+            content: "•";
+            color: #800000;
+            position: absolute;
+            left: 0;
+        }
+
+
+
+        /* Style pour la modale d'inscription */
+        .modal-dialog.modal-dialog-centered {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            max-width: 800px;
+            /* Ajustez selon vos besoins */
+            margin: 1.75rem auto;
+        }
+
+        .modal-content {
+            width: 100%;
+            margin: auto;
+            border-radius: 15px;
+        }
+
+        .modal-body {
+            width: 100%;
+            max-width: 600px;
+            /* Ajustez selon vos besoins */
+            margin: auto;
+            padding: 2rem !important;
+        }
+
+        /* Assurer que le contenu du formulaire est bien centré */
+        .modal-body .w-100 {
+            max-width: 100%;
+            margin: auto;
+        }
+
+        /* Style pour le conteneur du formulaire */
+        .bg-light {
+            border-radius: 10px;
+            padding: 2rem;
+        }
+
+        /* Style responsive */
+        @media (max-width: 768px) {
+            .modal-dialog {
+                margin: 1rem;
+            }
+
+            .modal-body {
+                padding: 1rem !important;
+            }
+        }
+    </style>
+    <!-- couleurs des polices  -->
+
+    <style>
+        /* Texte général en noir */
+        #detailsModal .modal-body {
+            color: #000000;
+            /* Noir */
+            font-family: 'Arial', sans-serif;
+            font-size: 15px;
+        }
+
+        /* Titres en gras et bien visibles */
+        #detailsModal .modal-body strong {
+            color: #000000;
+            font-weight: bold;
+            display: block;
+            margin-top: 15px;
+            font-size: 16px;
+        }
+
+        /* Listes bien espacées */
+        #detailsModal .modal-body ul {
+            padding-left: 20px;
+            color: #000000;
+            margin-bottom: 15px;
+        }
+
+        #detailsModal .modal-body ul li {
+            margin-bottom: 6px;
+        }
+
+        /* Icônes et dates */
+        #detailsModal .modal-body i {
+            color: #000000;
+            margin-right: 6px;
+        }
+
+        /* Centrage du haut */
+        #detailsModal .modal-body div[style*="text-align:center"] {
+            margin-bottom: 15px;
+        }
+
+        /* Paragraphes */
+        #detailsModal .modal-body p {
+            color: #000000;
+        }
+    </style>
+
+
+</head>
+
+<body>
+
+    <!-- Spinner Start -->
+    <div id="spinner"
+        class="show bg-white position-fixed translate-middle w-100 vh-100 top-50 start-50 d-flex align-items-center justify-content-center">
+        <div class="spinner-border text-primary" style="width: 3rem; height: 3rem;" role="status">
+            <span class="sr-only">Loading...</span>
+        </div>
+    </div>
+    <!-- Spinner End -->
+
+    <!-- Topbar Start -->
+    <div class="container-fluid topbar bg-secondary d-none d-xl-block w-100">
+        <div class="container">
+            <div class="row gx-0 align-items-center" style="height: 45px;">
+                <div class="col-lg-6 text-center text-lg-start mb-lg-0">
+                    <div class="d-flex flex-wrap">
+                        <a href="contact.html" class="text-muted me-4"><i class="fas fa-envelope"></i>Contactez-nous</a>
+                        <a href="tel:+216 55 968 927" class="text-muted me-4"><i
+                                class="fas fa-phone-alt text-primary me-2"></i> +216 55 968 927 </a>
+                        <a href="CATALOGUE IEC -2024 IEC.pdf" class="text-muted me-0" target="_blank"><i
+                                class="fas fa-download"></i>Catalogue Des Formations 2024</a>
+                    </div>
+                </div>
+                <div class="col-lg-6 text-center text-lg-end">
+                    <div class="d-flex align-items-center justify-content-end">
+                        <a href="https://www.facebook.com/InternationalEliteConsulting/"
+                            class="btn btn-light btn-sm-square rounded-circle me-3"><i
+                                class="fab fa-facebook-f"></i></a>
+                        <a href="https://x.com/iecconsulting" class="btn btn-light btn-sm-square rounded-circle me-3"><i
+                                class="fab fa-twitter"></i></a>
+                        <a href="https://www.instagram.com/internationaleliteconsulting/?hl=fr"
+                            class="btn btn-light btn-sm-square rounded-circle me-3"><i class="fab fa-instagram"></i></a>
+                        <a href="https://www.linkedin.com/company/international-%C3%A9lite-consulting/?originalSubdomain=tn"
+                            class="btn btn-light btn-sm-square rounded-circle me-3"><i
+                                class="fab fa-linkedin-in"></i></a>
+                        <a href="https://www.youtube.com/channel/UCd79H53vNvVFnfIXey6L8IA"
+                            class="btn btn-light btn-sm-square rounded-circle me-0"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Topbar End -->
+
+    <!-- Navbar & Hero Start -->
+    <div class="container-fluid nav-bar sticky-top px-0 px-lg-4 py-2 py-lg-0">
+        <div class="container">
+            <nav class="navbar navbar-expand-lg navbar-light">
+                <a href="" class="navbar-brand p-0">
+                    <img src="img/LOGO IEC COVE 01.png" alt="Logo" width="150" height="150">
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse">
+                    <span class="fa fa-bars"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarCollapse">
+                    <div class="navbar-nav d-flex align-items-center mx-auto py-0">
+                        <a href="index.html" class="nav-item nav-link">Accueil</a>
+
+                        <!-- liste déroulante de Domaine des Formations -->
+                        <div class="nav-item dropdown">
+                            <a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown">Domaines des
+                                Formations</a>
+                            <div class="dropdown-menu m-0">
+                                <a href="Assistance_des_entreprises.html" class="dropdown-item">assistance des
+                                    entreprises</a>
+                                <a href="Formations_entrepreneuriales.html" class="dropdown-item">Formations
+                                    entrepreneuriales</a>
+                                <a href="formation_technique.html" class="dropdown-item">Formations techniques</a>
+                                <a href="informatique.html" class="dropdown-item">Informatique</a>
+                                <a href="Ingenierie_telecommunications.html" class="dropdown-item">Ingénierie de la
+                                    télécommunications</a>
+                                <a href="Cyber_security_Data_analyst.html" class="dropdown-item">Cyber security & Data
+                                    analyst</a>
+                                <a href="BTP_Génie_civil.html" class="dropdown-item">BTP & Génie civil</a>
+                                <a href="#" class="dropdown-item">Audit, Comptabilité & Finance</a>
+                                <a href="Gestion_des_projets.html" class="dropdown-item">Gestion des projets</a>
+                                <a href="Marchée_publics.html" class="dropdown-item">Marchés publics</a>
+                                <a href="Secretariat_Archive_Bureau_ordre.html" class="dropdown-item">Sécretariat,
+                                    Archives & Bureau d'ordre</a>
+                                <a href="GRH_Leadership_Management_des_organisations.html" class="dropdown-item">GRH,
+                                    Leadership & Management des organisations</a>
+                                <a href="QUALITE_HYGIÈNE_SÉCURITE_ENVIRONNEMENTALE.html" class="dropdown-item">Qualité,
+                                    Hygiène & Sécurité environnementale</a>
+                                <a href="Droit_travail_Securite_Sociale.html" class="dropdown-item">Droit de travail &
+                                    Sécurité sociale</a>
+                                <a href="Digitalisation_administration_publique.html"
+                                    class="dropdown-item">Digitalisation de l'administration publique</a>
+                                <a href="Douanes_Logistique_Transport.html" class="dropdown-item">Douanes, Logistiques &
+                                    Transports</a>
+                                <a href="Marketing_Communication_Distribution.html" class="dropdown-item">Marketing,
+                                    Communication & Distribution</a>
+                            </div>
+                        </div>
+
+                        <!-- liste déroulante de Formations en ligne -->
+                        <div class="nav-item dropdown">
+                            <a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown">Formations en
+                                ligne</a>
+                            <div class="dropdown-menu m-0">
+                                <a href="FORMATIONS_E-LEARNING.html" class="dropdown-item">
+                                    <i class="fas fa-laptop-code me-2"></i> Formations E-learning
+                                </a>
+                                <a href="Reservation_salle_virtuelle.html" class="dropdown-item">
+                                    <i class="fas fa-chalkboard-teacher me-2"></i> Réservation salle virtuelle
+                                </a>
+                                <a href="Abonnement_E-learning.html" class="dropdown-item">
+                                    <i class="fas fa-id-card me-2"></i> Abonnement E-learning
+                                </a>
+                            </div>
+                        </div>
+
+                        <!-- liste déroulante de Normes ISO -->
+                        <div class="nav-item dropdown">
+                            <a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown">Normes ISO</a>
+                            <div class="dropdown-menu m-0">
+                                <a href="Abonnement_E-learning.html" class="dropdown-item">En partenariat avec PECB</a>
+                            </div>
+                        </div>
+
+                        <a href="EXECUTIVE_MBA_INTERNATIONAL.html" class="nav-item nav-link">Exécutive MBA</a>
+                        <a href="FORMATIONS_PERSONNALISEES.html" class="nav-item nav-link">Formations personnalisées</a>
+                    </div>
+                </div>
+            </nav>
+        </div>
+    </div>
+    <!-- Navbar & Hero End -->
+
+
+    <!-- code start -->
+    <div class="container py-5">
+        <h2 class="text-center mb-4">TECHNIQUES DE FORMATION</h2>
+        <div class="row category-section active" data-category="all">
+
+            <!-- ENTREPRENEURIAT -->
+            <div class="card-wrapper" data-category-item="entrepreneuriat">
+                <div class="card text-center">
+                    <img src="img/technique de formtion/langue.jpg" class="card-img-top" alt="Langues" />
+                    <div class="card-body">
+                        <h5 class="card-title">Langues</h5>
+                        <div class="btn-group">
+                            <button type="button" class="btn btn-primary btn-sm btn-details" data-bs-toggle="modal"
+                                data-bs-target="#detailsModal" data-title="Langues" data-description='
+            <div style="text-align:center;">
+                <strong>CODE:</strong> IEC-T01<br>
+                <span style="display:inline-block;margin:8px 0;">
+                    <i class="fas fa-clock"></i> <span style="font-weight:500;">Durée:</span> 03 mois
+                </span><br>
+                <span style="display:inline-block;margin-bottom:8px;">
+                    <i class="fas fa-calendar-alt"></i> <span style="font-weight:500;">Date:</span> Du 03 Janvier 18 Mars
+                </span>
+            </div>
+            
+            <strong>SUIVI POST FORMATION:</strong>
+            <ul>
+                <li>Les services d’IEC ne s’arrêtent pas au moment de la remise du certificat. L&apos;institut met à votre disposition un accompagnement personnalisé continu qui prendra effet à compte de la clôture de la session des formations</li>
+            </ul>
+            '>Détails</button>
+                            <button type="button" class="btn btn-secondary btn-sm btn-inscrire" data-bs-toggle="modal"
+                                data-bs-target="#inscriptionModal"
+                                data-title="Entrepreneuriat à l'état pur">S'inscrire</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- Modal Détails -->
+            <div class="modal fade" id="detailsModal" tabindex="-1" aria-labelledby="detailsModalLabel"
+                aria-hidden="true">
+                <div class="modal-dialog modal-dialog-centered">
+                    <div class="modal-content">
+                        <div class="modal-header">
+                            <h5 class="modal-title" id="detailsModalLabel">Détails</h5>
+                            <button type="button" class="btn-close" data-bs-dismiss="modal"
+                                aria-label="Fermer"></button>
+                        </div>
+                        <div class="modal-body" id="detailsModalBody"></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Modal S'inscrire -->
+            <div class="modal fade" id="inscriptionModal" tabindex="-1" aria-labelledby="inscriptionModalLabel"
+                aria-hidden="true">
+                <div class="modal-dialog modal-dialog-centered modal-lg">
+                    <div class="modal-content">
+                        <div class="modal-header">
+                            <h5 class="modal-title" id="inscriptionModalLabel">S'inscrire</h5>
+                            <button type="button" class="btn-close" data-bs-dismiss="modal"
+                                aria-label="Fermer"></button>
+                        </div>
+                        <div class="d-flex justify-content-center">
+                            <div class="modal-body p-0">
+                                <div class="w-100 h-100">
+                                    <div class="p-4 shadow-none bg-light ">
+                                        <h5 class="text-uppercase fw-bold mb-4 " style="color:#800000;">
+                                            Formation demandée</h5>
+                                        <form>
+                                            <!-- Sélection séminaire -->
+                                            <div class="mb-3">
+                                                <select class="form-select">
+                                                    <option>Entreprenariat a l'état pure</option>
+                                                </select>
+                                            </div>
+                                            <!-- Type -->
+                                            <div class="mb-3">
+                                                <label class="form-label">Type*</label>
+                                                <div class="d-flex gap-3">
+                                                    <div>
+                                                        <input type="radio" id="civiliteP" name="civilite"
+                                                            value="Presientiel">
+                                                        <label for="civiliteP">Présentiel</label>
+                                                    </div>
+                                                    <div>
+                                                        <input type="radio" id="civiliteL" name="civilite"
+                                                            value="ligne">
+                                                        <label for="civiliteL">En ligne</label>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <!-- Civilité -->
+                                            <div class="mb-3">
+                                                <label class="form-label">Civilité*</label>
+                                                <div class="d-flex gap-3">
+                                                    <div>
+                                                        <input type="radio" id="civiliteM" name="civilite2" value="M">
+                                                        <label for="civiliteM">M.</label>
+                                                    </div>
+                                                    <div>
+                                                        <input type="radio" id="civiliteMme" name="civilite2"
+                                                            value="Mme">
+                                                        <label for="civiliteMme">Mme</label>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <!-- Champs avec icônes -->
+                                            <div class="mb-3 input-group">
+                                                <span class="input-group-text"><i class="fas fa-user"></i></span>
+                                                <input type="text" class="form-control" placeholder="Nom*" required>
+                                            </div>
+                                            <div class="mb-3 input-group">
+                                                <span class="input-group-text"><i class="fas fa-user"></i></span>
+                                                <input type="text" class="form-control" placeholder="Prénom*" required>
+                                            </div>
+                                            <div class="mb-3 input-group">
+                                                <span class="input-group-text"><i class="fas fa-flag"></i></span>
+                                                <select name="pays" class="form-select" required>
+                                                    <option value="">-- Sélectionnez un pays --</option>
+                                                    <option value="">-- Choisir un pays --</option>
+                                                    <option value="Afghanistan">Afghanistan</option>
+                                                    <option value="Afrique du Sud">Afrique du Sud</option>
+                                                    <option value="Albanie">Albanie</option>
+                                                    <option value="Algérie">Algérie</option>
+                                                    <option value="Allemagne">Allemagne</option>
+                                                    <option value="Andorre">Andorre</option>
+                                                    <option value="Angola">Angola</option>
+                                                    <option value="Arabie Saoudite">Arabie Saoudite</option>
+                                                    <option value="Argentine">Argentine</option>
+                                                    <option value="Arménie">Arménie</option>
+                                                    <option value="Australie">Australie</option>
+                                                    <option value="Autriche">Autriche</option>
+                                                    <option value="Azerbaïdjan">Azerbaïdjan</option>
+                                                    <option value="Bahamas">Bahamas</option>
+                                                    <option value="Bahreïn">Bahreïn</option>
+                                                    <option value="Bangladesh">Bangladesh</option>
+                                                    <option value="Belgique">Belgique</option>
+                                                    <option value="Bénin">Bénin</option>
+                                                    <option value="Bhoutan">Bhoutan</option>
+                                                    <option value="Biélorussie">Biélorussie</option>
+                                                    <option value="Bolivie">Bolivie</option>
+                                                    <option value="Bosnie-Herzégovine">Bosnie-Herzégovine</option>
+                                                    <option value="Botswana">Botswana</option>
+                                                    <option value="Brésil">Brésil</option>
+                                                    <option value="Brunei">Brunei</option>
+                                                    <option value="Bulgarie">Bulgarie</option>
+                                                    <option value="Burkina Faso">Burkina Faso</option>
+                                                    <option value="Burundi">Burundi</option>
+                                                    <option value="Cameroun">Cameroun</option>
+                                                    <option value="Canada">Canada</option>
+                                                    <option value="Chili">Chili</option>
+                                                    <option value="Chine">Chine</option>
+                                                    <option value="Chypre">Chypre</option>
+                                                    <option value="Colombie">Colombie</option>
+                                                    <option value="Comores">Comores</option>
+                                                    <option value="Congo">Congo</option>
+                                                    <option value="Corée du Sud">Corée du Sud</option>
+                                                    <option value="Côte d'Ivoire">Côte d'Ivoire</option>
+                                                    <option value="Croatie">Croatie</option>
+                                                    <option value="Danemark">Danemark</option>
+                                                    <option value="Djibouti">Djibouti</option>
+                                                    <option value="Égypte">Égypte</option>
+                                                    <option value="Émirats arabes unis">Émirats arabes unis</option>
+                                                    <option value="Équateur">Équateur</option>
+                                                    <option value="Espagne">Espagne</option>
+                                                    <option value="Estonie">Estonie</option>
+                                                    <option value="États-Unis">États-Unis</option>
+                                                    <option value="Éthiopie">Éthiopie</option>
+                                                    <option value="Finlande">Finlande</option>
+                                                    <option value="France">France</option>
+                                                    <option value="Gabon">Gabon</option>
+                                                    <option value="Gambie">Gambie</option>
+                                                    <option value="Géorgie">Géorgie</option>
+                                                    <option value="Ghana">Ghana</option>
+                                                    <option value="Grèce">Grèce</option>
+                                                    <option value="Guinée">Guinée</option>
+                                                    <option value="Guinée-Bissau">Guinée-Bissau</option>
+                                                    <option value="Guinée équatoriale">Guinée équatoriale</option>
+                                                    <option value="Haïti">Haïti</option>
+                                                    <option value="Hongrie">Hongrie</option>
+                                                    <option value="Inde">Inde</option>
+                                                    <option value="Indonésie">Indonésie</option>
+                                                    <option value="Irak">Irak</option>
+                                                    <option value="Iran">Iran</option>
+                                                    <option value="Irlande">Irlande</option>
+                                                    <option value="Islande">Islande</option>
+                                                    <option value="Israël">Israël</option>
+                                                    <option value="Italie">Italie</option>
+                                                    <option value="Japon">Japon</option>
+                                                    <option value="Jordanie">Jordanie</option>
+                                                    <option value="Kazakhstan">Kazakhstan</option>
+                                                    <option value="Kenya">Kenya</option>
+                                                    <option value="Koweït">Koweït</option>
+                                                    <option value="Lettonie">Lettonie</option>
+                                                    <option value="Liban">Liban</option>
+                                                    <option value="Libye">Libye</option>
+                                                    <option value="Lituanie">Lituanie</option>
+                                                    <option value="Luxembourg">Luxembourg</option>
+                                                    <option value="Madagascar">Madagascar</option>
+                                                    <option value="Malaisie">Malaisie</option>
+                                                    <option value="Mali">Mali</option>
+                                                    <option value="Maroc">Maroc</option>
+                                                    <option value="Maurice">Maurice</option>
+                                                    <option value="Mauritanie">Mauritanie</option>
+                                                    <option value="Mexique">Mexique</option>
+                                                    <option value="Monaco">Monaco</option>
+                                                    <option value="Mongolie">Mongolie</option>
+                                                    <option value="Mozambique">Mozambique</option>
+                                                    <option value="Namibie">Namibie</option>
+                                                    <option value="Népal">Népal</option>
+                                                    <option value="Niger">Niger</option>
+                                                    <option value="Nigéria">Nigéria</option>
+                                                    <option value="Norvège">Norvège</option>
+                                                    <option value="Nouvelle-Zélande">Nouvelle-Zélande</option>
+                                                    <option value="Oman">Oman</option>
+                                                    <option value="Ouzbékistan">Ouzbékistan</option>
+                                                    <option value="Pakistan">Pakistan</option>
+                                                    <option value="Palestine">Palestine</option>
+                                                    <option value="Panama">Panama</option>
+                                                    <option value="Pays-Bas">Pays-Bas</option>
+                                                    <option value="Pérou">Pérou</option>
+                                                    <option value="Philippines">Philippines</option>
+                                                    <option value="Pologne">Pologne</option>
+                                                    <option value="Portugal">Portugal</option>
+                                                    <option value="Qatar">Qatar</option>
+                                                    <option value="République centrafricaine">République centrafricaine
+                                                    </option>
+                                                    <option value="République tchèque">République tchèque</option>
+                                                    <option value="Roumanie">Roumanie</option>
+                                                    <option value="Royaume-Uni">Royaume-Uni</option>
+                                                    <option value="Russie">Russie</option>
+                                                    <option value="Rwanda">Rwanda</option>
+                                                    <option value="Sénégal">Sénégal</option>
+                                                    <option value="Serbie">Serbie</option>
+                                                    <option value="Singapour">Singapour</option>
+                                                    <option value="Slovaquie">Slovaquie</option>
+                                                    <option value="Slovénie">Slovénie</option>
+                                                    <option value="Somalie">Somalie</option>
+                                                    <option value="Soudan">Soudan</option>
+                                                    <option value="Sri Lanka">Sri Lanka</option>
+                                                    <option value="Suède">Suède</option>
+                                                    <option value="Suisse">Suisse</option>
+                                                    <option value="Syrie">Syrie</option>
+                                                    <option value="Tadjikistan">Tadjikistan</option>
+                                                    <option value="Tanzanie">Tanzanie</option>
+                                                    <option value="Tchad">Tchad</option>
+                                                    <option value="Thaïlande">Thaïlande</option>
+                                                    <option value="Tunisie">Tunisie</option>
+                                                    <option value="Turquie">Turquie</option>
+                                                    <option value="Ukraine">Ukraine</option>
+                                                    <option value="Uruguay">Uruguay</option>
+                                                    <option value="Venezuela">Venezuela</option>
+                                                    <option value="Vietnam">Vietnam</option>
+                                                    <option value="Yémen">Yémen</option>
+                                                    <option value="Zambie">Zambie</option>
+                                                    <option value="Zimbabwe">Zimbabwe</option>
+                                                </select>
+                                            </div>
+                                            <div class="mb-3 input-group">
+                                                <span class="input-group-text"><i class="fas fa-phone"></i></span>
+                                                <input type="text" class="form-control" placeholder="N° Téléphone"
+                                                    required>
+                                            </div>
+                                            <div class="mb-3 input-group">
+                                                <span class="input-group-text"><i class="fas fa-envelope"></i></span>
+                                                <input type="email" class="form-control" placeholder="Email*" required>
+                                            </div>
+                                            <div class="mb-3 input-group">
+                                                <span class="input-group-text"><i class="fas fa-briefcase"></i></span>
+                                                <input type="text" class="form-control" placeholder="Poste occupé*"
+                                                    required>
+                                            </div>
+                                            <div class="mb-3 input-group">
+                                                <span class="input-group-text"><i class="fas fa-building"></i></span>
+                                                <input type="text" class="form-control"
+                                                    placeholder="Organisme/Employeur*" required>
+                                            </div>
+                                            <div class="mb-3 input-group">
+                                                <span class="input-group-text"><i
+                                                        class="fas fa-calendar-alt"></i></span>
+                                                <input type="date" class="form-control" required>
+                                            </div>
+                                            <div class="mb-3 input-group">
+                                                <span class="input-group-text"><i
+                                                        class="fas fa-comment-dots"></i></span>
+                                                <textarea class="form-control" rows="3"
+                                                    placeholder="Commentaire"></textarea>
+                                            </div>
+                                            <!-- Captcha factice -->
+                                            <div class="form-check mb-3">
+                                                <input class="form-check-input" type="checkbox" id="notRobot">
+                                                <label class="form-check-label" for="notRobot">
+                                                    <i class="fa-solid fa-robot"
+                                                        style="color:#4CAF50; margin-right: 8px;"></i>
+                                                    Je ne suis pas un robot
+                                                </label>
+                                            </div>
+                                            <!-- Bouton -->
+                                            <div class="text-center">
+                                                <button class="btn btn-secondary px-5" type="submit">S'inscrire</button>
+                                            </div>
+                                        </form>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+
+                    </div>
+                </div>
+            </div>
+
+
+            <div class="card-wrapper" data-category-item="entrepreneuriat">
+                <div class="card text-center">
+                    <img src="img/technique de formtion/Mécanique industrielle.jpg" class="card-img-top"
+                        alt="Mécanique industrielle" />
+                    <div class="card-body">
+                        <h5 class="card-title">Mécanique industrielle</h5>
+                        <!-- ...existing code... -->
+                        <div class="btn-group">
+                            <button type="button" class="btn btn-primary btn-sm btn-details" data-bs-toggle="modal"
+                                data-bs-target="#detailsModal" data-title="Mécanique industrielle" data-description="
+<strong>CODE :</strong>IEC-T02<br>
+<strong>Durée :</strong> 02 semaines<br>
+<strong>Date :</strong> Du 07 au 18 mars<br>
+<strong>OBJECTIFS</strong><br>
+ <ul>
+    <li>Acquérir les connaissances, les habiletés nécessaires et les attitudes pour faire l'installation, l'entretien, la réparation, le dépannage et la modification de systèmes mécaniques, hydrauliques, pneumatiques, électrohydrauliques et électropneumatiques, assistés par ordinateurs ou par automates programmables.</li>
+    <li> Participer au montage de l'équipement d'une ligne de production ou à la mise en chantier d'une usine.</li>
+    <li> Posséder des notions d'électricité, d'électronique, de soudage, de tuyauterie, d'usinage, d'analyse de vibrations, de même qu'en automatisation,</li>
+    <li> Travailler avec de l'équipement ou des systèmes tels que les pompes, les presses, les ventilateurs, les variateurs et réducteurs de vitesse, les convoyeurs, les compacteurs, les compresseurs, les moteurs électriques, l'équipement de manutention et des machines industrielles de production.</li>
+ </ul>
+ 
+<strong>SUIVI POST FORMATION :</strong>
+<ul>
+<li>Les services d’IEC ne s’arrêtent pas au moment de la remise du certificat. l'institut met à votre disposition un accompagnement personnalisé continu qui prendra effet à compte de la cloture de la session des formations</li>
+</ul>
+">Détails</button>
+                            <button type="button" class="btn btn-secondary btn-sm btn-inscrire" data-bs-toggle="modal"
+                                data-bs-target="#inscriptionModal"
+                                data-title="Mécanique industrielle">S'inscrire</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card-wrapper" data-category-item="entrepreneuriat">
+                <div class="card text-center">
+                    <img src="img/technique de formtion/Gestion de maintenance.jpg" class="card-img-top"
+                        alt="Gestion de maintenance" />
+                    <div class="card-body">
+                        <h5 class="card-title">Gestion de maintenance</h5>
+                        <!-- ...existing code... -->
+                        <div class="btn-group">
+                            <button type="button" class="btn btn-primary btn-sm btn-details" data-bs-toggle="modal"
+                                data-bs-target="#detailsModal" data-title="Gestion de maintenance" data-description="
+<strong>CODE :</strong>  IEC-T03<br>
+<strong>Durée :</strong> 02 Semaines<br>
+<strong>Date :</strong>  Du 14 au 25 mars<br>
+<strong>OBJECTIFS</strong><br>
+ 
+<ul>
+    <li>Faire le point sur l'ensemble des missions du service et les méthodes de maintenance.</li>
+    <li>Identifier les enjeux technico économiques de la maintenance.</li>
+    <li> Adapter les différents moyens disponibles pour élaborer une démarche de progrès permettant une diminution des coûts de maintenance.</li>
+    <li> Identifier les méthodes et outils à mettre en place. Savoir se renseigner et gérer un logiciel de GMAO.</li>
+</ul>
+<strong>SUIVI POST FORMATION :</strong>
+<ul>
+<li> Les services d’IEC ne s’arrêtent pas au moment de la remise du certificat. l'institut met à votre disposition un accompagnement personnalisé continu qui prendra effet à compte de la cloture de la session des formations</li>
+</ul>
+">Détails</button>
+                            <button type="button" class="btn btn-secondary btn-sm btn-inscrire" data-bs-toggle="modal"
+                                data-bs-target="#inscriptionModal"
+                                data-title="Gestion de maintenance">S'inscrire</button>
+                        </div>
+                        <!-- ...existing code... -->
+                    </div>
+                </div>
+            </div>
+
+            <div class="card-wrapper" data-category-item="entrepreneuriat">
+                <div class="card text-center">
+                    <img src="img/technique de formtion/Gestion de production.png" class="card-img-top"
+                        alt="Gestion de production" />
+                    <div class="card-body">
+                        <h5 class="card-title">Gestion de production</h5>
+                        <div class="btn-group">
+                            <button type="button" class="btn btn-primary btn-sm btn-details" data-bs-toggle="modal"
+                                data-bs-target="#detailsModal" data-title="Gestion de production" data-description="
+<strong>CODE :</strong> IEC-T04<br>
+<strong>Durée :</strong> 02 semaines<br>
+<strong>Date :</strong> Du 28 mars au 8 avril<br>
+<strong>OBJECTIFS</strong><br>
+<ul>
+ <li> Piloter l'ensemble des flux de la chaîne de production des entreprises.</li>
+ <li>Maîtriser le processus de gestion de production.</li>
+
+<strong>CIBLE</strong>
+<ul>
+ <li>Techniciens production</li>
+ <li> Ingénieurs production</li>
+ <li> Responsables production</li>
+</ul>
+<strong>SUIVI POST FORMATION :</strong>
+<ul>
+<li>Les services d’IEC ne s’arrêtent pas au moment de la remise du certificat. l'institut met à votre disposition un accompagnement personnalisé continu qui prendra effet à compte de la cloture de la session des formations</li>
+</ul>
+">Détails</button>
+                            <button type="button" class="btn btn-secondary btn-sm btn-inscrire" data-bs-toggle="modal"
+                                data-bs-target="#inscriptionModal"
+                                data-title="Gestion de production">S'inscrire</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- MARKETING -->
+            <div class="card-wrapper" data-category-item="marketing">
+                <div class="card text-center">
+                    <img src="img/technique de formtion/Sécurité incendie.png" class="card-img-top"
+                        alt="Sécurité incendie" />
+                    <div class="card-body">
+                        <h5 class="card-title">Sécurité incendie</h5>
+                        <div class="btn-group">
+                            <button type="button" class="btn btn-primary btn-sm btn-details" data-bs-toggle="modal"
+                                data-bs-target="#detailsModal" data-title="Sécurité incendie" data-description="
+                            <strong>CODE :</strong>IEC-T05<br>
+                            <strong>Durée :</strong> 02 Semaines<br>
+                            <strong>Date :</strong> Du 04 au 15 avril<br>
+                            <strong>OBJECTIFS</strong><br>
+                             <ul>
+                            <li> Découvrir les risques incendie.</li>
+                            <li> Connaitre les consignes de sécurité.</li>
+                            <li> Connaitre et utiliser les moyens de sécurité dans l'entreprise.</li>
+                            <li> Être capable de réagir lors d'un début d'incendie, isoler les risques et prévenir les secours.</li>
+                            <li> Connaitre les règles essentielles de l'évacuation d'un bâtiment.</li>
+                            <li> Désignation du personnel : missions, techniques et consignes d'évacuation.</li>
+                            <li> Mettre en œuvre une tentative d'extinction à l'aide d'un extincteur.</li>
+                            </ul>
+                            <strong>  CIBLE</strong>
+                            <ul>
+                            <li>  Tout public</li>
+                            </ul>
+                            <strong>SUIVI POST FORMATION :</strong>
+                            <ul>
+                            <li>Les services d’IEC ne s’arrêtent pas au moment de la remise du certificat. l'institut met à votre disposition un accompagnement personnalisé continu qui prendra effet à compte de la cloture de la session des formations</li>
+                            </ul>
+                            ">Détails</button>
+                            <a href="Formation_e_inscription.html" class="btn btn-secondary btn-sm">S'inscrire</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card-wrapper" data-category-item="marketing">
+                <div class="card text-center">
+                    <img src="img/technique de formtion/Conception et dessin.jpg" class="card-img-top"
+                        alt="Conception et dessin" />
+                    <div class="card-body">
+                        <h5 class="card-title">Conception et dessin</h5>
+                        <div class="btn-group">
+                            <button type="button" class="btn btn-primary btn-sm btn-details" data-bs-toggle="modal"
+                                data-bs-target="#detailsModal" data-title="Conception et dessin" data-description="
+<strong>CODE :</strong>  IEC-T06<br>
+<strong>Durée :</strong> 02 Semaines<br>
+<strong>Date :</strong>  Du 02 Au 13 Mai<br>
+<strong>OBJECTIFS</strong><br>
+<ul>
+ <li> maîtriser l'utilisation d'outils informatiques tels que des logiciels de DAO et de CDAO ;</li>
+ <li>préparer des modèles, des plans et des dessins tout en rassemblant des informations techniques connexes ;</li>
+ <li> effectuer des recherches d'information et assurer la concordance des documents liés aux projets sur lesquels vous travaillez.</li>
+</ul>
+<strong>CIBLE</strong>
+<ul>
+<li>Tout public</li>
+</ul>
+<strong>SUIVI POST FORMATION :</strong>
+<ul>
+<li>Les services d’IEC ne s’arrêtent pas au moment de la remise du certificat. l'institut met à votre disposition un accompagnement personnalisé continu qui prendra effet à compte de la cloture de la session des formations</li>
+</ul>
+">Détails</button>
+                            <button type="button" class="btn btn-secondary btn-sm btn-inscrire" data-bs-toggle="modal"
+                                data-bs-target="#inscriptionModal" data-title="Conception et dessin">S'inscrire</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card-wrapper" data-category-item="marketing">
+                <div class="card text-center">
+                    <img src="img/technique de formtion/Gestion et gestion des risques.jpg" class="card-img-top"
+                        alt="Gestion et gestion des risques" />
+                    <div class="card-body">
+                        <h5 class="card-title">Gestion et gestion des risques</h5>
+                        <div class="btn-group">
+                            <button type="button" class="btn btn-primary btn-sm btn-details" data-bs-toggle="modal"
+                                data-bs-target="#detailsModal" data-title=" Gestion et gestion des risques"
+                                data-description="
+<strong>CODE :</strong>IEC-T07<br>
+<strong>Durée :</strong> 02 semaines<br>
+<strong>Date :</strong> Du 06 au 17 juin<br>
+<strong>OBJECTIFS</strong><br>
+<ul>
+ <li>Décrypter le vocabulaire et les enjeux du management des risquesIdentifier les étapes-clés de l'analyse et de la gestion des risquesConstruire son plan de gestion des risques</li>
+</ul>
+<strong>CIBLE</strong>
+<ul>
+    <li>Chefs d'établissement</li>
+    <li>Risk Managers</li>
+    <li>Compliance Officers Responsables QSE</li>
+</ul>
+ 
+<strong>SUIVI POST FORMATION :</strong>
+<ul>
+<li>Les services d’IEC ne s’arrêtent pas au moment de la remise du certificat. l'institut met à votre disposition un accompagnement personnalisé continu qui prendra effet à compte de la cloture de la session des formations</li>
+</ul>
+">Détails</button>
+                            <button type="button" class="btn btn-secondary btn-sm btn-inscrire" data-bs-toggle="modal"
+                                data-bs-target="#inscriptionModal"
+                                data-title="Gestion et gestion des risques">S'inscrire</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card-wrapper" data-category-item="marketing">
+                <div class="card text-center">
+                    <img src="img/technique de formtion/Risques chimiques.jpg" class="card-img-top"
+                        alt="Risques chimiques" />
+                    <div class="card-body">
+                        <h5 class="card-title">Risques chimiques</h5>
+                        <div class="btn-group">
+                            <button type="button" class="btn btn-primary btn-sm btn-details" data-bs-toggle="modal"
+                                data-bs-target="#detailsModal" data-title="Risques chimiques" data-description="
+<strong>CODE :</strong>  IEC-T08<br>
+<strong>Durée :</strong> 02 semaines<br>
+<strong>Date :</strong> Du 06 au 17 juin<br>
+<strong>OBJECTIFS</strong><br>
+<ul>
+ <li>Reconnaître les produits chimiques par leur étiquette « Identifier les informations disponibles sur les produits dangereux ».</li>
+ <li> Connaître les sources de danger des produits chimiques et les moyens de prévention et de protection élémentaires en particulier lors des manipulations.</li>
+ <li> Appliquer les réglementations nationales</li>
+</ul>
+<strong>CIBLE</strong>
+<ul>
+ <li>Coordinateur/ animateur HSE</li>
+ <li> Responsable maintenance</li>
+ <li> Responsable opérationnel</li>
+ <li> Toute personne souhaitant un complément d'information sur le risque chimique</li>
+</ul>
+<strong>SUIVI POST FORMATION :</strong>
+<ul>
+<li>Les services d’IEC ne s’arrêtent pas au moment de la remise du certificat. l'institut met à votre disposition un accompagnement personnalisé continu qui prendra effet à compte de la cloture de la session des formations</li>
+</ul>
+">Détails</button>
+                            <button type="button" class="btn btn-secondary btn-sm btn-inscrire" data-bs-toggle="modal"
+                                data-bs-target="#inscriptionModal" data-title="Risques chimiques">S'inscrire</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- FINANCE -->
+            <div class="card-wrapper" data-category-item="finance">
+                <div class="card text-center">
+                    <img src="img/technique de formtion/Secourisme et sécurité au travail.jpg" class="card-img-top"
+                        alt="Secourisme et sécurité au travail" />
+                    <div class="card-body">
+                        <h5 class="card-title">Secourisme et sécurité au travail</h5>
+                        <div class="btn-group">
+                            <button type="button" class="btn btn-primary btn-sm btn-details" data-bs-toggle="modal"
+                                data-bs-target="#detailsModal" data-title="Secourisme et sécurité au travail"
+                                data-description="
+<strong>CODE :</strong>IEC-T09<br>
+<strong>Durée :</strong> 02 semaines<br>
+<strong>Date :</strong>  Du 4 au 15 juillet<br>
+<strong>OBJECTIFS</strong><br>
+<ul>
+    <li> Intervenir face à une situation d'accident du travail, dans le respect de l'organisation de l'entreprise et des procédures spécifiques fixées en matière de prévention.</li>
+    <li> Mettre en application ses compétences de Sauveteur secouriste du travail (SST) au service de la prévention des risques professionnels dans son entreprise.</li>
+ </ul>
+<strong>CIBLE</strong>
+<ul>
+    <li>Toute personne qui, au sein d'une entreprise, souhaite se former aux gestes de premiers secours et également participer à la prévention des accidents du travail.</li>
+ </ul>
+<strong>SUIVI POST FORMATION :</strong>
+<ul>
+<li>Les services d’IEC ne s’arrêtent pas au moment de la remise du certificat. l'institut met à votre disposition un accompagnement personnalisé continu qui prendra effet à compte de la cloture de la session des formations</li>
+</ul>
+">Détails</button>
+                            <button type="button" class="btn btn-secondary btn-sm btn-inscrire" data-bs-toggle="modal"
+                                data-bs-target="#inscriptionModal"
+                                data-title="Secourisme et sécurité au travail">S'inscrire</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card-wrapper" data-category-item="finance">
+                <div class="card text-center">
+                    <img src="img/technique de formtion/La régulation face au désordre de l'information.jpg"
+                        class="card-img-top" alt="La régulation face au désordre de l'information" />
+                    <div class="card-body">
+                        <h5 class="card-title">La régulation face au désordre de l'information</h5>
+                        <div class="btn-group">
+                            <button type="button" class="btn btn-primary btn-sm btn-details" data-bs-toggle="modal"
+                                data-bs-target="#detailsModal"
+                                data-title="La régulation face au désordre de l'information" data-description="
+<strong>CODE :</strong> IEC-T10<br>
+<strong>Durée :</strong> 02 semaines<br>
+<strong>Date :</strong> Du 01 au 12 août<br>
+ 
+<strong>CIBLE</strong>
+<ul>
+ <li>Tout public</li>
+ </ul>
+<strong>SUIVI POST FORMATION :</strong>
+<ul>
+<li>Les services d’IEC ne s’arrêtent pas au moment de la remise du certificat. l'institut met à votre disposition un accompagnement personnalisé continu qui prendra effet à compte de la cloture de la session des formations</li>
+</ul>
+">Détails</button>
+                            <button type="button" class="btn btn-secondary btn-sm btn-inscrire" data-bs-toggle="modal"
+                                data-bs-target="#inscriptionModal"
+                                data-title="La régulation face au désordre de l'information">S'inscrire</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card-wrapper" data-category-item="finance">
+                <div class="card text-center">
+                    <img src="img/technique de formtion/Transactions commerciales électroniques.png"
+                        class="card-img-top" alt="Transactions commerciales électroniques : le contrat" />
+                    <div class="card-body">
+                        <h5 class="card-title">Transactions commerciales électroniques : le contrat</h5>
+                        <div class="btn-group">
+                            <button type="button" class="btn btn-primary btn-sm btn-details" data-bs-toggle="modal"
+                                data-bs-target="#detailsModal"
+                                data-title="Transactions commerciales électroniques : le contrat" data-description="
+<strong>CODE :</strong>  IEC-T11<br>
+<strong>Durée :</strong> 02 semaines<br>
+<strong>Date :</strong>  Du 05 au 16 septembre<br>
+<strong>OBJECTIFS</strong><br>
+ 
+<strong>CIBLES PUBLIQUES</strong>
+<ul>
+     <li>Tout public</li>
+</ul>
+<strong>SUIVI POST FORMATION :</strong>
+<ul>
+<li>Les services d’IEC ne s’arrêtent pas au moment de la remise du certificat. l'institut met à votre disposition un accompagnement personnalisé continu qui prendra effet à compte de la cloture de la session des formations</li>
+</ul>
+">Détails</button>
+                            <button type="button" class="btn btn-secondary btn-sm btn-inscrire" data-bs-toggle="modal"
+                                data-bs-target="#inscriptionModal"
+                                data-title="Transactions commerciales électroniques : le contrat">S'inscrire</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+
+
+
+
+    <!-- code end -->
+
+
+
+    <!-- Footer Start -->
+    <div class="footer-video-wrapper position-relative overflow-hidden text-white">
+        <!-- Vidéo en arrière-plan -->
+        <video class="footer-video position-absolute w-100 h-100 object-fit-cover" autoplay muted loop playsinline>
+            <source src="videos_IEC/videos_footer.mp4" type="video/mp4">
+            Votre navigateur ne supporte pas la vidéo.
+        </video>
+
+        <!-- Contenu réel du footer -->
+        <div class="footer-content position-relative" style="z-index: 1;">
+            <div class="container py-5">
+                <div class="row g-5">
+                    <!-- Colonne 1 -->
+                    <div class="col-md-6 col-lg-6 col-xl-3 d-flex justify-content-end align-items-start">
+                        <img src="img/LOGO_IEC_COVE_011_IEC png.png" alt="Description de l'image" class="img-fluid"
+                            style="color: white;" width="250" height="250">
+                    </div>
+
+                    <!-- Colonne 2 -->
+                    <div class="col-md-6 col-lg-6 col-xl-3">
+                        <div class="footer-item d-flex flex-column">
+                            <h4 class="text-white mb-4">EXPLORER</h4>
+                            <a href="index.html" class="text-white mb-2">Accueil</a>
+                            <a href="#" class="text-white mb-2">Formations</a>
+                            <a href="#" class="text-white mb-2">Cycles</a>
+                            <a href="#" class="text-white mb-2">Séminaires</a>
+                            <a href="#" class="text-white">Contact</a>
+                        </div>
+                    </div>
+
+                    <!-- Colonne 3 -->
+                    <div class="col-md-6 col-lg-6 col-xl-3">
+                        <div class="footer-item d-flex flex-column">
+                            <h4 class="text-white mb-4">CONTACTS</h4>
+                            <a href="#" class="text-white"><i class="fa fa-map-marker-alt me-2"></i> 53-55
+                                Avenue de
+                                Paris, Tunis</a>
+                            <a href="mailto:contact@internationaleliteconsulting.com" class="text-white"><i
+                                    class="fas fa-envelope me-2"></i>
+                                contact@internationaleliteconsulting.com</a>
+                            <a href="tel:+21655968927" class="text-white"><i class="fas fa-phone me-2"></i> +216
+                                55
+                                968
+                                927</a>
+                            <a href="#" class="text-white"><i class="fas fa-lock me-2"></i> Lundi - Samedi</a>
+                            <a href="#" class="text-white"><i class="fas fa-clock me-2"></i> 08:00 – 20:00</a>
+                        </div>
+                    </div>
+
+                    <!-- Colonne 4 -->
+                    <div class="col-md-6 col-lg-6 col-xl-3">
+                        <div class="footer-item d-flex flex-column align-items-end">
+                            <p class="mb-3">S'INSCRIRE A LA NEWSLETTER</p>
+                            <div class="position-relative w-100" style="max-width: 400px;">
+                                <input class="form-control rounded-pill w-100 py-3 ps-4 pe-5" type="text"
+                                    placeholder="Enter your email">
+                                <button type="button"
+                                    class="btn btn-secondary rounded-pill position-absolute top-0 end-0 py-2 mt-2 me-2">Subscribe</button>
+                            </div>
+                            <div class="mt-4 d-flex justify-content-end w-100" style="max-width: 400px;">
+                                <a class="btn btn-secondary btn-md-square rounded-circle me-3"
+                                    href="https://www.facebook.com/InternationalEliteConsulting/"><i
+                                        class="fab fa-facebook-f text-white"></i></a>
+                                <a class="btn btn-secondary btn-md-square rounded-circle me-3"
+                                    href="https://x.com/iecconsulting"><i class="fab fa-twitter text-white"></i></a>
+                                <a class="btn btn-secondary btn-md-square rounded-circle me-3"
+                                    href="https://www.instagram.com/internationaleliteconsulting/?hl=fr"><i
+                                        class="fab fa-instagram text-white"></i></a>
+                                <a class="btn btn-secondary btn-md-square rounded-circle me-3"
+                                    href="https://www.linkedin.com/company/international-%C3%A9lite-consulting/?originalSubdomain=tn"><i
+                                        class="fab fa-linkedin-in text-white"></i></a>
+                                <a class="btn btn-secondary btn-md-square rounded-circle me-0"
+                                    href="https://www.youtube.com/channel/UCd79H53vNvVFnfIXey6L8IA"><i
+                                        class="fab fa-youtube text-white"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer End -->
+
+    <!-- Copyright Start -->
+    <div class="container-fluid copyright py-4">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-auto text-center">
+                    <span class="text-body">
+                        <a href="#" class="border-bottom text-white">
+                            <i class="fas fa-copyright text-light me-2"></i>
+                            International Elite Consulting
+                        </a>, Tous droits réservés.
+                    </span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Copyright End -->
+
+
+    <!-- Back to Top -->
+    <a href="#" class="btn btn-secondary btn-lg-square rounded-circle back-to-top"><i class="fa fa-arrow-up"></i></a>
+
+
+    <!-- JavaScript Libraries -->
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.4/jquery.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="lib/wow/wow.min.js"></script>
+    <script src="lib/easing/easing.min.js"></script>
+    <script src="lib/waypoints/waypoints.min.js"></script>
+    <script src="lib/counterup/counterup.min.js"></script>
+    <script src="lib/owlcarousel/owl.carousel.min.js"></script>
+
+
+    <!-- Template Javascript -->
+    <script src="js/main.js"></script>
+    // Initial display: show all content when the page loads
+    filterContent('all');
+
+    // Add event listeners to filter buttons
+    filterBtns.forEach(btn => {
+    btn.addEventListener('click', function () {
+    // Remove 'active' class from all buttons
+    filterBtns.forEach(b => b.classList.remove('active'));
+    // Add 'active' class to the clicked button
+    this.classList.add('active');
+
+    const category = this.getAttribute('data-category');
+    filterContent(category);
+    });
+    });
+    });
+    </script>
+
+
+    <script>
+        document.querySelectorAll('.btn-details').forEach(btn => {
+            btn.addEventListener('click', function () {
+                const titre = this.getAttribute('data-title');
+                let description = this.getAttribute('data-description');
+                document.getElementById('detailsModalLabel').textContent = titre;
+                if (description) {
+                    // Ajout des icônes pour Durée et Date
+                    description = description
+                        .replace(/Durée\s*:/gi, '<i class="fas fa-clock"></i> <strong>Durée :</strong>')
+                        .replace(/Date\s*:/gi, '<i class="fas fa-calendar-alt"></i> <strong>Date :</strong>');
+                    document.getElementById('detailsModalBody').innerHTML = description;
+                } else {
+                    document.getElementById('detailsModalBody').innerHTML = "<p>Contenu détaillé pour <b>" + titre + "</b>.</p>";
+                }
+            });
+        });
+        document.querySelectorAll('.btn-inscrire').forEach(btn => {
+            btn.addEventListener('click', function () {
+                const titre = this.getAttribute('data-title');
+                document.getElementById('inscriptionModalLabel').textContent = "S'inscrire à " + titre;
+            });
+        });
+    </script>
+
+
+    <!-- les icones -->
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            document.querySelectorAll('.btn-details').forEach(btn => {
+                btn.addEventListener('click', function () {
+                    const titre = this.getAttribute('data-title');
+                    const description = this.getAttribute('data-description');
+
+                    const modalTitle = document.getElementById('detailsModalLabel');
+                    modalTitle.textContent = titre;
+
+                    const modalBody = document.getElementById('detailsModalBody');
+                    if (modalBody && description) {
+                        const codeMatch = description.match(/<strong>\s*CODE\s*:?\s*<\/strong>\s*([^<]*)/i);
+                        const dureeMatch = description.match(/<(strong|span)[^>]*>\s*Durée\s*:?\s*<\/\1>\s*([^<]*)/i);
+                        const dateMatch = description.match(/<(strong|span)[^>]*>\s*Date\s*:?\s*<\/\1>\s*([^<]*)/i);
+                        const objectifsMatch = description.match(/<strong>\s*OBJECTIFS\s*<\/strong>(.*?)<ul>(.*?)<\/ul>/is);
+                        const cibleMatch = description.match(/<strong>\s*CIBLE[S]?\s*<\/strong>(.*?)<ul>(.*?)<\/ul>/is);
+                        const suiviMatch = description.match(/<strong>\s*SUIVI POST FORMATION\s*:?\s*<\/strong>(.*?)<ul>(.*?)<\/ul>/is);
+
+                        const formattedContent = `
+                    <div class="modal-info-header bg-light p-4 mb-4 rounded">
+                        <div class="info-item mb-3 d-flex align-items-center">
+                            <i class="fas fa-bookmark text-primary me-2"></i>
+                            <span><strong>CODE:</strong> ${codeMatch ? codeMatch[1].trim() : ''}</span>
+                        </div>
+                        <div class="info-item mb-3 d-flex align-items-center">
+                            <i class="fas fa-clock text-primary me-2"></i>
+                            <span><strong>Durée:</strong> ${dureeMatch ? dureeMatch[2].trim() : ''}</span>
+                        </div>
+                        <div class="info-item d-flex align-items-center">
+                            <i class="fas fa-calendar-alt text-primary me-2"></i>
+                            <span><strong>Date:</strong> ${dateMatch ? dateMatch[2].trim() : ''}</span>
+                        </div>
+                    </div>
+
+                    <div class="section-block">
+                        <div class="section-title">
+                            <i class="fas fa-bullseye"></i>
+                            <h5 class="mb-0">OBJECTIFS</h5>
+                        </div>
+                        <ul class="list-unstyled ps-4">
+                            ${objectifsMatch ? objectifsMatch[2] : ''}
+                        </ul>
+                    </div>
+
+                    <div class="section-block">
+                        <div class="section-title">
+                            <i class="fas fa-users"></i>
+                            <h5 class="mb-0">CIBLE</h5>
+                        </div>
+                        <ul class="list-unstyled ps-4">
+                            ${cibleMatch ? cibleMatch[2] : ''}
+                        </ul>
+                    </div>
+
+                    <div class="section-block">
+                        <div class="section-title">
+                            <i class="fas fa-graduation-cap"></i>
+                            <h5 class="mb-0">SUIVI POST FORMATION</h5>
+                        </div>
+                        <ul class="list-unstyled ps-4">
+                            ${suiviMatch ? suiviMatch[2] : ''}
+                        </ul>
+                    </div>
+                `;
+
+                        modalBody.innerHTML = formattedContent;
+                    }
+                });
+            });
+        });
+
+    </script>
+
+
+    <script>
+        // Sélectionne tous les boutons "Détails"
+        document.querySelectorAll('.btn-details').forEach(button => {
+            button.addEventListener('click', () => {
+                // Récupère le titre et la description
+                const title = button.getAttribute('data-title');
+                const description = button.getAttribute('data-description');
+
+                // Met à jour le contenu de la modale
+                document.getElementById('detailsModalLabel').innerHTML = title;
+                document.getElementById('detailsModalBody').innerHTML = description;
+            });
+        });
+    </script>
+
+</body>
+
+</html>

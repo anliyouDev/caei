@@ -1,0 +1,1494 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="utf-8" />
+    <link rel="Icon" href="img/logo-footer_IEC.png">
+    <title>International Elite Consulting  </title> 
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700;900&family=Montserrat:wght@400;700;900&display=swap"
+        rel="stylesheet" />
+
+    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.15.4/css/all.css" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.4.1/font/bootstrap-icons.css" rel="stylesheet" />
+
+    <link href="lib/animate/animate.min.css" rel="stylesheet" />
+    <link href="lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet" />
+
+    <link href="css/bootstrap.min.css" rel="stylesheet" />
+
+    <!-- Google Web Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,400;0,700;0,900;1,400;1,700;1,900&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+
+    <!-- Icon Font Stylesheet -->
+    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.15.4/css/all.css" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.4.1/font/bootstrap-icons.css" rel="stylesheet">
+
+    <!-- Libraries Stylesheet -->
+    <link href="lib/animate/animate.min.css" rel="stylesheet">
+    <link href="lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet">
+
+
+    <!-- Customized Bootstrap Stylesheet -->
+    <link href="css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Template Stylesheet -->
+    <link href="css/style.css" rel="stylesheet">
+
+    <!-- template de contact et catalogue de formation -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css" />
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+        integrity="sha512-..." crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+        integrity="sha512-..." crossorigin="an1onymous" />
+
+
+    <style>
+        body {
+            font-family: 'Lato', sans-serif;
+        }
+
+        .category-buttons a {
+            margin: 5px;
+            cursor: pointer;
+            transition: background-color 0.3s, color 0.3s;
+        }
+
+        .category-buttons a.active,
+        .category-buttons a:hover {
+            background-color: #800000;
+            color: white !important;
+            border-color: #800000 !important;
+        }
+
+        /* Conteneur des cartes pour Flexbox */
+        .row.category-section {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1.5rem;
+            justify-content: center;
+            background-color: #f8f9fa;
+            padding: 2rem;
+            border-radius: 1rem;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+            margin: 2rem 0;
+        }
+
+        .category-section .card-wrapper {
+            display: flex;
+            margin-bottom: 1rem;
+            height: 100%;
+            flex: 1 1 auto;
+        }
+
+        /* Responsive – largeur des cartes */
+        .category-section .card-wrapper {
+            flex: 0 0 100%;
+            max-width: 100%;
+        }
+
+        @media (min-width: 576px) {
+            .category-section .card-wrapper {
+                flex: 0 0 100%;
+                max-width: 100%;
+            }
+        }
+
+        @media (min-width: 768px) {
+            .category-section .card-wrapper {
+                flex: 0 0 calc(50% - 0.75rem);
+                max-width: calc(50% - 0.75rem);
+            }
+        }
+
+        @media (min-width: 992px) {
+            .category-section .card-wrapper {
+                flex: 0 0 calc(33.333% - 1rem);
+                max-width: calc(33.333% - 1rem);
+            }
+        }
+
+        /* Cartes */
+        .card {
+            display: flex;
+            flex-direction: column;
+            height: 100%;
+            width: 100%;
+            background-color: white;
+            color: #000;
+            border: none;
+            border-radius: 0.5rem;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+            transition: transform 0.2s, box-shadow 0.3s;
+        }
+
+        /* Image de la carte */
+        .card-img-top {
+            height: 180px;
+            width: 100%;
+            object-fit: cover;
+            border-top-left-radius: 0.375rem;
+            border-top-right-radius: 0.375rem;
+        }
+
+        /* Corps de la carte (titre + boutons) */
+        .card-body {
+            flex-grow: 1;
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-start;
+            padding: 15px;
+            gap: 10px;
+        }
+
+        /* Titre */
+        .card-title {
+            color: #000;
+            margin-bottom: 10px;
+            font-size: 0.85rem;
+            font-weight: bold;
+            line-height: 1.2;
+            text-transform: uppercase;
+            text-align: center;
+            transition: color 0.3s;
+        }
+
+        /* Groupe de boutons côte à côte */
+        .card-body .btn-group {
+            display: flex;
+            justify-content: space-between;
+            gap: 0.4rem;
+        }
+
+        /* Bouton Détails en marron clair */
+        .card-body .btn-primary {
+            background-color: #8B4513;
+            border-color: #8B4513;
+            color: white;
+            padding: 0.375rem 0.75rem;
+            font-size: 0.75rem;
+            font-weight: bold;
+            text-transform: uppercase;
+            flex: 1;
+            text-align: center;
+            text-decoration: none;
+            border-radius: 0.375rem;
+            transition: background-color 0.3s, border-color 0.3s;
+        }
+
+        .card-body .btn-primary:hover {
+            background-color: #A0522D;
+            border-color: #A0522D;
+            color: white;
+        }
+
+        /* Bouton S'inscrire en rouge foncé */
+        .card-body .btn-secondary {
+            background-color: #800000;
+            border-color: #800000;
+            color: white;
+            padding: 0.375rem 0.75rem;
+            font-size: 0.75rem;
+            font-weight: bold;
+            text-transform: uppercase;
+            flex: 1;
+            text-align: center;
+            text-decoration: none;
+            border-radius: 0.375rem;
+            transition: background-color 0.3s, border-color 0.3s;
+        }
+
+        .card-body .btn-secondary:hover {
+            background-color: #A00000;
+            border-color: #A00000;
+            color: white;
+        }
+
+        /* Hover sur carte */
+        .card:hover {
+            transform: scale(1.02);
+            box-shadow: 0 4px 16px rgba(0, 0, 0, 0.15);
+        }
+
+        .card:hover .card-title {
+            color: #000 !important;
+        }
+
+        /* topbar */
+        .topbar {
+            background: linear-gradient(90deg, #0b3a13, #800000);
+        }
+
+        /* Pour que le texte soit bien visible */
+        .topbar a {
+            color: #f8f9fa;
+            text-decoration: none;
+        }
+
+        .topbar a:hover {
+            color: #ffd6d6;
+        }
+
+        /* Petite amélioration des icônes */
+        .topbar i {
+            margin-right: 5px;
+        }
+
+        /* style des contenu details */
+
+        /* Centrer et styliser le titre du modal */
+        #detailsModal .modal-title {
+            text-align: center;
+            font-weight: bold;
+            color: #800000;
+            width: 100%;
+        }
+
+        #detailsModal .modal-dialog {
+            max-width: 600px;
+            width: 95%;
+            margin: auto;
+        }
+
+        #detailsModal .modal-body ul {
+            text-align: left;
+            margin: 0 0 1rem 0;
+            padding-left: 1.2rem;
+            list-style: disc inside;
+        }
+
+        #detailsModal .modal-body strong {
+            display: block;
+            margin-top: 1.2em;
+            margin-bottom: 0.5em;
+            font-size: 1.08em;
+            color: #800000;
+            text-align: left;
+        }
+
+        #detailsModal .modal-body {
+            text-align: center;
+            font-size: 1rem;
+            line-height: 1.6;
+            padding: 2rem;
+        }
+
+        /* Styliser le code */
+        #detailsModal .modal-body strong {
+            color: #111;
+            font-weight: bold;
+        }
+
+        /* Icônes pour durée et date */
+        #detailsModal .fa-clock,
+        #detailsModal .fa-calendar-alt {
+            color: #800000;
+            margin-right: 6px;
+            font-size: 1.1em;
+            vertical-align: middle;
+        }
+
+        #detailsModal .modal-content {
+            padding: 0.5rem 0;
+        }
+
+        /* Bouton Détails stylisé */
+        .btn-details {
+            font-weight: bold;
+            letter-spacing: 1px;
+            background: #fff;
+            color: #fefefe !important;
+            border: 2px solid #800000;
+            transition: background 0.3s, color 0.3s;
+        }
+
+        .btn-details:hover {
+            background: #800000;
+            color: #fff !important;
+        }
+
+        /* style du formulaire */
+
+        /* À placer dans ton fichier CSS ou dans un <style> */
+        .bg-light {
+            background: #f8f9fa !important;
+        }
+
+        .shadow {
+            box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, .10) !important;
+        }
+
+        .rounded {
+            border-radius: 1rem !important;
+        }
+
+        input,
+        select,
+        textarea {
+            background: #fff !important;
+        }
+
+        .form-wrapper {
+            background-color: #f8f9fa;
+            border-radius: 1rem;
+            padding: 2rem;
+            width: 100%;
+            max-width: 700px;
+            box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.1);
+            margin: 0 auto;
+        }
+
+        /* MODALE (POP-UP) GÉNÉRALE */
+        .modal {
+            display: none;
+            position: fixed;
+            z-index: 9999;
+            left: 0;
+            top: 0;
+            width: 100%;
+            height: 100%;
+            overflow: auto;
+            background-color: rgba(0, 0, 0, 0.6);
+
+
+        }
+
+        /* CONTENU DE LA MODALE */
+        .modal-content {
+            background-color: #fff;
+            padding: 30px;
+            padding: 30px;
+            border-radius: 10px;
+            width: 90%;
+            max-width: 500px;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+            font-family: 'Arial', sans-serif;
+        }
+
+        /* TITRE DE LA MODALE */
+        .modal-content h2 {
+            margin-bottom: 20px;
+            text-align: center;
+            color: #800000;
+        }
+
+        /* FORMULAIRE */
+        .modal-content form {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        /* LABELS */
+        .modal-content label {
+            font-weight: bold;
+            color: #333;
+        }
+
+        /* INPUTS */
+        .modal-content input,
+        .modal-content select {
+            padding: 10px;
+            border: 1px solid #ccc;
+            border-radius: 6px;
+            font-size: 14px;
+        }
+
+        /* BOUTON DE SOUMISSION */
+        .modal-content button {
+            background-color: #800000;
+            color: white;
+            border: none;
+            padding: 12px;
+            border-radius: 6px;
+            cursor: pointer;
+            font-weight: bold;
+            transition: background-color 0.3s ease;
+        }
+
+        .modal-content button:hover {
+            background-color: #a00000;
+        }
+
+        /* BOUTON FERMER */
+        .close {
+            color: #aaa;
+            float: right;
+            font-size: 28px;
+            font-weight: bold;
+            margin-top: -20px;
+            cursor: pointer;
+        }
+
+        .close:hover {
+            color: black;
+        }
+
+        /* pour les icones  */
+
+
+
+        .info-header {
+            background: #f8f9fa;
+            border-radius: 8px;
+            padding: 1.5rem;
+            margin-bottom: 2rem;
+        }
+
+        .info-row {
+            margin-bottom: 1rem;
+            text-align: left;
+        }
+
+        .info-row:last-child {
+            margin-bottom: 0;
+        }
+
+        .info-item {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .info-item i {
+            color: #800000;
+            font-size: 1.2em;
+            width: 25px;
+        }
+
+        .info-item strong {
+            margin-right: 0.5rem;
+            color: #333;
+        }
+
+        .section-block {
+            margin-bottom: 2rem;
+        }
+
+        .section-title {
+            display: flex;
+            align-items: center;
+            color: #800000;
+            border-bottom: 2px solid #800000;
+            padding-bottom: 0.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .section-title i {
+            margin-right: 0.5rem;
+            font-size: 1.2em;
+        }
+    </style>
+
+    <!-- autre style -->
+    <style>
+        /* Style pour la modale des détails */
+        .modal-info-header {
+            background-color: #f8f9fa;
+            border-radius: 8px;
+        }
+
+        .info-item {
+            color: #333;
+        }
+
+        .info-item i {
+            color: #800000;
+            width: 24px;
+        }
+
+        .section-block {
+            margin-bottom: 2rem;
+        }
+
+        .section-title {
+            display: flex;
+            align-items: center;
+            color: #800000;
+            border-bottom: 2px solid #800000;
+            padding-bottom: 0.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .section-title i {
+            margin-right: 0.5rem;
+            font-size: 1.2em;
+        }
+
+        .section-block ul {
+            margin-bottom: 0;
+        }
+
+        .section-block li {
+            margin-bottom: 0.5rem;
+            position: relative;
+            padding-left: 1.5rem;
+        }
+
+        .section-block li:before {
+            content: "•";
+            color: #800000;
+            position: absolute;
+            left: 0;
+        }
+
+
+
+        /* Style pour la modale d'inscription */
+        .modal-dialog.modal-dialog-centered {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            max-width: 800px;
+            /* Ajustez selon vos besoins */
+            margin: 1.75rem auto;
+        }
+
+        .modal-content {
+            width: 100%;
+            margin: auto;
+            border-radius: 15px;
+        }
+
+        .modal-body {
+            width: 100%;
+            max-width: 600px;
+            /* Ajustez selon vos besoins */
+            margin: auto;
+            padding: 2rem !important;
+        }
+
+        /* Assurer que le contenu du formulaire est bien centré */
+        .modal-body .w-100 {
+            max-width: 100%;
+            margin: auto;
+        }
+
+        /* Style pour le conteneur du formulaire */
+        .bg-light {
+            border-radius: 10px;
+            padding: 2rem;
+        }
+
+        /* Style responsive */
+        @media (max-width: 768px) {
+            .modal-dialog {
+                margin: 1rem;
+            }
+
+            .modal-body {
+                padding: 1rem !important;
+            }
+        }
+    </style>
+    <!-- couleurs des polices  -->
+
+    <style>
+        /* Texte général en noir */
+        #detailsModal .modal-body {
+            color: #000000;
+            /* Noir */
+            font-family: 'Arial', sans-serif;
+            font-size: 15px;
+        }
+
+        /* Titres en gras et bien visibles */
+        #detailsModal .modal-body strong {
+            color: #000000;
+            font-weight: bold;
+            display: block;
+            margin-top: 15px;
+            font-size: 16px;
+        }
+
+        /* Listes bien espacées */
+        #detailsModal .modal-body ul {
+            padding-left: 20px;
+            color: #000000;
+            margin-bottom: 15px;
+        }
+
+        #detailsModal .modal-body ul li {
+            margin-bottom: 6px;
+        }
+
+        /* Icônes et dates */
+        #detailsModal .modal-body i {
+            color: #000000;
+            margin-right: 6px;
+        }
+
+        /* Centrage du haut */
+        #detailsModal .modal-body div[style*="text-align:center"] {
+            margin-bottom: 15px;
+        }
+
+        /* Paragraphes */
+        #detailsModal .modal-body p {
+            color: #000000;
+        }
+    </style>
+
+
+
+    <style>
+        .hero-section {
+            background: url("img/Accuil_IEC/perry-grone-lbLgFFlADrY-unsplash-1-scaled-2560x1280.jpg") no-repeat center center/cover;
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            padding: 40px;
+
+        }
+
+        .overlay {
+            background: rgba(249, 245, 245, 0.6);
+            padding: 0.25px;
+            /* margin: 50px; */
+            border-radius: 10px;
+            width: 500px;
+            max-width: 500px;
+            color: white;
+        }
+
+        .text-side {
+            color: rgb(254, 251, 251);
+            margin-left: 50px;
+            max-width: 500px;
+            padding: 125px;
+        }
+
+        .text-side h1 {
+            font-size: 3rem;
+            font-weight: bold;
+            color: #f1efef;
+        }
+
+        .text-side p {
+            font-size: 1.2rem;
+            margin-top: 20px;
+        }
+
+        .btn-secondary {
+            background-color: #800000;
+            border: none;
+        }
+
+        .form-label,
+        .input-group-text,
+        .form-check-label {
+            color: white;
+        }
+
+        .row-container {
+            display: flex;
+            align-items: flex-start;
+            gap: 50px;
+        }
+
+        @media (max-width: 992px) {
+            .row-container {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .text-side {
+                margin-left: 0;
+                text-align: center;
+            }
+        }
+    </style>
+
+
+
+
+
+</head>
+
+<body>
+
+    <!-- Spinner Start -->
+    <div id="spinner"
+        class="show bg-white position-fixed translate-middle w-100 vh-100 top-50 start-50 d-flex align-items-center justify-content-center">
+        <div class="spinner-border text-primary" style="width: 3rem; height: 3rem;" role="status">
+            <span class="sr-only">Loading...</span>
+        </div>
+    </div>
+    <!-- Spinner End -->
+
+    <!-- Topbar Start -->
+    <div class="container-fluid topbar bg-secondary d-none d-xl-block w-100">
+        <div class="container">
+            <div class="row gx-0 align-items-center" style="height: 45px;">
+                <div class="col-lg-6 text-center text-lg-start mb-lg-0">
+                    <div class="d-flex flex-wrap">
+                        <a href="#" class="text-muted me-4"><i class="fas fa-envelope"></i>Contactez-nous</a>
+                        <a href="tel:+216 55 968 927" class="text-muted me-4"><i
+                                class="fas fa-phone-alt text-primary me-2"></i> +216 55 968 927 </a>
+                        <a href="CATALOGUE IEC -2024 IEC.pdf" class="text-muted me-0" target="_blank"><i
+                                class="fas fa-download"></i>Catalogue Des Formations 2024</a>
+                    </div>
+                </div>
+                <div class="col-lg-6 text-center text-lg-end">
+                    <div class="d-flex align-items-center justify-content-end">
+                        <a href="https://www.facebook.com/InternationalEliteConsulting/"
+                            class="btn btn-light btn-sm-square rounded-circle me-3"><i
+                                class="fab fa-facebook-f"></i></a>
+                        <a href="https://x.com/iecconsulting" class="btn btn-light btn-sm-square rounded-circle me-3"><i
+                                class="fab fa-twitter"></i></a>
+                        <a href="https://www.instagram.com/internationaleliteconsulting/?hl=fr"
+                            class="btn btn-light btn-sm-square rounded-circle me-3"><i class="fab fa-instagram"></i></a>
+                        <a href="https://www.linkedin.com/company/international-%C3%A9lite-consulting/?originalSubdomain=tn"
+                            class="btn btn-light btn-sm-square rounded-circle me-3"><i
+                                class="fab fa-linkedin-in"></i></a>
+                        <a href="https://www.youtube.com/channel/UCd79H53vNvVFnfIXey6L8IA"
+                            class="btn btn-light btn-sm-square rounded-circle me-0"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Topbar End -->
+
+    <!-- Navbar & Hero Start -->
+    <div class="container-fluid nav-bar sticky-top px-0 px-lg-4 py-2 py-lg-0">
+        <div class="container">
+            <nav class="navbar navbar-expand-lg navbar-light">
+                <a href="" class="navbar-brand p-0">
+                    <!-- <h1 class="display-6 text-primary"><i class="fas fa-car-alt me-3"></i></i>Cental</h1> -->
+                    <img src="img/LOGO IEC COVE 01.png" alt="Logo">
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse">
+                    <span class="fa fa-bars"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarCollapse">
+                    <div class="navbar-nav mx-auto py-0">
+                        <a href="index.html" class="nav-item nav-link  ">Acceuil</a>
+                        <a href="Formation.html" class="nav-item nav-link">Formation</a>
+                        <!-- liste deroulante de Services -->
+                        <div class="nav-item dropdown">
+                            <a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown">Services</a>
+                            <div class="dropdown-menu m-0">
+                                <a href="Assistance_des_entreprises.html" class="dropdown-item">assistance des
+                                    entreprises</a>
+                                <a href="Accompagnement_digitale.html" class="dropdown-item">Accompagnement digitale</a>
+                                <a href="consulting.html" class="dropdown-item">Consulting</a>
+                                <a href="coaching.html" class="dropdown-item">Coaching</a>
+                                <a href="team-building.html" class="dropdown-item">Team building</a>
+                                <a href="Pack_séjour_formation.html" class="dropdown-item clignotant">Pack séjour de
+                                    formation</a>
+                            </div>
+                        </div>
+
+                        <!--liste deroulante de cycles et seminaires-->
+
+                        <div class="nav-item dropdown">
+                            <a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown">Cycles &
+                                Séminraires</a>
+                            <div class="dropdown-menu m-0">
+                                <a href="nos_cycles.html" class="dropdown-item">Nos Cycles</a>
+                                <a href="nos-seminaires.html" class="dropdown-item">Nos Séminires</a>
+                            </div>
+                        </div>
+
+                        <a href="contact.html" class="nav-item nav-link">Contact</a>
+                        <a href="recrutement.html" class="nav-item nav-link">recrutement</a>
+
+                    </div>
+                </div>
+            </nav>
+        </div>
+    </div>
+    <!-- Navbar & Hero end -->
+
+    <!-- code start -->
+
+
+    <section class="hero-section" style="position: relative; overflow: hidden;">
+        <!-- Video Background -->
+        <video autoplay muted loop playsinline
+            style="position: absolute; top: 0; left: 0; width: 100vw; height: 100vh; object-fit: cover;">
+            <source src="img/Accuil_IEC/back.mp4" type="video/mp4">
+            Votre navigateur ne supporte pas la vidéo HTML5.
+        </video>
+        <!-- Overlay for content -->
+        <div class="row-container"
+            style="position: relative; z-index: 1; display: flex; justify-content: center; align-items: center; min-height: 80vh; text-align: center;">
+            <!-- Texte centré -->
+            <div class="text-side">
+                <h1 style="text-align: center;">TRANSFORMATION DIGITAL</h1>
+                <p style="color: white;text-align: center;">Transformez votre entreprise à l'ère du digital : accompagnement expert et
+                    solutions innovantes.</p>
+            </div>
+        </div>
+    </section>
+
+
+
+
+    <section class="about-section py-5" style="background: #faf9f9;">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h1 class="fw-bold"
+                    style="color: #8B1C1C; letter-spacing: 2px; font-size: 2.5rem; margin-bottom: 0.5rem;">QUI
+                    SOMMES-NOUS?</h1>
+                <hr style="width: 60px; border: 2px solid #8B1C1C; margin: 0.5rem auto 1.5rem auto; opacity: 0.3;">
+                <h6 class="fw-semibold" style="color: #444; font-size: 1.1rem; letter-spacing: 1px;">International Elite
+                    Consulting</h6>
+            </div>
+            <div class="row align-items-center justify-content-center">
+                <div class="col-lg-5 mb-4 mb-lg-0 d-flex justify-content-center">
+                    <div class="about-video-wrapper shadow rounded-4 overflow-hidden" style="background: #fff;">
+                        <video src="img/Accuil_IEC/videos_acceuil.mp4" controls poster="img/Accuil_IEC/video_poster.jpg"
+                            style="width:100%; height: 260px; object-fit: cover; border-radius: 16px;"></video>
+                    </div>
+                </div>
+                <div class="col-lg-7">
+                    <div class="about-text px-lg-4">
+                        <p style="color: #222; font-size: 1.05rem; line-height: 1.7; margin-bottom: 0.7rem;">
+                            <span style="font-weight: 600; color: #8B1C1C;">INTERNATIONAL ELITE CONSULTING</span> est
+                            une institution internationale de formation continue et de consulting, agréée par l’état et
+                            le ministère de la formation et de l’emploi en Tunisie et enregistrée à la CNFCPP.
+                        </p>
+                        <p style="color: #222; font-size: 1.05rem; line-height: 1.7;">
+                            Installée depuis 2012, IEC est incontestablement considérée comme une Institution faisant
+                            partie des premières sur le plan de renforcement des capacités humaines et institutionnelles
+                            pour la bonne gouvernance et le développement économique durable en Afrique.
+                        </p>
+                        <a href="qui-sommes-nous.html" class="btn btn-outline-danger mt-3 px-4 py-2"
+                            style="border-radius: 24px; font-weight: 500; letter-spacing: 1px;">
+                            Lire la suite <i class="fas fa-arrow-right ms-2"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <section class="pro-service-section"
+        style="position: relative; min-height: 220px; display: flex; align-items: center; justify-content: center; background: #222;">
+        <!-- Background Image -->
+        <div class="pro-service-bg" style="
+            position: absolute;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            background: url('img/Accuil_IEC/israel-andrade-YI_9SivVt_s-unsplash.jpg') center center/cover no-repeat;
+            filter: brightness(0.45) blur(0.5px);
+            z-index: 0;
+        "></div>
+        <!-- Overlay Content -->
+        <div class="pro-service-content text-center" style="position: relative; z-index: 1; width: 100%;">
+            <h1 style="
+                color: #fff;
+                font-size: 2rem;
+                font-weight: 700;
+                letter-spacing: 1.5px;
+                margin-bottom: 1.2rem;
+                text-shadow: 0 2px 12px rgba(0,0,0,0.18);
+                text-transform: uppercase;
+            ">
+                DES PROFESSIONNELS À VOTRE SERVICE
+            </h1>
+            <a href="contact.html" class="pro-service-link" style="
+                display: inline-block;
+                color: #fff;
+                background: rgba(139, 28, 28, 0.92);
+                padding: 0.65rem 2.2rem;
+                border-radius: 24px;
+                font-size: 1rem;
+                font-weight: 500;
+                letter-spacing: 1px;
+                text-decoration: none;
+                box-shadow: 0 4px 18px rgba(139,28,28,0.10);
+                transition: background 0.2s, color 0.2s, box-shadow 0.2s, transform 0.18s;
+            ">
+                N'hésitez pas à nous contacter
+            </a>
+        </div>
+    </section>
+
+
+
+    <section class="services-section" style="background: #faf7f7; padding: 60px 0;">
+        <div class="container">
+            <h2 class="text-center mb-5"
+                style="color: #b71c1c; font-size: 2.5rem; font-weight: 800; letter-spacing: 2px; text-transform: uppercase;">
+                SERVICES
+            </h2>
+            <div class="row g-4 justify-content-center">
+                <!-- Assistance des entreprises -->
+                <div class="col-12 col-md-6 col-lg-4 d-flex">
+                    <div class="service-card flex-fill text-center p-4 shadow rounded-4 bg-white h-100"
+                        style="transition: transform 0.2s, box-shadow 0.2s;">
+                        <div class="service-icon mb-3" style="font-size: 2.8rem; color: #b71c1c;">
+                            <i class="fas fa-desktop"></i>
+                        </div>
+                        <h4 class="mb-2" style="color: #7b1515; font-weight: 700;">Assistance des entreprises</h4>
+                        <p style="color: #444; font-size: 1.05rem;">
+                            Souvent oublié, le service d’assistance est pourtant un élément indispensable pour toute
+                            expérience de service client de qualité, qu’elle soit interne ou externe.
+                        </p>
+                        <a href="acceuil_Assistance_aux_entreprises.html" class="service-link"
+                            style="color: #b71c1c; font-weight: 500; text-decoration: none;">
+                            Lire la suite <i class="fas fa-arrow-right ms-1"></i>
+                        </a>
+                    </div>
+                </div>
+                <!-- Consulting -->
+                <div class="col-12 col-md-6 col-lg-4 d-flex">
+                    <div class="service-card flex-fill text-center p-4 shadow rounded-4 bg-white h-100">
+                        <div class="service-icon mb-3" style="font-size: 2.8rem; color: #b71c1c;">
+                            <i class="fas fa-lightbulb"></i>
+                        </div>
+                        <h4 class="mb-2" style="color: #7b1515; font-weight: 700;">Consulting</h4>
+                        <p style="color: #444; font-size: 1.05rem;">
+                            Une prestation de services intellectuels, il vient en soutien à l’activité d’une
+                            organisation. Le conseil est alors apporté par une expertise extérieure.
+                        </p>
+                        <a href="Acceuil_Consultant.html" class="service-link"
+                            style="color: #b71c1c; font-weight: 500; text-decoration: none;">
+                            Lire la suite <i class="fas fa-arrow-right ms-1"></i>
+                        </a>
+                    </div>
+                </div>
+                <!-- Coaching -->
+                <div class="col-12 col-md-6 col-lg-4 d-flex">
+                    <div class="service-card flex-fill text-center p-4 shadow rounded-4 bg-white h-100">
+                        <div class="service-icon mb-3" style="font-size: 2.8rem; color: #b71c1c;">
+                            <i class="fas fa-comments"></i>
+                        </div>
+                        <h4 class="mb-2" style="color: #7b1515; font-weight: 700;">Coaching</h4>
+                        <p style="color: #444; font-size: 1.05rem;">
+                            Ou accompagnement, est une méthode d'accompagnement personnalisé destinée à améliorer les
+                            compétences et la performance d'un individu, d'un groupe ou d'une organisation.
+                        </p>
+                        <a href="Acceuil_Entraînement.html" class="service-link"
+                            style="color: #b71c1c; font-weight: 500; text-decoration: none;">
+                            Lire la suite <i class="fas fa-arrow-right ms-1"></i>
+                        </a>
+                    </div>
+                </div>
+                <!-- Accompagnement digitale -->
+                <div class="col-12 col-md-6 col-lg-4 d-flex">
+                    <div class="service-card flex-fill text-center p-4 shadow rounded-4 bg-white h-100">
+                        <div class="service-icon mb-3" style="font-size: 2.8rem; color: #b71c1c;">
+                            <i class="fas fa-network-wired"></i>
+                        </div>
+                        <h4 class="mb-2" style="color: #7b1515; font-weight: 700;">Accompagnement digitale</h4>
+                        <p style="color: #444; font-size: 1.05rem;">
+                            Comme son nom l’indique est une équipe qui vous accompagne dans la conduite de votre
+                            transformation digitale.
+                        </p>
+                        <a href="Accompagnement_digitale.html" class="service-link"
+                            style="color: #b71c1c; font-weight: 500; text-decoration: none;">
+                            Lire la suite <i class="fas fa-arrow-right ms-1"></i>
+                        </a>
+                    </div>
+                </div>
+                <!-- Team building -->
+                <div class="col-12 col-md-6 col-lg-4 d-flex">
+                    <div class="service-card flex-fill text-center p-4 shadow rounded-4 bg-white h-100">
+                        <div class="service-icon mb-3" style="font-size: 2.8rem; color: #b71c1c;">
+                            <i class="fas fa-users"></i>
+                        </div>
+                        <h4 class="mb-2" style="color: #7b1515; font-weight: 700;">Team building</h4>
+                        <p style="color: #444; font-size: 1.05rem;">
+                            Est une activité proposée aux salariés, aux collaborateurs dans le but de rassembler un
+                            groupe de personne et de prendre conscience que le collectif et l’équipe seront plus forts
+                            que la somme des individualités.
+                        </p>
+                        <a href="acceuil_Renforcement_equipe.html" class="service-link"
+                            style="color: #b71c1c; font-weight: 500; text-decoration: none;">
+                            Lire la suite <i class="fas fa-arrow-right ms-1"></i>
+                        </a>
+                    </div>
+                </div>
+                <!-- Pack séjour de formation -->
+                <div class="col-12 col-md-6 col-lg-4 d-flex">
+                    <div class="service-card flex-fill text-center p-4 shadow rounded-4 bg-white h-100">
+                        <div class="service-icon mb-3" style="font-size: 2.8rem; color: #b71c1c;">
+                            <i class="fas fa-suitcase-rolling"></i>
+                        </div>
+                        <h4 class="mb-2" style="color: #7b1515; font-weight: 700;">Pack séjour de formation</h4>
+                        <p style="color: #444; font-size: 1.05rem;">
+                            Effectuer votre formation en Tunisie avec les meilleures conditions en terme de qualité et
+                            tarif sans vous soucier des aspects logistiques.
+                        </p>
+                        <a href="acceuil_Pack_sejour_formation.html" class="service-link"
+                            style="color: #b71c1c; font-weight: 500; text-decoration: none;">
+                            Lire la suite <i class="fas fa-arrow-right ms-1"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+    <section class="evenements-section py-5" style="background: #faf9f9;">
+        <div class="container">
+            <h1 class="text-center mb-4"
+                style="color: #8B1C1C; letter-spacing: 2px; font-size: 2.5rem; font-weight: 700;">EVENEMENTS</h1>
+            <ul class="nav nav-tabs justify-content-center mb-4" id="evenementsTab" role="tablist"
+                style="border-bottom: 2px solid #b71c1c;">
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link active" id="formations-tab" data-bs-toggle="tab"
+                        data-bs-target="#formations" type="button" role="tab" aria-controls="formations"
+                        aria-selected="true" style="color: #b71c1c; font-weight: 500;">Formations</button>
+                </li>
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link" id="diplomes-tab" data-bs-toggle="tab" data-bs-target="#diplomes"
+                        type="button" role="tab" aria-controls="diplomes" aria-selected="false"
+                        style="color: #b71c1c; font-weight: 500;">Diplomes</button>
+                </li>
+            </ul>
+            <div class="tab-content" id="evenementsTabContent">
+                <!-- Formations Tab -->
+                <div class="tab-pane fade show active" id="formations" role="tabpanel" aria-labelledby="formations-tab">
+                    <div class="row g-4">
+                        <!-- Rangée 1 -->
+                        <div class="col-12 col-md-6">
+                            <div class="event-card position-relative shadow rounded-4 overflow-hidden h-100"
+                                style="background: #fff;">
+                                <img src="img/evenements/f5.jpg" class="img-fluid w-100" alt="Formation en ligne"
+                                    style="object-fit: cover; height: 220px;">
+                                <div
+                                    class="event-img-overlay d-flex flex-column justify-content-center align-items-center text-center">
+                                    <div class="event-overlay-bg"></div>
+                                    <div class="event-overlay-content">
+                                        <h5 class="mb-2">Formation en ligne</h5>
+                                        <p class="mb-0">Accédez à toutes les formations de votre ville et de votre
+                                            région triées par efficacité sur le marché du travail.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-12 col-md-6">
+                            <div class="event-card position-relative shadow rounded-4 overflow-hidden h-100"
+                                style="background: #fff;">
+                                <img src="img/evenements/f1.jpg" class="img-fluid w-100"
+                                    alt="Formation design graphique" style="object-fit: cover; height: 220px;">
+                                <div
+                                    class="event-img-overlay d-flex flex-column justify-content-center align-items-center text-center">
+                                    <div class="event-overlay-bg"></div>
+                                    <div class="event-overlay-content">
+                                        <h5 class="mb-2">Formation design graphique</h5>
+                                        <p class="mb-0">Intégrez la formation Designer Graphique chez International
+                                            Elite Consulting et commencez le métier de vos rêves dès maintenant.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Rangée 2 -->
+                        <div class="col-12 col-md-6">
+                            <div class="event-card position-relative shadow rounded-4 overflow-hidden h-100"
+                                style="background: #fff;">
+                                <img src="img/evenements/f6.jpg" class="img-fluid w-100" alt="Formation E-learning"
+                                    style="object-fit: cover; height: 220px;">
+                                <div
+                                    class="event-img-overlay d-flex flex-column justify-content-center align-items-center text-center">
+                                    <div class="event-overlay-bg"></div>
+                                    <div class="event-overlay-content">
+                                        <h5 class="mb-2">Formation E-learning</h5>
+                                        <p class="mb-0">Etudiez en ligne à tout moment, n'importe où avec International
+                                            Elite Consulting, une formation linguistique online efficace.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-12 col-md-6">
+                            <div class="event-card position-relative shadow rounded-4 overflow-hidden h-100"
+                                style="background: #fff;">
+                                <img src="img/evenements/f2.jpg" class="img-fluid w-100" alt="Formations"
+                                    style="object-fit: cover; height: 220px;">
+                                <div
+                                    class="event-img-overlay d-flex flex-column justify-content-center align-items-center text-center">
+                                    <div class="event-overlay-bg"></div>
+                                    <div class="event-overlay-content">
+                                        <h5 class="mb-2">Formations</h5>
+                                        <p class="mb-0">Nos formations vous permettent de développer vos compétences par
+                                            le transfert de connaissances.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Diplomes Tab -->
+                <div class="tab-pane fade" id="diplomes" role="tabpanel" aria-labelledby="diplomes-tab">
+                    <div class="row g-4">
+                        <!-- Rangée unique pour diplômes -->
+                        <div class="col-12 col-md-6">
+                            <div class="event-card position-relative shadow rounded-4 overflow-hidden h-100"
+                                style="background: #fff;">
+                                <img src="img/evenements/f3.jpg" class="img-fluid w-100" alt="Diplome 1"
+                                    style="object-fit: cover; height: 220px;">
+                                <div
+                                    class="event-img-overlay d-flex flex-column justify-content-center align-items-center text-center">
+                                    <div class="event-overlay-bg"></div>
+                                    <div class="event-overlay-content">
+                                        <h5 class="mb-2">Les certificats professionnels</h5>
+                                        <p class="mb-0">Les certificats professionnels vous permettent d'acquérir, dans
+                                            un laps de temps relativement court, des compétences professionnelles
+                                            ciblées, utiles et recherchées.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-12 col-md-6">
+                            <div class="event-card position-relative shadow rounded-4 overflow-hidden h-100"
+                                style="background: #fff;">
+                                <img src="img/evenements/f4.jpeg" class="img-fluid w-100" alt="Diplome 2"
+                                    style="object-fit: cover; height: 220px;">
+                                <div
+                                    class="event-img-overlay d-flex flex-column justify-content-center align-items-center text-center">
+                                    <div class="event-overlay-bg"></div>
+                                    <div class="event-overlay-content">
+                                        <h5 class="mb-2">Diplomes</h5>
+                                        <p class="mb-0">Apprendre en ligne et obtenir des certificats professionnel chez
+                                            notre institut international elite consulting.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+    </section>
+
+
+
+    <section class="trusted-by-section py-5" style="background: linear-gradient(135deg, #f7f7fa 60%, #f1f1f7 100%);">
+        <div class="container">
+            <h2 class="trusted-title text-center mb-4" style="font-size:2rem; font-weight:700; letter-spacing:2px;">
+                ILS NOUS ONT FAIT CONFIANCE
+            </h2>
+            <div class="trusted-logos-slider-wrapper position-relative" style="margin-top: 0; margin-bottom: 0;">
+                <div class="trusted-logos-slider" style="overflow: hidden;">
+                    <div class="trusted-logos-track d-flex align-items-center" id="trustedLogosTrack"
+                        style="gap: 2.5rem;">
+                        <!-- Toutes les images du dossier -->
+                        <div class="trusted-logo-card"><img src="img/ils_nous_on_fait_confiance/0x0.png" alt=""
+                                class="trusted-logo-img"></div>
+                        <div class="trusted-logo-card"><img
+                                src="img/ils_nous_on_fait_confiance/1200px-Logo_Afrikanische_Entwicklungsbank.svg.png"
+                                alt="" class="trusted-logo-img"></div>
+
+                        <div class="trusted-logo-card"><img
+                                src="img/ils_nous_on_fait_confiance/971069_267883440024352_1825710344_n.jpg" alt=""
+                                class="trusted-logo-img"></div>
+
+                        <div class="trusted-logo-card"><img src="img/ils_nous_on_fait_confiance/anssi-logo-txt.png"
+                                alt="" class="trusted-logo-img"></div>
+
+                        <div class="trusted-logo-card"><img src="img/ils_nous_on_fait_confiance/bl_technology.jpg"
+                                alt="" class="trusted-logo-img"></div>
+
+                        <div class="trusted-logo-card"><img
+                                src="img/ils_nous_on_fait_confiance/cd2b0dea0706d88166279284c80e7367.png" alt=""
+                                class="trusted-logo-img"></div>
+
+                        <div class="trusted-logo-card"><img src="img/ils_nous_on_fait_confiance/eis_image.png" alt=""
+                                class="trusted-logo-img"></div>
+                        <div class="trusted-logo-card"><img src="img/ils_nous_on_fait_confiance/Embleme_Cemac.jpeg"
+                                alt="" class="trusted-logo-img"></div>
+
+                        <div class="trusted-logo-card"><img src="img/ils_nous_on_fait_confiance/expertym logo png.png"
+                                alt="" class="trusted-logo-img"></div>
+
+                        <div class="trusted-logo-card"><img src="img/ils_nous_on_fait_confiance/images.jfif" alt=""
+                                class="trusted-logo-img"></div>
+
+                        <div class="trusted-logo-card"><img src="img/ils_nous_on_fait_confiance/IMG-20181203-WA0011.jpg"
+                                alt="" class="trusted-logo-img"></div>
+
+                        <div class="trusted-logo-card"><img src="img/ils_nous_on_fait_confiance/laposte.jpg" alt=""
+                                class="trusted-logo-img"></div>
+
+                        <div class="trusted-logo-card"><img
+                                src="img/ils_nous_on_fait_confiance/logo-institut-nationnal-de-l-energie-solaire.jpg"
+                                alt="" class="trusted-logo-img"></div>
+
+                        <div class="trusted-logo-card"><img src="img/ils_nous_on_fait_confiance/logo.-1-copy.png" alt=""
+                                class="trusted-logo-img"></div>
+
+                        <div class="trusted-logo-card"><img src="img/ils_nous_on_fait_confiance/logo7.png" alt=""
+                                class="trusted-logo-img"></div>
+
+                        <div class="trusted-logo-card"><img src="img/ils_nous_on_fait_confiance/logo_ansd_sn.jpg" alt=""
+                                class="trusted-logo-img"></div>
+
+                        <div class="trusted-logo-card"><img src="img/ils_nous_on_fait_confiance/Logo_arpce.png" alt=""
+                                class="trusted-logo-img"></div>
+
+                        <div class="trusted-logo-card"><img
+                                src="img/ils_nous_on_fait_confiance/Logoanaden-1571702128.jpg" alt=""
+                                class="trusted-logo-img"></div>
+
+                        <div class="trusted-logo-card"><img src="img/ils_nous_on_fait_confiance/orange.png" alt=""
+                                class="trusted-logo-img"></div>
+
+                        <div class="trusted-logo-card"><img src="img/ils_nous_on_fait_confiance/pebc3.png" alt=""
+                                class="trusted-logo-img"></div>
+
+                        <div class="trusted-logo-card"><img src="img/ils_nous_on_fait_confiance/Qq94SpOV_400x400.jpg"
+                                alt="" class="trusted-logo-img"></div>
+
+                        <div class="trusted-logo-card"><img src="img/ils_nous_on_fait_confiance/Sans titre_0.png" alt=""
+                                class="trusted-logo-img"></div>
+
+                        <div class="trusted-logo-card"><img src="img/ils_nous_on_fait_confiance/Tunisie-Telecom.jpg"
+                                alt="" class="trusted-logo-img"></div>
+
+                        <div class="trusted-logo-card"><img src="img/ils_nous_on_fait_confiance/téléchargement (1).jfif"
+                                alt="" class="trusted-logo-img"></div>
+
+                        <div class="trusted-logo-card"><img src="img/ils_nous_on_fait_confiance/téléchargement.jfif"
+                                alt="" class="trusted-logo-img"></div>
+
+                        <div class="trusted-logo-card"><img src="img/ils_nous_on_fait_confiance/téléchargement.png"
+                                alt="" class="trusted-logo-img"></div>
+
+                        <div class="trusted-logo-card"><img src="img/ils_nous_on_fait_confiance/ultra.jpg" alt=""
+                                class="trusted-logo-img"></div>
+
+                        <div class="trusted-logo-card"><img src="img/ils_nous_on_fait_confiance/unnamed (1).png" alt=""
+                                class="trusted-logo-img"></div>
+
+                        <div class="trusted-logo-card"><img src="img/ils_nous_on_fait_confiance/unnamed.png" alt=""
+                                class="trusted-logo-img"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+    </section>
+    <!-- code end -->
+
+
+
+    <!-- Footer Start -->
+    <div class="footer-video-wrapper position-relative overflow-hidden text-white">
+        <!-- Vidéo en arrière-plan -->
+        <video class="footer-video position-absolute w-100 h-100 object-fit-cover" autoplay muted loop playsinline>
+            <source src="videos_IEC/videos_footer.mp4" type="video/mp4">
+            Votre navigateur ne supporte pas la vidéo.
+        </video>
+
+        <!-- Contenu réel du footer -->
+        <div class="footer-content position-relative" style="z-index: 1;">
+            <div class="container py-5">
+                <div class="row g-5">
+                    <!-- Colonne 1 -->
+                    <div class="col-md-6 col-lg-6 col-xl-3 d-flex justify-content-end align-items-start">
+                        <img src="img/LOGO_IEC_COVE_011_IEC png.png" alt="Description de l'image" class="img-fluid"
+                            style="color: white;" width="250" height="250">
+                    </div>
+
+                    <!-- Colonne 2 -->
+                    <div class="col-md-6 col-lg-6 col-xl-3">
+                        <div class="footer-item d-flex flex-column">
+                            <h4 class="text-white mb-4">EXPLORER</h4>
+                            <a href="index.html" class="text-white mb-2">Accueil</a>
+                            <a href="#" class="text-white mb-2">Formations</a>
+                            <a href="#" class="text-white mb-2">Cycles</a>
+                            <a href="#" class="text-white mb-2">Séminaires</a>
+                            <a href="#" class="text-white">Contact</a>
+                        </div>
+                    </div>
+
+                    <!-- Colonne 3 -->
+                    <div class="col-md-6 col-lg-6 col-xl-3">
+                        <div class="footer-item d-flex flex-column">
+                            <h4 class="text-white mb-4">CONTACTS</h4>
+                            <a href="#" class="text-white"><i class="fa fa-map-marker-alt me-2"></i> 53-55 Avenue de
+                                Paris, Tunis</a>
+                            <a href="mailto:contact@internationaleliteconsulting.com" class="text-white"><i
+                                    class="fas fa-envelope me-2"></i> contact@internationaleliteconsulting.com</a>
+                            <a href="tel:+21655968927" class="text-white"><i class="fas fa-phone me-2"></i> +216 55
+                                968
+                                927</a>
+                            <a href="#" class="text-white"><i class="fas fa-lock me-2"></i> Lundi - Samedi</a>
+                            <a href="#" class="text-white"><i class="fas fa-clock me-2"></i> 08:00 – 20:00</a>
+                        </div>
+                    </div>
+
+                    <!-- Colonne 4 -->
+                    <div class="col-md-6 col-lg-6 col-xl-3">
+                        <div class="footer-item d-flex flex-column align-items-end">
+                            <p class="mb-3">S'INSCRIRE A LA NEWSLETTER</p>
+                            <div class="position-relative w-100" style="max-width: 400px;">
+                                <input class="form-control rounded-pill w-100 py-3 ps-4 pe-5" type="text"
+                                    placeholder="Enter your email">
+                                <button type="button"
+                                    class="btn btn-secondary rounded-pill position-absolute top-0 end-0 py-2 mt-2 me-2">Subscribe</button>
+                            </div>
+                            <div class="mt-4 d-flex justify-content-end w-100" style="max-width: 400px;">
+                                <a class="btn btn-secondary btn-md-square rounded-circle me-3"
+                                    href="https://www.facebook.com/InternationalEliteConsulting/"><i
+                                        class="fab fa-facebook-f text-white"></i></a>
+                                <a class="btn btn-secondary btn-md-square rounded-circle me-3"
+                                    href="https://x.com/iecconsulting"><i class="fab fa-twitter text-white"></i></a>
+                                <a class="btn btn-secondary btn-md-square rounded-circle me-3"
+                                    href="https://www.instagram.com/internationaleliteconsulting/?hl=fr"><i
+                                        class="fab fa-instagram text-white"></i></a>
+                                <a class="btn btn-secondary btn-md-square rounded-circle me-3"
+                                    href="https://www.linkedin.com/company/international-%C3%A9lite-consulting/?originalSubdomain=tn"><i
+                                        class="fab fa-linkedin-in text-white"></i></a>
+                                <a class="btn btn-secondary btn-md-square rounded-circle me-0"
+                                    href="https://www.youtube.com/channel/UCd79H53vNvVFnfIXey6L8IA"><i
+                                        class="fab fa-youtube text-white"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer End -->
+
+    <!-- Copyright Start -->
+    <div class="container-fluid copyright py-4">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-auto text-center">
+                    <span class="text-body">
+                        <a href="#" class="border-bottom text-white">
+                            <i class="fas fa-copyright text-light me-2"></i>
+                            International Elite Consulting
+                        </a>, Tous droits réservés.
+                    </span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Copyright End -->
+
+
+    <!-- Back to Top -->
+    <a href="#" class="btn btn-secondary btn-lg-square rounded-circle back-to-top"><i class="fa fa-arrow-up"></i></a>
+
+
+    <!-- JavaScript Libraries -->
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.4/jquery.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="lib/wow/wow.min.js"></script>
+    <script src="lib/easing/easing.min.js"></script>
+    <script src="lib/waypoints/waypoints.min.js"></script>
+    <script src="lib/counterup/counterup.min.js"></script>
+    <script src="lib/owlcarousel/owl.carousel.min.js"></script>
+
+
+    <!-- Template Javascript -->
+    <script src="js/main.js"></script>
+
+    <!-- Formations Carousel JavaScript -->
+
+    <script>
+        // Auto défilement du slider
+        document.addEventListener('DOMContentLoaded', function () {
+            const track = document.getElementById('trustedLogosTrack');
+            let scrollAmount = 0;
+            const speed = 1.1; // pixels per frame
+            let animationFrame;
+
+            function animate() {
+                scrollAmount += speed;
+                if (scrollAmount >= track.scrollWidth / 2) {
+                    scrollAmount = 0;
+                }
+                track.style.transform = `translateX(-${scrollAmount}px)`;
+                animationFrame = requestAnimationFrame(animate);
+            }
+            animate();
+
+            // Pause on hover
+            track.addEventListener('mouseenter', () => cancelAnimationFrame(animationFrame));
+            track.addEventListener('mouseleave', animate);
+        });
+    </script>
+
+
+
+
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            // Obtenir tous les boutons d'inscription
+            const registerButtons = document.querySelectorAll('.register-btn');
+            // Obtenir l'élément du titre du modal
+            const modalCourseTitle = document.getElementById('modalCourseTitle');
+            // Obtenir le formulaire d'inscription
+            const inscriptionForm = document.getElementById('inscriptionForm');
+            // Obtenir l'instance du modal
+            const inscriptionModal = new bootstrap.Modal(document.getElementById('inscriptionModal'));
+
+            // Ajouter un écouteur d'événements de clic à chaque bouton d'inscription
+            registerButtons.forEach(button => {
+                button.addEventListener('click', function () {
+                    const courseTitle = this.getAttribute('data-course-title');
+                    modalCourseTitle.innerText = courseTitle; // Définir le titre du cours dans l'en-tête du modal
+                    inscriptionModal.show(); // Afficher le modal
+                });
+            });
+
+            // Gérer la soumission du formulaire
+            inscriptionForm.addEventListener('submit', function (event) {
+                event.preventDefault(); // Empêcher la soumission par défaut du formulaire
+
+                // Collecter les données du formulaire
+                const formData = new FormData(inscriptionForm);
+                const data = {};
+                for (let [key, value] of formData.entries()) {
+                    data[key] = value;
+                }
+                // Ajouter le titre du cours aux données du formulaire
+                data['courseTitle'] = modalCourseTitle.innerText;
+                data['notRobot'] = document.getElementById('notRobot').checked;
+
+                console.log('Formulaire soumis pour le cours:', data.courseTitle);
+                console.log('Données du formulaire:', data);
+
+                // Ici, vous enverriez normalement les données à un serveur
+                // Pour cet exemple, nous allons simplement les journaliser et fermer le modal
+
+                // Vous pouvez ajouter un message de succès ou d'autres actions ici
+                alert('Inscription soumise avec succès pour le cours: ' + data.courseTitle);
+                inscriptionModal.hide(); // Masquer le modal après la soumission
+                inscriptionForm.reset(); // Réinitialiser le formulaire
+            });
+        });
+    </script>
+</body>
+
+</html>

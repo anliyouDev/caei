@@ -1,0 +1,2382 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="utf-8" />
+    <link rel="Icon" href="img/logo-footer_IEC.png">
+    <title>International Elite Consulting </title>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700;900&family=Montserrat:wght@400;700;900&display=swap"
+        rel="stylesheet" />
+
+    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.15.4/css/all.css" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.4.1/font/bootstrap-icons.css" rel="stylesheet" />
+
+    <link href="lib/animate/animate.min.css" rel="stylesheet" />
+    <link href="lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet" />
+
+    <link href="css/bootstrap.min.css" rel="stylesheet" />
+
+    <!-- Google Web Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,400;0,700;0,900;1,400;1,700;1,900&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+
+    <!-- Icon Font Stylesheet -->
+    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.15.4/css/all.css" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.4.1/font/bootstrap-icons.css" rel="stylesheet">
+
+    <!-- Libraries Stylesheet -->
+    <link href="lib/animate/animate.min.css" rel="stylesheet">
+    <link href="lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet">
+
+
+    <!-- Customized Bootstrap Stylesheet -->
+    <link href="css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Template Stylesheet -->
+    <link href="css/style.css" rel="stylesheet">
+
+    <!-- template de contact et catalogue de formation -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css" />
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+        integrity="sha512-..." crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+        integrity="sha512-..." crossorigin="an1onymous" />
+
+
+    <style>
+        body {
+            font-family: 'Lato', sans-serif;
+        }
+
+        .category-buttons a {
+            margin: 5px;
+            cursor: pointer;
+            transition: background-color 0.3s, color 0.3s;
+        }
+
+        .category-buttons a.active,
+        .category-buttons a:hover {
+            background-color: #800000;
+            color: white !important;
+            border-color: #800000 !important;
+        }
+
+        /* Conteneur des cartes pour Flexbox */
+        .row.category-section {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1.5rem;
+            justify-content: flex-start;
+        }
+
+        .category-section .card-wrapper {
+            display: flex;
+            margin-bottom: 1.5rem;
+            height: 100%;
+            flex: 1 1 auto;
+        }
+
+        /* Responsive – largeur des cartes */
+        .category-section .card-wrapper {
+            flex: 0 0 100%;
+            max-width: 100%;
+        }
+
+        @media (min-width: 576px) {
+            .category-section .card-wrapper {
+                flex: 0 0 100%;
+                max-width: 100%;
+            }
+        }
+
+        @media (min-width: 768px) {
+            .category-section .card-wrapper {
+                flex: 0 0 calc(50% - 0.75rem);
+                max-width: calc(50% - 0.75rem);
+            }
+        }
+
+        @media (min-width: 992px) {
+            .category-section .card-wrapper {
+                flex: 0 0 calc(33.333% - 1rem);
+                max-width: calc(33.333% - 1rem);
+            }
+        }
+
+        /* Cartes */
+        .card {
+            display: flex;
+            flex-direction: column;
+            height: 100%;
+            width: 100%;
+            background-color: white;
+            color: #000;
+            border: none;
+            transition: transform 0.2s, background-color 0.3s, color 0.3s;
+        }
+
+        /* Image de la carte */
+        .card-img-top {
+            height: 200px;
+            width: 100%;
+            object-fit: cover;
+            border-top-left-radius: 0.25rem;
+            border-top-right-radius: 0.25rem;
+        }
+
+        /* Corps de la carte (titre + boutons) */
+        .card-body {
+            flex-grow: 1;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        /* Titre */
+        .card-title {
+            color: #000;
+            margin-bottom: 1rem;
+            transition: color 0.3s;
+        }
+
+        /* Groupe de boutons côte à côte */
+        .card-body .btn-group {
+            display: flex;
+            justify-content: space-between;
+            gap: 0.5rem;
+            margin-top: auto;
+        }
+
+        /* Bouton Détails en bleu */
+        .card-body .btn-primary {
+            background-color: #007bff;
+            border-color: #007bff;
+            color: white;
+            padding: 0.375rem 0.75rem;
+            flex: 1;
+            text-align: center;
+            text-decoration: none;
+            border-radius: 0.25rem;
+            transition: background-color 0.3s, border-color 0.3s;
+        }
+
+        .card-body .btn-primary:hover {
+            background-color: #0056b3;
+            border-color: #0056b3;
+            color: white;
+        }
+
+        /* Bouton S'inscrire en vert */
+        .card-body .btn-secondary {
+            background-color: #28a745;
+            border-color: #28a745;
+            color: white;
+            padding: 0.375rem 0.75rem;
+            flex: 1;
+            text-align: center;
+            text-decoration: none;
+            border-radius: 0.25rem;
+            transition: background-color 0.3s, border-color 0.3s;
+        }
+
+        .card-body .btn-secondary:hover {
+            background-color: #218838;
+            border-color: #1e7e34;
+            color: white;
+        }
+
+        /* Hover sur carte */
+        .card:hover {
+            transform: scale(1.03);
+            background-color: white;
+            color: #800000;
+        }
+
+        .card:hover .card-title {
+            color: #800000 !important;
+        }
+
+        .card:hover .btn-primary {
+            background-color: #800000;
+            border-color: #800000;
+            color: white;
+        }
+
+        /* topbar */
+        .topbar {
+            background: linear-gradient(90deg, #0b3a13, #800000);
+        }
+
+        /* Pour que le texte soit bien visible */
+        .topbar a {
+            color: #f8f9fa;
+            text-decoration: none;
+        }
+
+        .topbar a:hover {
+            color: #ffd6d6;
+        }
+
+        /* Petite amélioration des icônes */
+        .topbar i {
+            margin-right: 5px;
+        }
+
+        /* style des contenu details */
+
+        /* Centrer et styliser le titre du modal */
+        #detailsModal .modal-title {
+            text-align: center;
+            font-weight: bold;
+            color: #800000;
+            width: 100%;
+        }
+
+        #detailsModal .modal-dialog {
+            max-width: 600px;
+            width: 95%;
+            margin: auto;
+        }
+
+        #detailsModal .modal-body ul {
+            text-align: left;
+            margin: 0 0 1rem 0;
+            padding-left: 1.2rem;
+            list-style: disc inside;
+        }
+
+        #detailsModal .modal-body strong {
+            display: block;
+            margin-top: 1.2em;
+            margin-bottom: 0.5em;
+            font-size: 1.08em;
+            color: #800000;
+            text-align: left;
+        }
+
+        #detailsModal .modal-body {
+            text-align: center;
+            font-size: 1rem;
+            line-height: 1.6;
+            padding: 2rem;
+        }
+
+        /* Styliser le code */
+        #detailsModal .modal-body strong {
+            color: #111;
+            font-weight: bold;
+        }
+
+        /* Icônes pour durée et date */
+        #detailsModal .fa-clock,
+        #detailsModal .fa-calendar-alt {
+            color: #800000;
+            margin-right: 6px;
+            font-size: 1.1em;
+            vertical-align: middle;
+        }
+
+        #detailsModal .modal-content {
+            padding: 0.5rem 0;
+        }
+
+        /* Bouton Détails stylisé */
+        .btn-details {
+            font-weight: bold;
+            letter-spacing: 1px;
+            background: #fff;
+            color: #fefefe !important;
+            border: 2px solid #800000;
+            transition: background 0.3s, color 0.3s;
+        }
+
+        .btn-details:hover {
+            background: #800000;
+            color: #fff !important;
+        }
+
+        /* style du formulaire */
+
+        /* À placer dans ton fichier CSS ou dans un <style> */
+        .bg-light {
+            background: #f8f9fa !important;
+        }
+
+        .shadow {
+            box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, .10) !important;
+        }
+
+        .rounded {
+            border-radius: 1rem !important;
+        }
+
+        input,
+        select,
+        textarea {
+            background: #fff !important;
+        }
+
+        .form-wrapper {
+            background-color: #f8f9fa;
+            border-radius: 1rem;
+            padding: 2rem;
+            width: 100%;
+            max-width: 700px;
+            box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.1);
+            margin: 0 auto;
+        }
+
+        /* MODALE (POP-UP) GÉNÉRALE */
+        .modal {
+            display: none;
+            position: fixed;
+            z-index: 9999;
+            left: 0;
+            top: 0;
+            width: 100%;
+            height: 100%;
+            overflow: auto;
+            background-color: rgba(0, 0, 0, 0.6);
+
+
+        }
+
+        /* CONTENU DE LA MODALE */
+        .modal-content {
+            background-color: #fff;
+            padding: 30px;
+            padding: 30px;
+            border-radius: 10px;
+            width: 90%;
+            max-width: 500px;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+            font-family: 'Arial', sans-serif;
+        }
+
+        /* TITRE DE LA MODALE */
+        .modal-content h2 {
+            margin-bottom: 20px;
+            text-align: center;
+            color: #800000;
+        }
+
+        /* FORMULAIRE */
+        .modal-content form {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        /* LABELS */
+        .modal-content label {
+            font-weight: bold;
+            color: #333;
+        }
+
+        /* INPUTS */
+        .modal-content input,
+        .modal-content select {
+            padding: 10px;
+            border: 1px solid #ccc;
+            border-radius: 6px;
+            font-size: 14px;
+        }
+
+        /* BOUTON DE SOUMISSION */
+        .modal-content button {
+            background-color: #800000;
+            color: white;
+            border: none;
+            padding: 12px;
+            border-radius: 6px;
+            cursor: pointer;
+            font-weight: bold;
+            transition: background-color 0.3s ease;
+        }
+
+        .modal-content button:hover {
+            background-color: #a00000;
+        }
+
+        /* BOUTON FERMER */
+        .close {
+            color: #aaa;
+            float: right;
+            font-size: 28px;
+            font-weight: bold;
+            margin-top: -20px;
+            cursor: pointer;
+        }
+
+        .close:hover {
+            color: black;
+        }
+
+        /* pour les icones  */
+
+
+
+        .info-header {
+            background: #f8f9fa;
+            border-radius: 8px;
+            padding: 1.5rem;
+            margin-bottom: 2rem;
+        }
+
+        .info-row {
+            margin-bottom: 1rem;
+            text-align: left;
+        }
+
+        .info-row:last-child {
+            margin-bottom: 0;
+        }
+
+        .info-item {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .info-item i {
+            color: #800000;
+            font-size: 1.2em;
+            width: 25px;
+        }
+
+        .info-item strong {
+            margin-right: 0.5rem;
+            color: #333;
+        }
+
+        .section-block {
+            margin-bottom: 2rem;
+        }
+
+        .section-title {
+            display: flex;
+            align-items: center;
+            color: #800000;
+            border-bottom: 2px solid #800000;
+            padding-bottom: 0.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .section-title i {
+            margin-right: 0.5rem;
+            font-size: 1.2em;
+        }
+    </style>
+
+    <!-- autre style -->
+    <style>
+        /* Style pour la modale des détails */
+        .modal-info-header {
+            background-color: #f8f9fa;
+            border-radius: 8px;
+        }
+
+        .info-item {
+            color: #333;
+        }
+
+        .info-item i {
+            color: #800000;
+            width: 24px;
+        }
+
+        .section-block {
+            margin-bottom: 2rem;
+        }
+
+        .section-title {
+            display: flex;
+            align-items: center;
+            color: #800000;
+            border-bottom: 2px solid #800000;
+            padding-bottom: 0.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .section-title i {
+            margin-right: 0.5rem;
+            font-size: 1.2em;
+        }
+
+        .section-block ul {
+            margin-bottom: 0;
+        }
+
+        .section-block li {
+            margin-bottom: 0.5rem;
+            position: relative;
+            padding-left: 1.5rem;
+        }
+
+        .section-block li:before {
+            content: "•";
+            color: #800000;
+            position: absolute;
+            left: 0;
+        }
+
+
+
+        /* Style pour la modale d'inscription */
+        .modal-dialog.modal-dialog-centered {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            max-width: 800px;
+            /* Ajustez selon vos besoins */
+            margin: 1.75rem auto;
+        }
+
+        .modal-content {
+            width: 100%;
+            margin: auto;
+            border-radius: 15px;
+        }
+
+        .modal-body {
+            width: 100%;
+            max-width: 600px;
+            /* Ajustez selon vos besoins */
+            margin: auto;
+            padding: 2rem !important;
+        }
+
+        /* Assurer que le contenu du formulaire est bien centré */
+        .modal-body .w-100 {
+            max-width: 100%;
+            margin: auto;
+        }
+
+        /* Style pour le conteneur du formulaire */
+        .bg-light {
+            border-radius: 10px;
+            padding: 2rem;
+        }
+
+        /* Style responsive */
+        @media (max-width: 768px) {
+            .modal-dialog {
+                margin: 1rem;
+            }
+
+            .modal-body {
+                padding: 1rem !important;
+            }
+        }
+    </style>
+    <!-- couleurs des polices  -->
+
+    <style>
+        /* Texte général en noir */
+        #detailsModal .modal-body {
+            color: #000000;
+            /* Noir */
+            font-family: 'Arial', sans-serif;
+            font-size: 15px;
+        }
+
+        /* Titres en gras et bien visibles */
+        #detailsModal .modal-body strong {
+            color: #000000;
+            font-weight: bold;
+            display: block;
+            margin-top: 15px;
+            font-size: 16px;
+        }
+
+        /* Listes bien espacées */
+        #detailsModal .modal-body ul {
+            padding-left: 20px;
+            color: #000000;
+            margin-bottom: 15px;
+        }
+
+        #detailsModal .modal-body ul li {
+            margin-bottom: 6px;
+        }
+
+        /* Icônes et dates */
+        #detailsModal .modal-body i {
+            color: #000000;
+            margin-right: 6px;
+        }
+
+        /* Centrage du haut */
+        #detailsModal .modal-body div[style*="text-align:center"] {
+            margin-bottom: 15px;
+        }
+
+        /* Paragraphes */
+        #detailsModal .modal-body p {
+            color: #000000;
+        }
+    </style>
+
+
+</head>
+
+<body>
+
+    <!-- Spinner Start -->
+    <div id="spinner"
+        class="show bg-white position-fixed translate-middle w-100 vh-100 top-50 start-50 d-flex align-items-center justify-content-center">
+        <div class="spinner-border text-primary" style="width: 3rem; height: 3rem;" role="status">
+            <span class="sr-only">Loading...</span>
+        </div>
+    </div>
+    <!-- Spinner End -->
+
+    <!-- Topbar Start -->
+    <div class="container-fluid topbar bg-secondary d-none d-xl-block w-100">
+        <div class="container">
+            <div class="row gx-0 align-items-center" style="height: 45px;">
+                <div class="col-lg-6 text-center text-lg-start mb-lg-0">
+                    <div class="d-flex flex-wrap">
+                        <a href="contact.html" class="text-muted me-4"><i class="fas fa-envelope"></i>Contactez-nous</a>
+                        <a href="tel:+216 55 968 927" class="text-muted me-4"><i
+                                class="fas fa-phone-alt text-primary me-2"></i> +216 55 968 927 </a>
+                        <a href="CATALOGUE IEC -2024 IEC.pdf" class="text-muted me-0" target="_blank"><i
+                                class="fas fa-download"></i>Catalogue Des Formations 2024</a>
+                    </div>
+                </div>
+                <div class="col-lg-6 text-center text-lg-end">
+                    <div class="d-flex align-items-center justify-content-end">
+                        <a href="https://www.facebook.com/InternationalEliteConsulting/"
+                            class="btn btn-light btn-sm-square rounded-circle me-3"><i
+                                class="fab fa-facebook-f"></i></a>
+                        <a href="https://x.com/iecconsulting" class="btn btn-light btn-sm-square rounded-circle me-3"><i
+                                class="fab fa-twitter"></i></a>
+                        <a href="https://www.instagram.com/internationaleliteconsulting/?hl=fr"
+                            class="btn btn-light btn-sm-square rounded-circle me-3"><i class="fab fa-instagram"></i></a>
+                        <a href="https://www.linkedin.com/company/international-%C3%A9lite-consulting/?originalSubdomain=tn"
+                            class="btn btn-light btn-sm-square rounded-circle me-3"><i
+                                class="fab fa-linkedin-in"></i></a>
+                        <a href="https://www.youtube.com/channel/UCd79H53vNvVFnfIXey6L8IA"
+                            class="btn btn-light btn-sm-square rounded-circle me-0"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Topbar End -->
+
+    <!-- Navbar & Hero Start -->
+    <div class="container-fluid nav-bar sticky-top px-0 px-lg-4 py-2 py-lg-0">
+        <div class="container">
+            <nav class="navbar navbar-expand-lg navbar-light">
+                <a href="" class="navbar-brand p-0">
+                    <img src="img/LOGO IEC COVE 01.png" alt="Logo" width="150" height="150">
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse">
+                    <span class="fa fa-bars"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarCollapse">
+                    <div class="navbar-nav d-flex align-items-center mx-auto py-0">
+                        <a href="index.html" class="nav-item nav-link">Accueil</a>
+
+                        <!-- liste déroulante de Domaine des Formations -->
+                        <div class="nav-item dropdown">
+                            <a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown">Domaines des
+                                Formations</a>
+                            <div class="dropdown-menu m-0">
+                                <a href="Assistance_des_entreprises.html" class="dropdown-item">assistance des
+                                    entreprises</a>
+                                <a href="Formations_entrepreneuriales.html" class="dropdown-item">Formations
+                                    entrepreneuriales</a>
+                                <a href="formation_technique.html" class="dropdown-item">Formations techniques</a>
+                                <a href="informatique.html" class="dropdown-item">Informatique</a>
+                                <a href="Ingenierie_telecommunications.html" class="dropdown-item">Ingénierie de la
+                                    télécommunications</a>
+                                <a href="Cyber_security_Data_analyst.html" class="dropdown-item">Cyber security & Data
+                                    analyst</a>
+                                <a href="BTP_Génie_civil.html" class="dropdown-item">BTP & Génie civil</a>
+                                <a href="#" class="dropdown-item">Audit, Comptabilité & Finance</a>
+                                <a href="Gestion_des_projets.html" class="dropdown-item">Gestion des projets</a>
+                                <a href="Marchée_publics.html" class="dropdown-item">Marchés publics</a>
+                                <a href="Secretariat_Archive_Bureau_ordre.html" class="dropdown-item">Sécretariat,
+                                    Archives & Bureau d'ordre</a>
+                                <a href="GRH_Leadership_Management_des_organisations.html" class="dropdown-item">GRH,
+                                    Leadership & Management des organisations</a>
+                                <a href="QUALITE_HYGIÈNE_SÉCURITE_ENVIRONNEMENTALE.html" class="dropdown-item">Qualité,
+                                    Hygiène & Sécurité environnementale</a>
+                                <a href="Droit_travail_Securite_Sociale.html" class="dropdown-item">Droit de travail &
+                                    Sécurité sociale</a>
+                                <a href="Digitalisation_administration_publique.html"
+                                    class="dropdown-item">Digitalisation de l'administration publique</a>
+                                <a href="Douanes_Logistique_Transport.html" class="dropdown-item">Douanes, Logistiques &
+                                    Transports</a>
+                                <a href="Marketing_Communication_Distribution.html" class="dropdown-item">Marketing,
+                                    Communication & Distribution</a>
+                            </div>
+                        </div>
+
+                        <!-- liste déroulante de Formations en ligne -->
+                        <div class="nav-item dropdown">
+                            <a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown">Formations en
+                                ligne</a>
+                            <div class="dropdown-menu m-0">
+                                <a href="FORMATIONS_E-LEARNING.html" class="dropdown-item">
+                                    <i class="fas fa-laptop-code me-2"></i> Formations E-learning
+                                </a>
+                                <a href="Reservation_salle_virtuelle.html" class="dropdown-item">
+                                    <i class="fas fa-chalkboard-teacher me-2"></i> Réservation salle virtuelle
+                                </a>
+                                <a href="Abonnement_E-learning.html" class="dropdown-item">
+                                    <i class="fas fa-id-card me-2"></i> Abonnement E-learning
+                                </a>
+                            </div>
+                        </div>
+
+                        <!-- liste déroulante de Normes ISO -->
+                        <div class="nav-item dropdown">
+                            <a href="normes_iso.html" class="nav-link dropdown-toggle" data-bs-toggle="dropdown">Normes
+                                ISO</a>
+                            <div class="dropdown-menu m-0">
+                                <a href="Abonnement_E-learning.html" class="dropdown-item">En partenariat avec PECB</a>
+                            </div>
+                        </div>
+
+                        <a href="EXECUTIVE_MBA_INTERNATIONAL.html" class="nav-item nav-link">Exécutive MBA</a>
+                        <a href="FORMATIONS_PERSONNALISEES.html" class="nav-item nav-link">Formations personnalisées</a>
+                    </div>
+                </div>
+            </nav>
+        </div>
+    </div>
+    <!-- Navbar & Hero End -->
+
+
+    <!-- code start -->
+    <div class="container py-5">
+        <h2 class="text-center mb-4">INFORMATIQUES</h2>
+
+        <div class="text-center category-buttons mb-4">
+            <a class="btn btn-outline-primary filter-btn active" data-category="all">Tous</a>
+            <a class="btn btn-outline-primary filter-btn" data-category="Microsoft">Microsoft</a>
+            <a class="btn btn-outline-primary filter-btn" data-category="Développement">Développement</a>
+            <a class="btn btn-outline-primary filter-btn" data-category="Logiciels">Logiciels</a>
+        </div>
+
+        <div class="row category-section active" data-category="all">
+
+            <!-- Microsoft -->
+            <div class="card-wrapper" data-category-item="Microsoft">
+                <div class="card text-center">
+                    <img src="img/informatiques/M1.jpeg" class="card-img-top" alt="Échange server" />
+                    <div class="card-body">
+                        <h5 class="card-title">Échange server</h5>
+                        <div class="btn-group">
+                            <button type="button" class="btn btn-primary btn-sm btn-details" data-bs-toggle="modal"
+                                data-bs-target="#detailsModal" data-title="Échange server" data-description='
+                                    <div style="text-align:center;">
+                                        <strong>CODE:</strong> IEC-IM01<br>
+                                        <span style="display:inline-block;margin:8px 0;">
+                                            <i class="fas fa-clock"></i> <span style="font-weight:500;">Durée:</span> 01 Semaine
+                                        </span><br>
+                                        <span style="display:inline-block;margin-bottom:8px;">
+                                            <i class="fas fa-calendar-alt"></i> <span style="font-weight:500;">Date:</span>  Du 07 au 11 février
+                                        </span>
+                                    </div>
+                                    <strong>OBJECTIFS</strong>
+                                    <p> 
+                                    <ul>
+                                        <li>Déployer et gérer Exchange Server 2016/2019.</li>
+                                        <li> Créer et gérer les destinataires Exchange Server 2016/2019.</li>
+                                        <li> Mettre en œuvre des déploiements Exchange Online.</li>
+                                        <li> Surveiller et dépanner Exchange Server 2016/2019</li>
+                                    </ul>
+                                    </p>
+                                    <strong>CIBLE</strong>
+                                    <ul>
+                                        <li>Administrateur de messagerie, technicien support, architecte et ingénieur réseaux en charge du déploiement d&apos;une infrastructure de message unifiée</li>
+                                    </ul>
+                                    <strong>SUIVI POST FORMATION:</strong>
+                                    <ul>
+                                        <li>Les services d’IEC ne s’arrêtent pas au moment de la remise du certificat. L&apos;institut met à votre disposition un accompagnement personnalisé continu qui prendra effet à compte de la clôture de la session des formations</li>
+                                    </ul>
+                                    '>Détails</button>
+                            <button type="button" class="btn btn-secondary btn-sm btn-inscrire" data-bs-toggle="modal"
+                                data-bs-target="#inscriptionModal" data-title="Échange server">S'inscrire</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- Modal Détails -->
+            <div class="modal fade" id="detailsModal" tabindex="-1" aria-labelledby="detailsModalLabel"
+                aria-hidden="true">
+                <div class="modal-dialog modal-dialog-centered">
+                    <div class="modal-content">
+                        <div class="modal-header">
+                            <h5 class="modal-title" id="detailsModalLabel">Détails</h5>
+                            <button type="button" class="btn-close" data-bs-dismiss="modal"
+                                aria-label="Fermer"></button>
+                        </div>
+                        <div class="modal-body" id="detailsModalBody"></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Modal S'inscrire -->
+            <div class="modal fade" id="inscriptionModal" tabindex="-1" aria-labelledby="inscriptionModalLabel"
+                aria-hidden="true">
+                <div class="modal-dialog modal-dialog-centered modal-lg">
+                    <div class="modal-content">
+                        <div class="modal-header">
+                            <h5 class="modal-title" id="inscriptionModalLabel">S'inscrire</h5>
+                            <button type="button" class="btn-close" data-bs-dismiss="modal"
+                                aria-label="Fermer"></button>
+                        </div>
+                        <div class="d-flex justify-content-center">
+                            <div class="modal-body p-0">
+                                <div class="w-100 h-100">
+                                    <div class="p-4 shadow-none bg-light ">
+                                        <h5 class="text-uppercase fw-bold mb-4 " style="color:#800000;">
+                                            Formation demandée</h5>
+                                        <form>
+                                            <!-- Sélection séminaire -->
+                                            <div class="mb-3">
+                                                <select class="form-select">
+                                                    <option>Entreprenariat a l'état pure</option>
+                                                </select>
+                                            </div>
+                                            <!-- Type -->
+                                            <div class="mb-3">
+                                                <label class="form-label">Type*</label>
+                                                <div class="d-flex gap-3">
+                                                    <div>
+                                                        <input type="radio" id="civiliteP" name="civilite"
+                                                            value="Presientiel">
+                                                        <label for="civiliteP">Présentiel</label>
+                                                    </div>
+                                                    <div>
+                                                        <input type="radio" id="civiliteL" name="civilite"
+                                                            value="ligne">
+                                                        <label for="civiliteL">En ligne</label>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <!-- Civilité -->
+                                            <div class="mb-3">
+                                                <label class="form-label">Civilité*</label>
+                                                <div class="d-flex gap-3">
+                                                    <div>
+                                                        <input type="radio" id="civiliteM" name="civilite2" value="M">
+                                                        <label for="civiliteM">M.</label>
+                                                    </div>
+                                                    <div>
+                                                        <input type="radio" id="civiliteMme" name="civilite2"
+                                                            value="Mme">
+                                                        <label for="civiliteMme">Mme</label>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <!-- Champs avec icônes -->
+                                            <div class="mb-3 input-group">
+                                                <span class="input-group-text"><i class="fas fa-user"></i></span>
+                                                <input type="text" class="form-control" placeholder="Nom*" required>
+                                            </div>
+                                            <div class="mb-3 input-group">
+                                                <span class="input-group-text"><i class="fas fa-user"></i></span>
+                                                <input type="text" class="form-control" placeholder="Prénom*" required>
+                                            </div>
+                                            <div class="mb-3 input-group">
+                                                <span class="input-group-text"><i class="fas fa-flag"></i></span>
+                                                <select name="pays" class="form-select" required>
+                                                    <option value="">-- Sélectionnez un pays --</option>
+                                                    <option value="">-- Choisir un pays --</option>
+                                                    <option value="Afghanistan">Afghanistan</option>
+                                                    <option value="Afrique du Sud">Afrique du Sud</option>
+                                                    <option value="Albanie">Albanie</option>
+                                                    <option value="Algérie">Algérie</option>
+                                                    <option value="Allemagne">Allemagne</option>
+                                                    <option value="Andorre">Andorre</option>
+                                                    <option value="Angola">Angola</option>
+                                                    <option value="Arabie Saoudite">Arabie Saoudite</option>
+                                                    <option value="Argentine">Argentine</option>
+                                                    <option value="Arménie">Arménie</option>
+                                                    <option value="Australie">Australie</option>
+                                                    <option value="Autriche">Autriche</option>
+                                                    <option value="Azerbaïdjan">Azerbaïdjan</option>
+                                                    <option value="Bahamas">Bahamas</option>
+                                                    <option value="Bahreïn">Bahreïn</option>
+                                                    <option value="Bangladesh">Bangladesh</option>
+                                                    <option value="Belgique">Belgique</option>
+                                                    <option value="Bénin">Bénin</option>
+                                                    <option value="Bhoutan">Bhoutan</option>
+                                                    <option value="Biélorussie">Biélorussie</option>
+                                                    <option value="Bolivie">Bolivie</option>
+                                                    <option value="Bosnie-Herzégovine">Bosnie-Herzégovine</option>
+                                                    <option value="Botswana">Botswana</option>
+                                                    <option value="Brésil">Brésil</option>
+                                                    <option value="Brunei">Brunei</option>
+                                                    <option value="Bulgarie">Bulgarie</option>
+                                                    <option value="Burkina Faso">Burkina Faso</option>
+                                                    <option value="Burundi">Burundi</option>
+                                                    <option value="Cameroun">Cameroun</option>
+                                                    <option value="Canada">Canada</option>
+                                                    <option value="Chili">Chili</option>
+                                                    <option value="Chine">Chine</option>
+                                                    <option value="Chypre">Chypre</option>
+                                                    <option value="Colombie">Colombie</option>
+                                                    <option value="Comores">Comores</option>
+                                                    <option value="Congo">Congo</option>
+                                                    <option value="Corée du Sud">Corée du Sud</option>
+                                                    <option value="Côte d'Ivoire">Côte d'Ivoire</option>
+                                                    <option value="Croatie">Croatie</option>
+                                                    <option value="Danemark">Danemark</option>
+                                                    <option value="Djibouti">Djibouti</option>
+                                                    <option value="Égypte">Égypte</option>
+                                                    <option value="Émirats arabes unis">Émirats arabes unis</option>
+                                                    <option value="Équateur">Équateur</option>
+                                                    <option value="Espagne">Espagne</option>
+                                                    <option value="Estonie">Estonie</option>
+                                                    <option value="États-Unis">États-Unis</option>
+                                                    <option value="Éthiopie">Éthiopie</option>
+                                                    <option value="Finlande">Finlande</option>
+                                                    <option value="France">France</option>
+                                                    <option value="Gabon">Gabon</option>
+                                                    <option value="Gambie">Gambie</option>
+                                                    <option value="Géorgie">Géorgie</option>
+                                                    <option value="Ghana">Ghana</option>
+                                                    <option value="Grèce">Grèce</option>
+                                                    <option value="Guinée">Guinée</option>
+                                                    <option value="Guinée-Bissau">Guinée-Bissau</option>
+                                                    <option value="Guinée équatoriale">Guinée équatoriale</option>
+                                                    <option value="Haïti">Haïti</option>
+                                                    <option value="Hongrie">Hongrie</option>
+                                                    <option value="Inde">Inde</option>
+                                                    <option value="Indonésie">Indonésie</option>
+                                                    <option value="Irak">Irak</option>
+                                                    <option value="Iran">Iran</option>
+                                                    <option value="Irlande">Irlande</option>
+                                                    <option value="Islande">Islande</option>
+                                                    <option value="Israël">Israël</option>
+                                                    <option value="Italie">Italie</option>
+                                                    <option value="Japon">Japon</option>
+                                                    <option value="Jordanie">Jordanie</option>
+                                                    <option value="Kazakhstan">Kazakhstan</option>
+                                                    <option value="Kenya">Kenya</option>
+                                                    <option value="Koweït">Koweït</option>
+                                                    <option value="Lettonie">Lettonie</option>
+                                                    <option value="Liban">Liban</option>
+                                                    <option value="Libye">Libye</option>
+                                                    <option value="Lituanie">Lituanie</option>
+                                                    <option value="Luxembourg">Luxembourg</option>
+                                                    <option value="Madagascar">Madagascar</option>
+                                                    <option value="Malaisie">Malaisie</option>
+                                                    <option value="Mali">Mali</option>
+                                                    <option value="Maroc">Maroc</option>
+                                                    <option value="Maurice">Maurice</option>
+                                                    <option value="Mauritanie">Mauritanie</option>
+                                                    <option value="Mexique">Mexique</option>
+                                                    <option value="Monaco">Monaco</option>
+                                                    <option value="Mongolie">Mongolie</option>
+                                                    <option value="Mozambique">Mozambique</option>
+                                                    <option value="Namibie">Namibie</option>
+                                                    <option value="Népal">Népal</option>
+                                                    <option value="Niger">Niger</option>
+                                                    <option value="Nigéria">Nigéria</option>
+                                                    <option value="Norvège">Norvège</option>
+                                                    <option value="Nouvelle-Zélande">Nouvelle-Zélande</option>
+                                                    <option value="Oman">Oman</option>
+                                                    <option value="Ouzbékistan">Ouzbékistan</option>
+                                                    <option value="Pakistan">Pakistan</option>
+                                                    <option value="Palestine">Palestine</option>
+                                                    <option value="Panama">Panama</option>
+                                                    <option value="Pays-Bas">Pays-Bas</option>
+                                                    <option value="Pérou">Pérou</option>
+                                                    <option value="Philippines">Philippines</option>
+                                                    <option value="Pologne">Pologne</option>
+                                                    <option value="Portugal">Portugal</option>
+                                                    <option value="Qatar">Qatar</option>
+                                                    <option value="République centrafricaine">République centrafricaine
+                                                    </option>
+                                                    <option value="République tchèque">République tchèque</option>
+                                                    <option value="Roumanie">Roumanie</option>
+                                                    <option value="Royaume-Uni">Royaume-Uni</option>
+                                                    <option value="Russie">Russie</option>
+                                                    <option value="Rwanda">Rwanda</option>
+                                                    <option value="Sénégal">Sénégal</option>
+                                                    <option value="Serbie">Serbie</option>
+                                                    <option value="Singapour">Singapour</option>
+                                                    <option value="Slovaquie">Slovaquie</option>
+                                                    <option value="Slovénie">Slovénie</option>
+                                                    <option value="Somalie">Somalie</option>
+                                                    <option value="Soudan">Soudan</option>
+                                                    <option value="Sri Lanka">Sri Lanka</option>
+                                                    <option value="Suède">Suède</option>
+                                                    <option value="Suisse">Suisse</option>
+                                                    <option value="Syrie">Syrie</option>
+                                                    <option value="Tadjikistan">Tadjikistan</option>
+                                                    <option value="Tanzanie">Tanzanie</option>
+                                                    <option value="Tchad">Tchad</option>
+                                                    <option value="Thaïlande">Thaïlande</option>
+                                                    <option value="Tunisie">Tunisie</option>
+                                                    <option value="Turquie">Turquie</option>
+                                                    <option value="Ukraine">Ukraine</option>
+                                                    <option value="Uruguay">Uruguay</option>
+                                                    <option value="Venezuela">Venezuela</option>
+                                                    <option value="Vietnam">Vietnam</option>
+                                                    <option value="Yémen">Yémen</option>
+                                                    <option value="Zambie">Zambie</option>
+                                                    <option value="Zimbabwe">Zimbabwe</option>
+                                                </select>
+                                            </div>
+                                            <div class="mb-3 input-group">
+                                                <span class="input-group-text"><i class="fas fa-phone"></i></span>
+                                                <input type="text" class="form-control" placeholder="N° Téléphone"
+                                                    required>
+                                            </div>
+                                            <div class="mb-3 input-group">
+                                                <span class="input-group-text"><i class="fas fa-envelope"></i></span>
+                                                <input type="email" class="form-control" placeholder="Email*" required>
+                                            </div>
+                                            <div class="mb-3 input-group">
+                                                <span class="input-group-text"><i class="fas fa-briefcase"></i></span>
+                                                <input type="text" class="form-control" placeholder="Poste occupé*"
+                                                    required>
+                                            </div>
+                                            <div class="mb-3 input-group">
+                                                <span class="input-group-text"><i class="fas fa-building"></i></span>
+                                                <input type="text" class="form-control"
+                                                    placeholder="Organisme/Employeur*" required>
+                                            </div>
+                                            <div class="mb-3 input-group">
+                                                <span class="input-group-text"><i
+                                                        class="fas fa-calendar-alt"></i></span>
+                                                <input type="date" class="form-control" required>
+                                            </div>
+                                            <div class="mb-3 input-group">
+                                                <span class="input-group-text"><i
+                                                        class="fas fa-comment-dots"></i></span>
+                                                <textarea class="form-control" rows="3"
+                                                    placeholder="Commentaire"></textarea>
+                                            </div>
+                                            <!-- Captcha factice -->
+                                            <div class="form-check mb-3">
+                                                <input class="form-check-input" type="checkbox" id="notRobot">
+                                                <label class="form-check-label" for="notRobot">
+                                                    <i class="fa-solid fa-robot"
+                                                        style="color:#4CAF50; margin-right: 8px;"></i>
+                                                    Je ne suis pas un robot
+                                                </label>
+                                            </div>
+                                            <!-- Bouton -->
+                                            <div class="text-center">
+                                                <button class="btn btn-secondary px-5" type="submit">S'inscrire</button>
+                                            </div>
+                                        </form>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+
+                    </div>
+                </div>
+            </div>
+
+
+            <div class="card-wrapper" data-category-item="Microsoft">
+                <div class="card text-center">
+                    <img src="img/informatiques/M2.jpg" width="10" height="10" class="card-img-top"
+                        alt="Visuel studio" />
+                    <div class="card-body">
+                        <h5 class="card-title">Visuel studio</h5>
+                        <!-- ...existing code... -->
+                        <div class="btn-group">
+                            <button type="button" class="btn btn-primary btn-sm btn-details" data-bs-toggle="modal"
+                                data-bs-target="#detailsModal" data-title="Visuel studio" data-description="
+                                    <strong>CODE :</strong> IEC-IM02<br>
+                                    <strong>Durée :</strong> 01 Semaine<br>
+                                    <strong>Date :</strong> Du Du 14 au 18 février<br>
+                                    <strong>OBJECTIFS</strong><br>
+                                    
+                                    <ul>
+                                    <li>Découvrir les différents outils et fonctionnalités de visual studio : Visual Basic, Visual C++, Visual C#</li>
+                                    <li> Comprendre comment faciliter la création de solutions à travers ces outils.</li>
+                                    <li> Mieux tirer parti des fonctionnalités du Visual studio quer</li>
+                                    </ul>
+                                    <strong>CIBLE</strong>
+                                    <ul>
+                                    <li>Développeurs en charge d'applications Web ou Windows, qui utilisent les langages HTML5 et CSS ou C#.
+                                    </li>
+                                    </ul>
+                                    <strong>SUIVI POST FORMATION :</strong>
+                                    <ul>
+                                    <li>Les services d’IEC ne s’arrêtent pas au moment de la remise du certificat. l'institut met à votre disposition un accompagnement personnalisé continu qui prendra effet à compte de la cloture de la session des formations</li>
+                                    </ul>
+                                    ">Détails</button>
+                            <button type="button" class="btn btn-secondary btn-sm btn-inscrire" data-bs-toggle="modal"
+                                data-bs-target="#inscriptionModal" data-title="Visuel studio">S'inscrire</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card-wrapper" data-category-item="Microsoft">
+                <div class="card text-center">
+                    <img src="img/informatiques/M3.png" class="card-img-top"
+                        alt="Développement des applications Windows azure & des web services" />
+                    <div class="card-body">
+                        <h5 class="card-title">Développement des applications Windows azure & des web services</h5>
+                        <!-- ...existing code... -->
+                        <div class="btn-group">
+                            <button type="button" class="btn btn-primary btn-sm btn-details" data-bs-toggle="modal"
+                                data-bs-target="#detailsModal"
+                                data-title="Développement des applications Windows azure & des web services"
+                                data-description="
+                                        <strong>CODE :</strong>   IEC-IM03<br>
+                                        <strong>Durée :</strong> 01 Semaines<br>
+                                        <strong>Date :</strong>Du 07 au 11 février<br>
+                                        <strong>OBJECTIFS</strong><br>
+                                        
+                                        <ul>
+                                        <li>Comprendre les différentes formes de Cloud Computing et la place de Windows Azure.</li>
+                                        <li>Découvrir les différentes fonctionnalités de Windows Azure.</li>
+                                        <li>Se familiariser avec l’architecture de Windows Azure.</li>
+                                        <li>Explorer les capacités de stockage d’Azure .</li>
+                                        <li>Explorer le SDK Azure et l’environnement de développement Dev Fabric.</li>
+                                        <li> Comprendre comment développer des applications pour Azure.</li>
+                                        <li>Découvrir SQL Azure.</li>
+                                        </ul>
+                                        <strong>CIBLE</strong>
+                                        <ul>
+                                        <li> Expérience dans le développement sous Visual Studio 2010 ou plus récent.</li>
+                                        <li> Connaissances du langage .Net (C# ou VB .Net) et du langage ASP .NET . </li>
+                                        </ul>
+                                        <strong>SUIVI POST FORMATION :</strong>
+                                        <ul>
+                                        <li> Les services d’IEC ne s’arrêtent pas au moment de la remise du certificat. l'institut met à votre disposition un accompagnement personnalisé continu qui prendra effet à compte de la cloture de la session des formations</li>
+                                        </ul>
+                                        ">Détails</button>
+                            <button type="button" class="btn btn-secondary btn-sm btn-inscrire" data-bs-toggle="modal"
+                                data-bs-target="#inscriptionModal"
+                                data-title="Développement des applications Windows azure & des web services">S'inscrire</button>
+                        </div>
+                        <!-- ...existing code... -->
+                    </div>
+                </div>
+            </div>
+
+            <div class="card-wrapper" data-category-item="Microsoft">
+                <div class="card text-center">
+                    <img src="img/informatiques/M4.png" class="card-img-top"
+                        alt="Conception d'interfaces graphiques Web ASP .NET MVC" />
+                    <div class="card-body">
+                        <h5 class="card-title">Conception d'interfaces graphiques Web ASP .NET MVC</h5>
+                        <div class="btn-group">
+                            <button type="button" class="btn btn-primary btn-sm btn-details" data-bs-toggle="modal"
+                                data-bs-target="#detailsModal"
+                                data-title="Conception d'interfaces graphiques Web ASP .NET MVC" data-description="
+                                        <strong>CODE :</strong> IEC-IM04<br>
+                                        <strong>Durée :</strong> 01 semaines<br>
+                                        <strong>Date :</strong> Du 14 au 18 février<br>
+                                        <strong>OBJECTIFS</strong><br>
+                                        <ul>
+                                        <li>Découvrir les valeurs entrepreneuriales</li>
+                                        <li>Disposer des compétences nécessaires pour créer des applications Web avec Visual Studio.</li>
+                                        <li> Apprendre à développer des applications d’entreprises ASP .Net MVC en utilisant les technologies et outils du .NET Framework.</li>
+                                        <li> Savoir tester et déboguer des applications Web ASP .Net MVC.</li>
+                                        <li> Être capable d'écrire un service ASP .Net MVC Web API.</li>
+                                        <li> Savoir intégrer aux applications Web ASP .Net des Frameworks JavaScript tels que BootStrap ou JQuery pour améliorer la qualité des interfaces clientes Web et mobiles.</li>
+                                        </ul>
+                                        <strong>CIBLE</strong>
+                                        <ul>
+                                        <li>Développeurs web…</li>
+                                        </ul>
+                                        <strong>SUIVI POST FORMATION :</strong>
+                                        <ul>
+                                        <li>Les services d’IEC ne s’arrêtent pas au moment de la remise du certificat. l'institut met à votre disposition un accompagnement personnalisé continu qui prendra effet à compte de la cloture de la session des formations</li>
+                                        </ul>
+                                        ">Détails</button>
+                            <button type="button" class="btn btn-secondary btn-sm btn-inscrire" data-bs-toggle="modal"
+                                data-bs-target="#inscriptionModal"
+                                data-title="Conception d'interfaces graphiques Web ASP .NET MVC">S'inscrire</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+
+            <div class="card-wrapper" data-category-item="Microsoft">
+                <div class="card text-center">
+                    <img src="img/informatiques/M5.png" class="card-img-top" alt="Excell" />
+                    <div class="card-body">
+                        <h5 class="card-title">Excell</h5>
+                        <div class="btn-group">
+                            <button type="button" class="btn btn-primary btn-sm btn-details" data-bs-toggle="modal"
+                                data-bs-target="#detailsModal" data-title="Excell" data-description="
+                            <strong>CODE :</strong> IEC-IM05<br>
+                            <strong>Durée :</strong> 01 Semaines<br>
+                            <strong>Date :</strong> Du 07 au 11 Mars<br>
+                            <strong>OBJECTIFS</strong><br>
+                             
+                            <ul>
+                            <li>Développer des tableaux plus complets (tableau croisé dynamique Excel).</li>
+                            <li> Gérer les données sous Excel.</li>
+                            <li> Réaliser des graphiques.</li>
+                            <li> Simuler des calculs.</li>
+                            <li> Réaliser une synthèse complète entre différents tableaux.</li>
+                            <li> Appréhender la gestion des données.</li>
+                            <li> Adopter des outils adaptés à vos besoins</li>
+                            </ul>
+                            <strong>  CIBLE</strong>
+                            <ul>
+                            <li>Tout public</li>
+                            </ul>
+                            <strong>SUIVI POST FORMATION :</strong>
+                            <ul>
+                            <li>Les services d’IEC ne s’arrêtent pas au moment de la remise du certificat. l'institut met à votre disposition un accompagnement personnalisé continu qui prendra effet à compte de la cloture de la session des formations</li>
+                            </ul>
+                            ">Détails</button>
+                            <a href="Formation_e_inscription.html" class="btn btn-secondary btn-sm">S'inscrire</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card-wrapper" data-category-item="Microsoft">
+                <div class="card text-center">
+                    <img src="img/informatiques/M6.png" class="card-img-top" alt="Word" />
+                    <div class="card-body">
+                        <h5 class="card-title">Word</h5>
+                        <div class="btn-group">
+                            <button type="button" class="btn btn-primary btn-sm btn-details" data-bs-toggle="modal"
+                                data-bs-target="#detailsModal" data-title="Word" data-description="
+                                        <strong>CODE :</strong> IEC-MR01<br>
+                                        <strong>Durée :</strong> 02 Semaines<br>
+                                        <strong>Date :</strong>  Du 07 au 18 mars<br>
+                                        <strong>OBJECTIFS</strong><br>
+                                        <ul>
+                                        <li>Découvrir le traitement de texte avec Word.</li>
+                                        <li> Créer ou modifier des courriers et documents simples.</li>
+                                        <li> Acquérir les fonctions avancées et gagner en efficacité</li>
+                                        </ul>
+                                        <strong>CIBLE</strong>
+                                        <ul>
+                                        <li>Tout public</li>
+                                        </ul>
+                                        <strong>SUIVI POST FORMATION :</strong>
+                                        <ul>
+                                        <li>Les services d’IEC ne s’arrêtent pas au moment de la remise du certificat. l'institut met à votre disposition un accompagnement personnalisé continu qui prendra effet à compte de la cloture de la session des formations</li>
+                                        </ul>
+                                        ">Détails</button>
+                            <button type="button" class="btn btn-secondary btn-sm btn-inscrire" data-bs-toggle="modal"
+                                data-bs-target="#inscriptionModal" data-title="Word">S'inscrire</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card-wrapper" data-category-item="Microsoft">
+                <div class="card text-center">
+                    <img src="img/informatiques/M7.png" class="card-img-top" alt="Access" />
+                    <div class="card-body">
+                        <h5 class="card-title">Access</h5>
+                        <div class="btn-group">
+                            <button type="button" class="btn btn-primary btn-sm btn-details" data-bs-toggle="modal"
+                                data-bs-target="#detailsModal" data-title="Access" data-description="
+                                        <strong>CODE :</strong>IEC-IM07<br>
+                                        <strong>Durée :</strong> 01 semaines<br>
+                                        <strong>Date :</strong> Du 04 au 08 Avril<br>
+                                        <strong>OBJECTIFS</strong><br>
+                                        <ul>
+                                        <li>Maîtriser des bases du logiciel Access.</li>
+                                        <li> Utiliser les principales fonctions dans Access.</li>
+                                        <li> Utiliser une fonction dans une table, une requête, un formulaire ou un état.</li>
+                                        <li> Imbriquer plusieurs fonctions.</li>
+                                        <li> Utiliser les outils d'aide pour approfondir les fonctions.</li>
+                                        </ul>
+                                        <strong>CIBLE</strong>
+                                        <ul>
+                                            <li>Manager, chef de projet,</li>
+                                            <li> Toute personne en charge de la transformation digitale de l’entreprise</li>
+                                        </ul>
+                                        <strong>SUIVI POST FORMATION :</strong>
+                                        <ul>
+                                        <li>Les services d’IEC ne s’arrêtent pas au moment de la remise du certificat. l'institut met à votre disposition un accompagnement personnalisé continu qui prendra effet à compte de la cloture de la session des formations</li>
+                                        </ul>
+                                        ">Détails</button>
+                            <button type="button" class="btn btn-secondary btn-sm btn-inscrire" data-bs-toggle="modal"
+                                data-bs-target="#inscriptionModal" data-title="Access">S'inscrire</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+
+
+
+            <div class="card-wrapper" data-category-item="Microsoft">
+                <div class="card text-center">
+                    <img src="img/informatiques/M8.png" class="card-img-top" alt="Microsoft SQL Server 2012" />
+                    <div class="card-body">
+                        <h5 class="card-title">Microsoft SQL Server 2012</h5>
+                        <div class="btn-group">
+                            <button type="button" class="btn btn-primary btn-sm btn-details" data-bs-toggle="modal"
+                                data-bs-target="#detailsModal" data-title=" Microsoft SQL Server 2012" data-description="
+                                        <strong>CODE :</strong> IEC-IM08<br>
+                                        <strong>Durée :</strong> 01 semaines<br>
+                                        <strong>Date :</strong>  Du 18 au 22 Avril<br>
+                                        <strong>OBJECTIFS</strong><br>
+                                        <ul>
+                                        <li> Savoir créer des bases de données et des fichiers de bases de données.</li>
+                                        <li> Être en mesure de créer des procédures stockées et des fonctions.</li>
+                                        <li> Maîtriser l'implémentation du code managé dans la base de données.</li>
+                                        <li> Savoir mettre en oeuvre l'intégrité des données dans Microsoft SQL Server.</li>
+                                        <li> Comprendre comment utiliser les index pour garantir la performance de la base.</li>
+                                        <li> Savoir utiliser le Transact SQL pour gérer les exceptions, créer des triggers.</li>
+                                        <li> Apprendre à utiliser les types de données spécialisés de SQL Server pour manipuler des données hiérarchiques XML ou encore pour gérer des données de localisation spatiale</li>
+                                        </ul>
+                                        <strong>CIBLE</strong>
+                                        <ul>
+                                        <li> Connaissance des concepts fondamentaux des bases de données relationnelles.
+                                        </li>
+                                        
+                                        </ul>
+                                        <strong>SUIVI POST FORMATION :</strong>
+                                        <ul>
+                                        <li>Les services d’IEC ne s’arrêtent pas au moment de la remise du certificat. l'institut met à votre disposition un accompagnement personnalisé continu qui prendra effet à compte de la cloture de la session des formations</li>
+                                        </ul>
+                                        ">Détails</button>
+                            <button type="button" class="btn btn-secondary btn-sm btn-inscrire" data-bs-toggle="modal"
+                                data-bs-target="#inscriptionModal"
+                                data-title="Microsoft SQL Server 2012">S'inscrire</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+
+
+
+
+
+            <div class="card-wrapper" data-category-item="Microsoft">
+                <div class="card text-center">
+                    <img src="img/informatiques/M9.png" class="card-img-top" alt="Microsoft Exchange" />
+                    <div class="card-body">
+                        <h5 class="card-title">Microsoft Exchange</h5>
+                        <div class="btn-group">
+                            <button type="button" class="btn btn-primary btn-sm btn-details" data-bs-toggle="modal"
+                                data-bs-target="#detailsModal" data-title=" Microsoft Exchange" data-description="
+                                        <strong>CODE :</strong> IEC-D01<br>
+                                        <strong>Durée :</strong> 02 semaines<br>
+                                        <strong>Date :</strong> Du 07 au 25 Mars<br>
+                                        <strong>OBJECTIFSS</strong><br>
+                                        
+                                        <strong>CIBLESS</strong>
+                                        
+                                        <strong>SUIVI POST FORMATION :</strong>
+                                        <ul>
+                                        <li>Les services d’IEC ne s’arrêtent pas au moment de la remise du certificat. l'institut met à votre disposition un accompagnement personnalisé continu qui prendra effet à compte de la cloture de la session des formations</li>
+                                        </ul>
+                                        ">Détails</button>
+                            <button type="button" class="btn btn-secondary btn-sm btn-inscrire" data-bs-toggle="modal"
+                                data-bs-target="#inscriptionModal" data-title="Microsoft Exchange">S'inscrire</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+
+            <!-- Développement -->
+
+            <div class="card-wrapper" data-category-item="Développement">
+                <div class="card text-center">
+                    <img src="img/informatiques/D1.jpg" class="card-img-top" alt="Vente à distance" />
+                    <div class="card-body">
+                        <h5 class="card-title">Développement web</h5>
+                        <div class="btn-group">
+                            <button type="button" class="btn btn-primary btn-sm btn-details" data-bs-toggle="modal"
+                                data-bs-target="#detailsModal" data-title=" Développement web" data-description="
+                                        <strong>CODE :</strong> IEC-D01<br>
+                                        <strong>Durée :</strong> 02 semaines<br>
+                                        <strong>Date :</strong> Du 07 au 25 Mars<br>
+                                        <strong>OBJECTIFS</strong><br>
+                                        <ul>
+                                        <li>Découper, assembler et intégrer tous les éléments d’une maquette graphique en HTML5 et CSS.</li>
+                                        <li> Ajouter du contenu audio et vidéo en HTML5.</li>
+                                        <li> Animer les pages web avec CSS3.</li>
+                                        <li> Appliquer les standards du web et les normes en vigueur.</li>
+                                        <li> Construire un site web fluide s’adaptant à tout type d’écran.</li>
+                                        <li> Améliorer le référencement naturel en utilisant les balises selon leur sémantique.</li>
+                                        <li> Faire réagir la page web en fonction des actions de l’utilisateur en javascript.</li>
+                                        <li> Concevoir un site maintenable grâce à la gestion des erreurs et exceptions.</li>
+                                        <li> Créer, gérer et afficher le contenu d’une base de données.</li>
+                                        </ul>
+                                        <strong>CIBLE</strong>
+                                        <ul>
+                                        <li>Auditeurs souhaitant réaliser et diriger des audits de certification du Système de management de la sécurité des denrées alimentaires.</li>
+                                        <li> Responsables ou consultants désirant maîtriser le processus d’audit du Système de management de la sécurité des denrées alimentaires.</li>
+                                        <li> Toute personne responsable du maintien de la conformité aux exigences du SMSDA .</li>
+                                        <li> Experts techniques désirant préparer un audit du Système de management de la sécurité des denrées alimentaires.</li>
+                                        <li> Conseillers spécialisés en management de la sécurité des denrées alimentaires.</li>
+                                        
+                                        </ul>
+                                        <strong>SUIVI POST FORMATION :</strong>
+                                        <ul>
+                                        <li>Les services d’IEC ne s’arrêtent pas au moment de la remise du certificat. l'institut met à votre disposition un accompagnement personnalisé continu qui prendra effet à compte de la cloture de la session des formations</li>
+                                        </ul>
+                                        ">Détails</button>
+                            <button type="button" class="btn btn-secondary btn-sm btn-inscrire" data-bs-toggle="modal"
+                                data-bs-target="#inscriptionModal" data-title="Développement web">S'inscrire</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+
+            <div class="card-wrapper" data-category-item="Développement">
+                <div class="card text-center">
+                    <img src="img/informatiques/D2.png" class="card-img-top" alt="Design graphique IEC" />
+                    <div class="card-body">
+                        <h5 class="card-title">Design graphique IEC</h5>
+                        <div class="btn-group">
+                            <button type="button" class="btn btn-primary btn-sm btn-details" data-bs-toggle="modal"
+                                data-bs-target="#detailsModal" data-title="Design graphique IEC" data-description="
+                                        <strong>CODE :</strong> IEC-D02<br>
+                                        <strong>Durée :</strong> 02 semaines<br>
+                                        <strong>Date :</strong>  Du 04 au 08 Avril<br>
+                                        <strong>OBJECTIFS</strong><br>
+                                        <ul>
+                                            <li>Traitement des images numériques.</li>
+                                            <li>Acquisition d’une méthode de travail professionnelle.</li>
+                                            <li>Utiliser et comprendre les logiciels Photoshop, Illustrator, InDesign.</li>
+                                            <li>Maitriser les techniques du design.</li>
+                                        </ul>
+                                        <strong>CIBLE </strong>
+                                        <ul>
+                                            <li>Infographiste</li>
+                                            <li> Entrepreneur</li>
+                                            <li> Community Manager</li>
+                                            <li> Illustrateur</li>
+                                            <li> Chef De Projet Marketing</li>
+                                            <li> Chargée De Communication</li>
+                                            <li> Webdesigner</li>
+                                            <li> Webmaster</li>
+                                            <li> Toute personne désirant d’apprendre le Graphic Design. </li>
+                                        </ul>
+                                        <strong>SUIVI POST FORMATION :</strong>
+                                        <ul>
+                                        <li>Les services d’IEC ne s’arrêtent pas au moment de la remise du certificat. l'institut met à votre disposition un accompagnement personnalisé continu qui prendra effet à compte de la cloture de la session des formations</li>
+                                        </ul>
+                                        ">Détails</button>
+                            <button type="button" class="btn btn-secondary btn-sm btn-inscrire" data-bs-toggle="modal"
+                                data-bs-target="#inscriptionModal" data-title="Design graphique IEC">S'inscrire</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card-wrapper" data-category-item="Développement">
+                <div class="card text-center">
+                    <img src="img/informatiques/D3.png" class="card-img-top" alt="Applications mobiles" />
+                    <div class="card-body">
+                        <h5 class="card-title">Applications mobiles</h5>
+                        <div class="btn-group">
+                            <button type="button" class="btn btn-primary btn-sm btn-details" data-bs-toggle="modal"
+                                data-bs-target="#detailsModal" data-title="Applications mobiles" data-description="
+                                        <strong>CODE :</strong> IEC-D03<br>
+                                        <strong>Durée :</strong> 02 semaines<br>
+                                        <strong>Date :</strong> Du 18 au 29 Avril<br>
+                                        <strong>OBJECTIFS</strong><br>
+                                        <ul>
+                                        <li>Savoir les principes et techniques de PhoneGap.</li>
+                                        <li> Comprendre comment convertir une application Web en application mobile.</li>
+                                        <li> Savoir déployer vos applications sur les stores.</li>
+                                        <li> Apprendre à optimiser vos déploiements</li>
+                                        </ul>
+                                        <strong>CIBLE</strong>
+                                        <ul>
+                                        <li>Développeurs</li>
+                                        <li>Chefs de projet, etc.</li>
+                                        </ul>
+                                        <strong>SUIVI POST FORMATION :</strong>
+                                        <ul>
+                                        <li>Les services d’IEC ne s’arrêtent pas au moment de la remise du certificat. l'institut met à votre disposition un accompagnement personnalisé continu qui prendra effet à compte de la cloture de la session des formations</li>
+                                        </ul>
+                                        <strong>PRE-REQUIS</strong>
+                                        <ul><li>
+                                            Des connaissances techniques de base sur les modèles de développement d'une application structurée .
+                                        </li></ul>
+                                        ">Détails</button>
+                            <button type="button" class="btn btn-secondary btn-sm btn-inscrire" data-bs-toggle="modal"
+                                data-bs-target="#inscriptionModal" data-title="Applications mobiles">S'inscrire</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card-wrapper" data-category-item="Développement">
+                <div class="card text-center">
+                    <img src="img/informatiques/D4.jpg" class="card-img-top" alt="Applications web" />
+                    <div class="card-body">
+                        <h5 class="card-title">Applications web</h5>
+                        <div class="btn-group">
+                            <button type="button" class="btn btn-primary btn-sm btn-details" data-bs-toggle="modal"
+                                data-bs-target="#detailsModal" data-title="Applications web" data-description="
+                                    <strong>CODE :</strong> IEC-D04<br>
+                                    <strong>Durée :</strong> 02 semaines<br>
+                                    <strong>Date :</strong> Du 16 au 27 Mai<br>
+                                    <strong>OBJECTIFS</strong><br>
+                                    <ul>
+                                        <li> Apprendre à créer une application Web ASP.Net interactive.</li>
+                                        <li> Créer des pages riches et réactives.</li>
+                                        <li> Gérer la sécurité et le déploiement</li>
+                                    </ul>
+                                    <strong>CIBLE</strong>
+                                    <ul>
+                                        <li>Développeurs Web</li>
+                                    </ul>
+                                    <strong>PRE-REQUIS</strong>
+                                    <ul><li>
+                                        Des connaissances techniques de base sur les modèles de développement d'une application structurée
+                                    </li></ul>
+                                    <strong>SUIVI POST FORMATION :</strong>
+                                    <ul>
+                                    <li>Les services d’IEC ne s’arrêtent pas au moment de la remise du certificat. l'institut met à votre disposition un accompagnement personnalisé continu qui prendra effet à compte de la cloture de la session des formations</li>
+                                    </ul>
+                                    ">Détails</button>
+                            <button type="button" class="btn btn-secondary btn-sm btn-inscrire" data-bs-toggle="modal"
+                                data-bs-target="#inscriptionModal" data-title="Applications web">S'inscrire</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+
+
+            <div class="card-wrapper" data-category-item="Développement">
+                <div class="card text-center">
+                    <img src="img/informatiques/D5.jpg" class="card-img-top" alt="DevOps et hyper-automatisation" />
+                    <div class="card-body">
+                        <h5 class="card-title">DevOps et hyper-automatisation</h5>
+                        <div class="btn-group">
+                            <button type="button" class="btn btn-primary btn-sm btn-details" data-bs-toggle="modal"
+                                data-bs-target="#detailsModal" data-title="DevOps et hyper-automatisation"
+                                data-description="
+                                        <strong>CODE :</strong>  IEC-D05<br>
+                                        <strong>Durée :</strong> 02 semaines<br>
+                                        <strong>Date :</strong> Du 15 au 26 Aout<br>
+                                        <strong>OBJECTIFSS</strong><br>
+                                        
+                                        <strong>CIBLES PUBLIQUES</strong>
+                                        
+                                        <strong>SUIVI POST FORMATION :</strong>
+                                        <ul>
+                                        <li>Les services d’IEC ne s’arrêtent pas au moment de la remise du certificat. l'institut met à votre disposition un accompagnement personnalisé continu qui prendra effet à compte de la cloture de la session des formations</li>
+                                        </ul>
+                                        ">Détails</button>
+                            <button type="button" class="btn btn-secondary btn-sm btn-inscrire" data-bs-toggle="modal"
+                                data-bs-target="#inscriptionModal"
+                                data-title="DevOps et hyper-automatisation">S'inscrire</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Logiciels -->
+
+            <div class="card-wrapper" data-category-item="Logiciels">
+                <div class="card text-center">
+                    <img src="img/informatiques/L1.png" class="card-img-top" alt="SPHYNX" />
+                    <div class="card-body">
+                        <h5 class="card-title">SPHYNX</h5>
+                        <div class="btn-group">
+                            <button type="button" class="btn btn-primary btn-sm btn-details" data-bs-toggle="modal"
+                                data-bs-target="#detailsModal" data-title="SPHYNX" data-description="
+                                            <strong>CODE :</strong> IEC-L01<br>
+                                            <strong>Durée :</strong> 02 semaines<br>
+                                            <strong>Date :</strong> Du 04 au 15 Avril<br>
+                                            <strong>OBJECTIFS</strong><br>
+                                            <ul>
+                                                <li>Apprendre à mettre en place des enquêtes complètes et professionnelles. Acquérir des connaissances générales sur les enquêtes par questionnaires</li>
+                                                <li> Découvrir les techniques d'analyse de résultats. Maîtriser l’interprétation des résultats et la préparation des rapports d'étude.</li>
+                                            </ul>
+                                            <strong>CIBLE</strong>
+                                            <ul>
+                                                <li>Manager</li>
+                                                <li> Chefs de projet.</li>
+                                                <li> Toute personne désirant apprendre à utiliser le loogiciel SPHYNX</li>
+                                            </ul>
+                                            <strong>SUIVI POST FORMATION :</strong>
+                                            <ul>
+                                            <li>Les services d’IEC ne s’arrêtent pas au moment de la remise du certificat. l'institut met à votre disposition un accompagnement personnalisé continu qui prendra effet à compte de la cloture de la session des formations</li>
+                                            </ul>
+                                            <strong>PRE-REQUIS</strong>
+                                            <ul><li>
+                                                Des bases en informatique.
+                                            </li></ul>
+                                            ">Détails</button>
+                            <button type="button" class="btn btn-secondary btn-sm btn-inscrire" data-bs-toggle="modal"
+                                data-bs-target="#inscriptionModal" data-title="SPHYNX">S'inscrire</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+
+
+            <div class="card-wrapper" data-category-item="Logiciels">
+                <div class="card text-center">
+                    <img src="img/informatiques/L2.png" class="card-img-top" alt="ARCGIS" />
+                    <div class="card-body">
+                        <h5 class="card-title">ARCGIS</h5>
+                        <div class="btn-group">
+                            <button type="button" class="btn btn-primary btn-sm btn-details" data-bs-toggle="modal"
+                                data-bs-target="#detailsModal" data-title="ARCGIS" data-description="
+                                        <strong>CODE :</strong>IEC-L02<br>
+                                        <strong>Durée :</strong> 02 semaines<br>
+                                        <strong>Date :</strong>  Du 02 au 13 Mai<br>
+                                        <strong>OBJECTIFS</strong><br>
+                                        <ul>
+                                            <li>Maîtriser le logiciel ARCGIS</li>
+                                            <li> Savoir comment créer et utiliser des cartes intelligentes</li>
+                                            <li> Savoir comment créer et gérer des bases de données géographiques</li>
+                                            <li> Comprendre comment résoudre des problèmes avec l'analyse spatiale</li>
+                                            <li> Créer des applications basées sur la carte</li>
+                                            <li> Utiliser le géotraitement pour automatiser le travail et effectuer des analyses</li>
+                                            <li> Apprendre à classer et gérer les géodatabases et les documents ARCGIS</li>
+                                        </ul>
+                                        <strong>CIBLE</strong>
+                                        <ul>
+                                            <li>Géologues, Analystes Environnementaux</li>
+                                            <li> Statisticiens, hydrauliciens</li>
+                                            <li> Urbanistes, Architectes, Topographes ou Génies civiles</li>
+                                            <li> Toute personne intéressé par les systèmes d'informations géographiques et de la géomatique</li>
+                                        </ul>
+                                        <strong>SUIVI POST FORMATION :</strong>
+                                        <ul>
+                                        <li>Les services d’IEC ne s’arrêtent pas au moment de la remise du certificat. l'institut met à votre disposition un accompagnement personnalisé continu qui prendra effet à compte de la cloture de la session des formations</li>
+                                        </ul>
+                                        <strong>PRE-REQUIS</strong>
+                                        <ul><li>
+                                            La connaissance de IBM SPSS Statistics n'est pas nécessaire, mais une compréhension basique des objectifs et fonctions du logiciel est un plus
+                                        </li></ul>
+                                        ">Détails</button>
+                            <button type="button" class="btn btn-secondary btn-sm btn-inscrire" data-bs-toggle="modal"
+                                data-bs-target="#inscriptionModal" data-title="ARCGIS">S'inscrire</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+
+            <div class="card-wrapper" data-category-item="Logiciels">
+                <div class="card text-center">
+                    <img src="img/informatiques/L3.png" class="card-img-top" alt="SPSS" />
+                    <div class="card-body">
+                        <h5 class="card-title">SPSS</h5>
+                        <div class="btn-group">
+                            <button type="button" class="btn btn-primary btn-sm btn-details" data-bs-toggle="modal"
+                                data-bs-target="#detailsModal" data-title="SPSS" data-description="
+                                            <strong>CODE :</strong> IEC-L03 16<br>
+                                            <strong>Durée :</strong> 02 semaines<br>
+                                            <strong>Date :</strong> Du 16 au 27 Mai<br>
+                                            <strong>OBJECTIFS</strong><br>
+                                            <ul>
+                                                <li>Découvrir les fonctionnalités de IBM SPSS Statistics</li>
+                                                <li> Savoir lire des données sur le logiciel</li>
+                                                <li> Apprendre à transformer les variables</li>
+                                                <li> Apprendre à utiliser ses fonctions pour calculer les variables</li>
+                                                <li> Comprendre comment fusionner des fichiers de données</li>
+                                                <li> Être capable de décrire les relations entre les variables</li>
+                                                <li> Apprendre à créer des tableaux prêts pour la présentation avec des tableaux personnalisés</li>
+                                                <li> Savoir personnaliser les tableaux croisés dynamiques</li>
+                                                <li> Pouvoir créer et personnaliser des graphiques</li>
+                                            </ul>
+                                            <strong>CIBLE</strong>
+                                            <ul>
+                                                <li>Toute personne possédant peu ou aucune expérience dans l'utilisation d'IBM SPSS Statistics</li>
+                                                <li> Toute personne qui envisage utiliser l’outil IBM SPSS Statistics</li>
+                                            </ul>
+                                            <strong>SUIVI POST FORMATION :</strong>
+                                            <ul>
+                                            <li>Les services d’IEC ne s’arrêtent pas au moment de la remise du certificat. l'institut met à votre disposition un accompagnement personnalisé continu qui prendra effet à compte de la cloture de la session des formations</li>
+                                            </ul>
+                                            <strong>PRE-REQUIS</strong>
+                                            <ul><li>
+                                                La connaissance de IBM SPSS Statistics n'est pas nécessaire, mais une compréhension basique des objectifs et fonctions du logiciel est un plus
+                                            </li></ul>
+                                            ">Détails</button>
+                            <button type="button" class="btn btn-secondary btn-sm btn-inscrire" data-bs-toggle="modal"
+                                data-bs-target="#inscriptionModal" data-title="SPSS">S'inscrire</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+
+
+            <div class="card-wrapper" data-category-item="Logiciels">
+                <div class="card text-center">
+                    <img src="img/informatiques/L4.jpg" class="card-img-top" alt="Oracle DBA" />
+                    <div class="card-body">
+                        <h5 class="card-title">Oracle DBA</h5>
+                        <div class="btn-group">
+                            <button type="button" class="btn btn-primary btn-sm btn-details" data-bs-toggle="modal"
+                                data-bs-target="#detailsModal" data-title="Oracle DBA" data-description="
+                                                <strong>CODE :</strong> IEC-L04<br>
+                                                <strong>Durée :</strong> 02 semaines<br>
+                                                <strong>Date :</strong>  Du 06 au 10 Juin<br>
+                                                <strong>OBJECTIFS</strong><br>
+                                                <ul>
+                                                    <li>Décrire, comprendre l’architecture d’une instance et d’une base de données Oracle</li>
+                                                    <li> Installer et configurer Oracle Database 11g</li>
+                                                    <li> Prise en main des outils d’administration avec Oracle Database 11g</li>
+                                                    <li> Configurer Oracle Net Services</li>
+                                                    <li> Gérer les structures de stockage de la base de données</li>
+                                                    <li> Surveiller et administrer les données d'annulation UNDO</li>
+                                                    <li> Gérer les données et les accès concurrents avec Oracle Database 11g</li>
+                                                    <li> Créer et gérer des comptes utilisateur sous Oracle Database 11g</li>
+                                                    <li> Réaliser les opérations élémentaires de sauvegarde/restauration</li>
+                                                    <li> Gérer les performances sous Oracle Database 11g</li>
+                                                </ul>
+                                                <strong>CIBLE</strong>
+                                                <ul>
+                                                    <li>Ingénieurs support,</li>
+                                                    <li>Administrateurs DBA,</li>
+                                                    <li>Développeurs Java,</li>
+                                                    <li>Consultants techniques,</li>
+                                                    <li>Toute personne désirant apprendre DBA Oracle.</li>
+                                                </ul>
+                                                <strong>SUIVI POST FORMATION :</strong>
+                                                <ul>
+                                                <li>Les services d’IEC ne s’arrêtent pas au moment de la remise du certificat. l'institut met à votre disposition un accompagnement personnalisé continu qui prendra effet à compte de la cloture de la session des formations</li>
+                                                </ul>
+                                                <strong>PRE-REQUIS</strong>
+                                                <ul><li>
+                                                Connaissances de base du système d’exploitation ⦁ Linux,
+                                                </li></ul>
+                                                ">Détails</button>
+                            <button type="button" class="btn btn-secondary btn-sm btn-inscrire" data-bs-toggle="modal"
+                                data-bs-target="#inscriptionModal" data-title="Oracle DBA">S'inscrire</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+
+
+            <div class="card-wrapper" data-category-item="Logiciels">
+                <div class="card text-center">
+                    <img src="img/informatiques/L5.png" class="card-img-top" alt="QUANTUMGIS" />
+                    <div class="card-body">
+                        <h5 class="card-title">QUANTUMGIS</h5>
+                        <div class="btn-group">
+                            <button type="button" class="btn btn-primary btn-sm btn-details" data-bs-toggle="modal"
+                                data-bs-target="#detailsModal" data-title="QUANTUMGIS" data-description="
+                                            <strong>CODE :</strong> IEC-EF03<br>
+                                            <strong>Durée :</strong> 02 semaines<br>
+                                            <strong>Date :</strong> Du 4 au 15 juillet<br>
+                                            <strong>OBJECTIFS</strong><br>
+                                            <ul>
+                                                <li>Se familiariser avec la terminologie SIG</li>
+                                                <li> Installer QGis et être familier avec son interface</li>
+                                                <li> Importer des données Vecteurs sous différents formats ainsi que des données Raster</li>
+                                                <li> Importer des cartes web (Openstreet Maps, Google Sattellite, Digital Globe, etc)</li>
+                                                <li> Travailler avec des bases de données spatialite, PostgreSQL et faire de petites requêtes SQL</li>
+                                                <li> Créer des données, établir des contraintes dans leur création</li>
+                                                <li> Établir des règles et vérifier la topologie des données</li>
+                                                <li> Réaliser des jointures spatiales et attributaires de vos couches</li>
+                                                <li> Réaliser des geotraitements, Télécharger gratuitement des SRTM et manipuler un Raster</li>
+                                                <li> Production automatisée des cartes d’atlas</li>
+                                            </ul>
+                                            <strong>CIBLES PUBLIQUES</strong>
+                                            <ul>
+                                                <li>Toute personne désirant se former sur l’utilisation du logiciel QGIS et acquérir de nouvelles compétences en Systèmes d’Information Géographique.
+
+                                            </li>
+                                            </ul>
+                                            <strong>SUIVI POST FORMATION :</strong>
+                                            <ul>
+                                            <li>Les services d’IEC ne s’arrêtent pas au moment de la remise du certificat. l'institut met à votre disposition un accompagnement personnalisé continu qui prendra effet à compte de la cloture de la session des formations</li>
+                                            </ul>
+
+                                            <strong>PRE-REQUIS</strong>
+                                            <ul><li>
+                                            Avoir la connaissance de l'environnement Windows, des SIG, de l'information géographique et des principes de cartographie.
+                                            </li></ul>
+                                            ">Détails</button>
+                            <button type="button" class="btn btn-secondary btn-sm btn-inscrire" data-bs-toggle="modal"
+                                data-bs-target="#inscriptionModal" data-title="TQUANTUMGIS">S'inscrire</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+
+            <div class="card-wrapper" data-category-item="Logiciels">
+                <div class="card text-center">
+                    <img src="img/informatiques/L6.png" class="card-img-top" alt="PHP/MYSQL" />
+                    <div class="card-body">
+                        <h5 class="card-title">PHP/MYSQL</h5>
+                        <div class="btn-group">
+                            <button type="button" class="btn btn-primary btn-sm btn-details" data-bs-toggle="modal"
+                                data-bs-target="#detailsModal" data-title="PHP/MYSQL" data-description="
+                                            <strong>CODE :</strong> IEC-L06<br>
+                                            <strong>Durée :</strong> 02 semaines<br>
+                                            <strong>Date :</strong> Du 04 au 15 Juillet<br>
+                                            <strong>OBJECTIFS</strong><br>
+                                            <ul>
+                                                <li>Utiliser toutes les nouveautés de PHP</li>
+                                                <li> Utiliser des bases de données</li>
+                                                <li> Envoyer, modifier, supprimer et sécuriser vos données</li>
+                                                <li> Utiliser les sessions et les cookies</li>
+                                                <li> Créer / écrire / modifier / supprimer des fichiers</li>
+                                                <li> Utiliser des commentaires</li>
+                                                <li> Utiliser des boucles</li>
+                                                <li> Utiliser des conditions</li>
+                                                <li> Faire des opérations</li>
+                                                <li> Utiliser des variables</li>
+                                            </ul>
+                                            <strong>CIBLE</strong>
+                                            <ul>
+                                                <li>Les débutants / intermédiaires / professionnels, etc.</li>
+                                            </ul>
+                                            <strong>SUIVI POST FORMATION :</strong>
+                                            <ul>
+                                            <li>Les services d’IEC ne s’arrêtent pas au moment de la remise du certificat. l'institut met à votre disposition un accompagnement personnalisé continu qui prendra effet à compte de la cloture de la session des formations</li>
+                                            </ul>
+
+                                            <strong>PRE-REQUIS</strong>
+                                            <ul><li>
+                                            avoir des bases en HTML</li></ul>
+                                            ">Détails</button>
+                            <button type="button" class="btn btn-secondary btn-sm btn-inscrire" data-bs-toggle="modal"
+                                data-bs-target="#inscriptionModal" data-title="PHP/MYSQL">S'inscrire</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+
+            <div class="card-wrapper" data-category-item="Logiciels">
+                <div class="card text-center">
+                    <img src="img/informatiques/L7.png" class="card-img-top" alt="3D studio Max" />
+                    <div class="card-body">
+                        <h5 class="card-title">3D studio Max</h5>
+                        <div class="btn-group">
+                            <button type="button" class="btn btn-primary btn-sm btn-details" data-bs-toggle="modal"
+                                data-bs-target="#detailsModal" data-title="3D studio Max" data-description="
+                                            <strong>CODE :</strong> IEC-L07<br>
+                                            <strong>Durée :</strong> 02 semaines<br>
+                                            <strong>Date :</strong> Du 04 au 08 Juillet<br>
+                                            <strong>OBJECTIFS</strong><br>
+                                            <ul>
+                                                <li> Cerner la logique et les étapes clés de la création d'image 3D.</li>
+                                                <li> Maîtriser l'interface de 3ds Max.</li>
+                                                <li> Modéliser des objets.</li>
+                                                <li> Appliquer des textures sur les objets 3D.</li>
+                                                <li> Mettre en place des lumières dans la scène.</li>
+                                                <li> Générer le rendu en vue de l'exportation</li>
+                                            </ul>
+                                            <strong>CIBLES PUBLIQUES</strong>
+                                            <ul>
+                                                <li>Graphistes</li>
+                                                <li> Dessinateurs</li>
+                                                <li> Réalisateurs d'animations</li>
+                                                <li> Techniciens de l'audiovisuel</li>
+                                                <li> Monteurs, truquistes vidéo</li>
+                                                <li> Infographistes 2D et 3D.</li>
+                                                <li> Toute personne désireuse de s’initier à la 3D</li>
+                                            </ul>
+                                            <strong>SUIVI POST FORMATION :</strong>
+                                            <ul>
+                                            <li>Les services d’IEC ne s’arrêtent pas au moment de la remise du certificat. l'institut met à votre disposition un accompagnement personnalisé continu qui prendra effet à compte de la cloture de la session des formations</li>
+                                            </ul>
+
+                                            <strong>PRE-REQUIS</strong>
+                                            <ul><li>
+                                            Connaître et comprendre son environnement de travail informatique. Une bonne pratique des logiciels graphiques est obligatoire. Connaissance d'un logiciel de DAO et d'un logiciel graphique.
+                                            </li></ul>
+                                            ">Détails</button>
+                            <button type="button" class="btn btn-secondary btn-sm btn-inscrire" data-bs-toggle="modal"
+                                data-bs-target="#inscriptionModal" data-title="3D studio Max">S'inscrire</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+
+            <div class="card-wrapper" data-category-item="Logiciels">
+                <div class="card text-center">
+                    <img src="img/informatiques/L8.png" class="card-img-top" alt="Adobe Photoshop" />
+                    <div class="card-body">
+                        <h5 class="card-title">Adobe Photoshop</h5>
+                        <div class="btn-group">
+                            <button type="button" class="btn btn-primary btn-sm btn-details" data-bs-toggle="modal"
+                                data-bs-target="#detailsModal" data-title="Adobe Photoshop" data-description="
+                                        <strong>CODE :</strong> IEC-L08<br>
+                                        <strong>Durée :</strong> 02 semaines<br>
+                                        <strong>Date :</strong>  Du 18 au 29 Juillet<br>
+                                        <strong>OBJECTIFS</strong><br>
+                                        <ul>
+                                            <li> Apprendre à créer des images et retoucher des photos</li>
+                                            <li> Retoucher un portrait</li>
+                                            <li> Sublimer des paysages</li>
+                                            <li> Supprimer des éléments gênants</li>
+                                            <li> Créer des photo-montages</li>
+                                        </ul>
+                                        <strong>CIBLE</strong>
+                                        <ul>
+                                            <li>Toute personne désireuse d’acquérir les bases de Photoshop dans un contexte professionnel et comprendre les principes de l'image numérique</li>
+                                        </ul>
+                                        <strong>SUIVI POST FORMATION :</strong>
+                                        <ul>
+                                        <li>Les services d’IEC ne s’arrêtent pas au moment de la remise du certificat. l'institut met à votre disposition un accompagnement personnalisé continu qui prendra effet à compte de la cloture de la session des formations</li>
+                                        </ul>
+                                        ">Détails</button>
+                            <button type="button" class="btn btn-secondary btn-sm btn-inscrire" data-bs-toggle="modal"
+                                data-bs-target="#inscriptionModal" data-title="Adobe Photoshop">S'inscrire</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+
+
+            <div class="card-wrapper" data-category-item="Logiciels">
+                <div class="card text-center">
+                    <img src="img/informatiques/L9.png" class="card-img-top" alt="Macromedia Flash" />
+                    <div class="card-body">
+                        <h5 class="card-title">Macromedia Flash</h5>
+                        <div class="btn-group">
+                            <button type="button" class="btn btn-primary btn-sm btn-details" data-bs-toggle="modal"
+                                data-bs-target="#detailsModal" data-title="Macromedia Flash" data-description="
+                                                <strong>CODE :</strong> IEC-L09<br>
+                                                <strong>Durée :</strong> 02 semaines<br>
+                                                <strong>Date :</strong> Du 18 au 22 Juillet<br>
+                                                <strong>OBJECTIFS</strong><br>
+                                                <ul>
+                                                    <li> Maîtriser l’interface.</li>
+                                                    <li> Savoir produire des dessins vectoriels.</li>
+                                                    <li> Etre capable de créer des animations et apporter de l'interactivité.</li>
+                                                    <li> Savoir publier votre projet.</li>
+                                                </ul>
+                                                <strong>CIBLE</strong>
+                                                <ul>
+                                                    <li>Graphiste.</li>
+                                                    <li>Webmaster</li>
+                                                    <li>Toute personne en charge de la création et de l’animation de pages pour le Web.</li>
+                                                    
+                                                </ul>
+                                                <strong>SUIVI POST FORMATION :</strong>
+                                                <ul>
+                                                <li>Les services d’IEC ne s’arrêtent pas au moment de la remise du certificat. l'institut met à votre disposition un accompagnement personnalisé continu qui prendra effet à compte de la cloture de la session des formations</li>
+                                                </ul>
+                                                ">Détails</button>
+                            <button type="button" class="btn btn-secondary btn-sm btn-inscrire" data-bs-toggle="modal"
+                                data-bs-target="#inscriptionModal" data-title="Macromedia Flash">S'inscrire</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+
+
+
+            <div class="card-wrapper" data-category-item="Logiciels">
+                <div class="card text-center">
+                    <img src="img/informatiques/L10.jpg" class="card-img-top" alt="Macromedia Dreamwaver" />
+                    <div class="card-body">
+                        <h5 class="card-title">Macromedia Dreamwaver</h5>
+                        <div class="btn-group">
+                            <button type="button" class="btn btn-primary btn-sm btn-details" data-bs-toggle="modal"
+                                data-bs-target="#detailsModal" data-title="Macromedia Dreamwaver" data-description="
+                                        <strong>CODE :</strong> IEC-EF03<br>
+                                        <strong>Durée :</strong> 02 semaines<br>
+                                        <strong>Date :</strong> Du 4 au 15 juillet<br>
+                                        <strong>OBJECTIFSS</strong><br>
+                                        
+                                        <strong>CIBLES PUBLIQUES</strong>
+                                        
+                                        <strong>SUIVI POST FORMATION :</strong>
+                                        <ul>
+                                        <li>Les services d’IEC ne s’arrêtent pas au moment de la remise du certificat. l'institut met à votre disposition un accompagnement personnalisé continu qui prendra effet à compte de la cloture de la session des formations</li>
+                                        </ul>
+
+                                        
+                                        ">Détails</button>
+                            <button type="button" class="btn btn-secondary btn-sm btn-inscrire" data-bs-toggle="modal"
+                                data-bs-target="#inscriptionModal" data-title="Montage vidéo">S'inscrire</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+
+
+
+
+            <div class="card-wrapper" data-category-item="Logiciels">
+                <div class="card text-center">
+                    <img src="img/informatiques/L11.jpg" class="card-img-top" alt="Montage vidéo" />
+                    <div class="card-body">
+                        <h5 class="card-title">Montage vidéo</h5>
+                        <div class="btn-group">
+                            <button type="button" class="btn btn-primary btn-sm btn-details" data-bs-toggle="modal"
+                                data-bs-target="#detailsModal" data-title="Montage vidéo" data-description="
+                                <strong>CODE :</strong> IEC-EF03<br>
+                                <strong>Durée :</strong> 02 semaines<br>
+                                <strong>Date :</strong> Du 4 au 15 juillet<br>
+                                <strong>OBJECTIFS</strong><br>
+                                <ul>
+                                    <li>Découvrir à quoi sert Dreamweaver,</li>
+                                    <li> Maîtriser l’utilisation de Dreamweaver,</li>
+                                    <li> Acquérir les bases de l'HTML et du CSS en utilisant Dreamweaver CC,</li>
+                                    <li> Créer un site web, de sa conception jusqu'à sa publication.</li>
+                                </ul>
+                                <strong>CIBLES PUBLIQUES</strong>
+                                <ul>
+                                    <li>Responsable et chargé marketing</li>
+                                    <li> responsable et chargé communication</li>
+                                    <li> webmaster</li>
+                                    <li> community manager</li>
+                                    <li> Toute personne qui souhaite apprendre les logiciels de la suite Adobe ou qui désire apprendre à modifier et/ou gérer son propre site internet.</li>
+                                </ul>
+                                <strong>SUIVI POST FORMATION :</strong>
+                                <ul>
+                                <li>Les services d’IEC ne s’arrêtent pas au moment de la remise du certificat. l'institut met à votre disposition un accompagnement personnalisé continu qui prendra effet à compte de la cloture de la session des formations</li>
+                                </ul>
+
+                                <strong>PRE-REQUIS</strong>
+                                <ul><li>
+                                    Connaissance de HTML et du CSS est un plus.
+                                </li></ul>
+                                ">Détails</button>
+                            <button type="button" class="btn btn-secondary btn-sm btn-inscrire" data-bs-toggle="modal"
+                                data-bs-target="#inscriptionModal" data-title="Montage vidéo">S'inscrire</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+
+
+
+
+
+    <!-- code end -->
+
+
+
+    <!-- Footer Start -->
+    <div class="footer-video-wrapper position-relative overflow-hidden text-white">
+        <!-- Vidéo en arrière-plan -->
+        <video class="footer-video position-absolute w-100 h-100 object-fit-cover" autoplay muted loop playsinline>
+            <source src="videos_IEC/videos_footer.mp4" type="video/mp4">
+            Votre navigateur ne supporte pas la vidéo.
+        </video>
+
+        <!-- Contenu réel du footer -->
+        <div class="footer-content position-relative" style="z-index: 1;">
+            <div class="container py-5">
+                <div class="row g-5">
+                    <!-- Colonne 1 -->
+                    <div class="col-md-6 col-lg-6 col-xl-3 d-flex justify-content-end align-items-start">
+                        <img src="img/LOGO_IEC_COVE_011_IEC png.png" alt="Description de l'image" class="img-fluid"
+                            style="color: white;" width="250" height="250">
+                    </div>
+
+                    <!-- Colonne 2 -->
+                    <div class="col-md-6 col-lg-6 col-xl-3">
+                        <div class="footer-item d-flex flex-column">
+                            <h4 class="text-white mb-4">EXPLORER</h4>
+                            <a href="index.html" class="text-white mb-2">Accueil</a>
+                            <a href="Formation.html" class="text-white mb-2">Formations</a>
+                            <a href="nos_cycles.html" class="text-white mb-2">Cycles</a>
+                            <a href="nos-seminaires.html" class="text-white mb-2">Séminaires</a>
+                            <a href="contact.html" class="text-white">Contact</a>
+                        </div>
+                    </div>
+
+                    <!-- Colonne 3 -->
+                    <div class="col-md-6 col-lg-6 col-xl-3">
+                        <div class="footer-item d-flex flex-column">
+                            <h4 class="text-white mb-4">CONTACTS</h4>
+                            <a href="#" class="text-white"><i class="fa fa-map-marker-alt me-2"></i> 53-55
+                                Avenue de
+                                Paris, Tunis</a>
+                            <a href="mailto:contact@internationaleliteconsulting.com" class="text-white"><i
+                                    class="fas fa-envelope me-2"></i>
+                                contact@internationaleliteconsulting.com</a>
+                            <a href="tel:+21655968927" class="text-white"><i class="fas fa-phone me-2"></i> +216
+                                55
+                                968
+                                927</a>
+                            <a href="#" class="text-white"><i class="fas fa-lock me-2"></i> Lundi - Samedi</a>
+                            <a href="#" class="text-white"><i class="fas fa-clock me-2"></i> 08:00 – 20:00</a>
+                        </div>
+                    </div>
+
+                    <!-- Colonne 4 -->
+                    <div class="col-md-6 col-lg-6 col-xl-3">
+                        <div class="footer-item d-flex flex-column align-items-end">
+                            <p class="mb-3">S'INSCRIRE A LA NEWSLETTER</p>
+                            <div class="position-relative w-100" style="max-width: 400px;">
+                                <input class="form-control rounded-pill w-100 py-3 ps-4 pe-5" type="text"
+                                    placeholder="Enter your email">
+                                <button type="button"
+                                    class="btn btn-secondary rounded-pill position-absolute top-0 end-0 py-2 mt-2 me-2">Subscribe</button>
+                            </div>
+                            <div class="mt-4 d-flex justify-content-end w-100" style="max-width: 400px;">
+                                <a class="btn btn-secondary btn-md-square rounded-circle me-3"
+                                    href="https://www.facebook.com/InternationalEliteConsulting/"><i
+                                        class="fab fa-facebook-f text-white"></i></a>
+                                <a class="btn btn-secondary btn-md-square rounded-circle me-3"
+                                    href="https://x.com/iecconsulting"><i class="fab fa-twitter text-white"></i></a>
+                                <a class="btn btn-secondary btn-md-square rounded-circle me-3"
+                                    href="https://www.instagram.com/internationaleliteconsulting/?hl=fr"><i
+                                        class="fab fa-instagram text-white"></i></a>
+                                <a class="btn btn-secondary btn-md-square rounded-circle me-3"
+                                    href="https://www.linkedin.com/company/international-%C3%A9lite-consulting/?originalSubdomain=tn"><i
+                                        class="fab fa-linkedin-in text-white"></i></a>
+                                <a class="btn btn-secondary btn-md-square rounded-circle me-0"
+                                    href="https://www.youtube.com/channel/UCd79H53vNvVFnfIXey6L8IA"><i
+                                        class="fab fa-youtube text-white"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer End -->
+
+    <!-- Copyright Start -->
+    <div class="container-fluid copyright py-4">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-auto text-center">
+                    <span class="text-body">
+                        <a href="#" class="border-bottom text-white">
+                            <i class="fas fa-copyright text-light me-2"></i>
+                            International Elite Consulting
+                        </a>, Tous droits réservés.
+                    </span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <!-- Copyright End -->
+
+
+    <!-- Back to Top -->
+    <a href="#" class="btn btn-secondary btn-lg-square rounded-circle back-to-top"><i class="fa fa-arrow-up"></i></a>
+
+
+    <!-- JavaScript Libraries -->
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.4/jquery.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="lib/wow/wow.min.js"></script>
+    <script src="lib/easing/easing.min.js"></script>
+    <script src="lib/waypoints/waypoints.min.js"></script>
+    <script src="lib/counterup/counterup.min.js"></script>
+    <script src="lib/owlcarousel/owl.carousel.min.js"></script>
+
+
+    <!-- Template Javascript -->
+    <script src="js/main.js"></script>
+
+
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            const filterBtns = document.querySelectorAll('.filter-btn');
+            // Cibler maintenant les .card-wrapper à l'intérieur de .category-section[data-category="all"]
+            const allCardWrappers = document.querySelectorAll('.category-section[data-category="all"] .card-wrapper');
+
+            // Function to filter content
+            function filterContent(category) {
+                allCardWrappers.forEach(cardWrapper => {
+                    const cardCategory = cardWrapper.getAttribute('data-category-item');
+                    if (category === 'all' || cardCategory === category) {
+                        cardWrapper.style.display = 'flex'; // Use flex to maintain card layout
+                        setTimeout(() => {
+                            cardWrapper.style.opacity = '1';
+                        }, 50); // Small delay for fade-in effect
+                    } else {
+                        cardWrapper.style.display = 'none';
+                        cardWrapper.style.opacity = '0';
+                    }
+                });
+            }
+
+            // Initial display: show all content when the page loads
+            filterContent('all');
+
+            // Add event listeners to filter buttons
+            filterBtns.forEach(btn => {
+                btn.addEventListener('click', function () {
+                    // Remove 'active' class from all buttons
+                    filterBtns.forEach(b => b.classList.remove('active'));
+                    // Add 'active' class to the clicked button
+                    this.classList.add('active');
+
+                    const category = this.getAttribute('data-category');
+                    filterContent(category);
+                });
+            });
+        });
+    </script>
+
+
+    <script>
+        document.querySelectorAll('.btn-details').forEach(btn => {
+            btn.addEventListener('click', function () {
+                const titre = this.getAttribute('data-title');
+                let description = this.getAttribute('data-description');
+                document.getElementById('detailsModalLabel').textContent = titre;
+                if (description) {
+                    // Ajout des icônes pour Durée et Date
+                    description = description
+                        .replace(/Durée\s*:/gi, '<i class="fas fa-clock"></i> <strong>Durée :</strong>')
+                        .replace(/Date\s*:/gi, '<i class="fas fa-calendar-alt"></i> <strong>Date :</strong>');
+                    document.getElementById('detailsModalBody').innerHTML = description;
+                } else {
+                    document.getElementById('detailsModalBody').innerHTML = "<p>Contenu détaillé pour <b>" + titre + "</b>.</p>";
+                }
+            });
+        });
+        document.querySelectorAll('.btn-inscrire').forEach(btn => {
+            btn.addEventListener('click', function () {
+                const titre = this.getAttribute('data-title');
+                document.getElementById('inscriptionModalLabel').textContent = "S'inscrire à " + titre;
+            });
+        });
+    </script>
+
+
+    <!-- les icones -->
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            document.querySelectorAll('.btn-details').forEach(btn => {
+                btn.addEventListener('click', function () {
+                    const titre = this.getAttribute('data-title');
+                    const description = this.getAttribute('data-description');
+
+                    const modalTitle = document.getElementById('detailsModalLabel');
+                    modalTitle.textContent = titre;
+
+                    const modalBody = document.getElementById('detailsModalBody');
+                    if (modalBody && description) {
+                        const codeMatch = description.match(/<strong>\s*CODE\s*:?\s*<\/strong>\s*([^<]*)/i);
+                        const dureeMatch = description.match(/<(strong|span)[^>]*>\s*Durée\s*:?\s*<\/\1>\s*([^<]*)/i);
+                        const dateMatch = description.match(/<(strong|span)[^>]*>\s*Date\s*:?\s*<\/\1>\s*([^<]*)/i);
+                        const objectifsMatch = description.match(/<strong>\s*OBJECTIFS\s*<\/strong>(.*?)<ul>(.*?)<\/ul>/is);
+                        const cibleMatch = description.match(/<strong>\s*CIBLE[S]?\s*<\/strong>(.*?)<ul>(.*?)<\/ul>/is);
+                        const suiviMatch = description.match(/<strong>\s*SUIVI POST FORMATION\s*:?\s*<\/strong>(.*?)<ul>(.*?)<\/ul>/is);
+                        const PRE_REQUIS = description.match(/<strong>\s*PRE-REQUIS\s*:?\s*<\/strong>(.*?)<ul>(.*?)<\/ul>/is);
+
+                        const formattedContent = `
+                                                                                            <div class="modal-info-header bg-light p-4 mb-4 rounded">
+                                                                                                <div class="info-item mb-3 d-flex align-items-center">
+                                                                                                    <i class="fas fa-bookmark text-primary me-2"></i>
+                                                                                                    <span><strong>CODE:</strong> ${codeMatch ? codeMatch[1].trim() : ''}</span>
+                                                                                                </div>
+                                                                                                <div class="info-item mb-3 d-flex align-items-center">
+                                                                                                    <i class="fas fa-clock text-primary me-2"></i>
+                                                                                                    <span><strong>Durée:</strong> ${dureeMatch ? dureeMatch[2].trim() : ''}</span>
+                                                                                                </div>
+                                                                                                <div class="info-item d-flex align-items-center">
+                                                                                                    <i class="fas fa-calendar-alt text-primary me-2"></i>
+                                                                                                    <span><strong>Date:</strong> ${dateMatch ? dateMatch[2].trim() : ''}</span>
+                                                                                                </div>
+                                                                                            </div>
+
+                                                                                            <div class="section-block">
+                                                                                                <div class="section-title">
+                                                                                                    <i class="fas fa-bullseye"></i>
+                                                                                                    <h5 class="mb-0">OBJECTIFS</h5>
+                                                                                                </div>
+                                                                                                <ul class="list-unstyled ps-4">
+                                                                                                    ${objectifsMatch ? objectifsMatch[2] : ''}
+                                                                                                </ul>
+                                                                                            </div>
+
+                                                                                            <div class="section-block">
+                                                                                                <div class="section-title">
+                                                                                                    <i class="fas fa-users"></i>
+                                                                                                    <h5 class="mb-0">CIBLE</h5>
+                                                                                                </div>
+                                                                                                <ul class="list-unstyled ps-4">
+                                                                                                    ${cibleMatch ? cibleMatch[2] : ''}
+                                                                                                </ul>
+                                                                                            </div>
+
+                                                                                            <div class="section-block">
+                                                                                                <div class="section-title">
+                                                                                                    <i class="fas fa-graduation-cap"></i>
+                                                                                                    <h5 class="mb-0">SUIVI POST FORMATION</h5>
+                                                                                                </div>
+                                                                                                <ul class="list-unstyled ps-4">
+                                                                                                    ${suiviMatch ? suiviMatch[2] : ''}
+                                                                                                </ul>
+                                                                                            </div>
+
+                                                                                            <div class="section-block">
+                                                                                                <div class="section-title">
+                                                                                                    <i class="fas fa-graduation-cap"></i>
+                                                                                                    <h5 class="mb-0">PRE-REQUIS</h5>
+                                                                                                </div>
+                                                                                                <ul class="list-unstyled ps-4">
+                                                                                                    ${PRE_REQUIS ? PRE_REQUIS[2] : ''}
+                                                                                                </ul>
+                                                                                            </div>
+                                                                                        `;
+
+                        modalBody.innerHTML = formattedContent;
+                    }
+                });
+            });
+        });
+
+    </script>
+
+
+    <script>
+        // Sélectionne tous les boutons "Détails"
+        document.querySelectorAll('.btn-details').forEach(button => {
+            button.addEventListener('click', () => {
+                // Récupère le titre et la description
+                const title = button.getAttribute('data-title');
+                const description = button.getAttribute('data-description');
+
+                // Met à jour le contenu de la modale
+                document.getElementById('detailsModalLabel').innerHTML = title;
+                document.getElementById('detailsModalBody').innerHTML = description;
+            });
+        });
+    </script>
+
+</body>
+
+</html>

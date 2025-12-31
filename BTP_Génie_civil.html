@@ -1,0 +1,2046 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="utf-8" />
+    <link rel="Icon" href="img/logo-footer_IEC.png">
+    <title>International Elite Consulting </title>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700;900&family=Montserrat:wght@400;700;900&display=swap"
+        rel="stylesheet" />
+
+    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.15.4/css/all.css" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.4.1/font/bootstrap-icons.css" rel="stylesheet" />
+
+    <link href="lib/animate/animate.min.css" rel="stylesheet" />
+    <link href="lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet" />
+
+    <link href="css/bootstrap.min.css" rel="stylesheet" />
+
+    <!-- Google Web Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,400;0,700;0,900;1,400;1,700;1,900&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+
+    <!-- Icon Font Stylesheet -->
+    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.15.4/css/all.css" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.4.1/font/bootstrap-icons.css" rel="stylesheet">
+
+    <!-- Libraries Stylesheet -->
+    <link href="lib/animate/animate.min.css" rel="stylesheet">
+    <link href="lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet">
+
+
+    <!-- Customized Bootstrap Stylesheet -->
+    <link href="css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Template Stylesheet -->
+    <link href="css/style.css" rel="stylesheet">
+
+    <!-- template de contact et catalogue de formation -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css" />
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+        integrity="sha512-..." crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+        integrity="sha512-..." crossorigin="an1onymous" />
+
+
+    <style>
+        body {
+            font-family: 'Lato', sans-serif;
+        }
+
+        .category-buttons a {
+            margin: 5px;
+            cursor: pointer;
+            transition: background-color 0.3s, color 0.3s;
+        }
+
+        .category-buttons a.active,
+        .category-buttons a:hover {
+            background-color: #800000;
+            color: white !important;
+            border-color: #800000 !important;
+        }
+
+        /* Conteneur des cartes pour Flexbox */
+        .row.category-section {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1.5rem;
+            justify-content: flex-start;
+        }
+
+        .category-section .card-wrapper {
+            display: flex;
+            margin-bottom: 1.5rem;
+            height: 100%;
+            flex: 1 1 auto;
+        }
+
+        /* Responsive – largeur des cartes */
+        .category-section .card-wrapper {
+            flex: 0 0 100%;
+            max-width: 100%;
+        }
+
+        @media (min-width: 576px) {
+            .category-section .card-wrapper {
+                flex: 0 0 100%;
+                max-width: 100%;
+            }
+        }
+
+        @media (min-width: 768px) {
+            .category-section .card-wrapper {
+                flex: 0 0 calc(50% - 0.75rem);
+                max-width: calc(50% - 0.75rem);
+            }
+        }
+
+        @media (min-width: 992px) {
+            .category-section .card-wrapper {
+                flex: 0 0 calc(33.333% - 1rem);
+                max-width: calc(33.333% - 1rem);
+            }
+        }
+
+        /* Cartes */
+        .card {
+            display: flex;
+            flex-direction: column;
+            height: 100%;
+            width: 100%;
+            background-color: white;
+            color: #000;
+            border: none;
+            transition: transform 0.2s, background-color 0.3s, color 0.3s;
+        }
+
+        /* Image de la carte */
+        .card-img-top {
+            height: 200px;
+            width: 100%;
+            object-fit: cover;
+            border-top-left-radius: 0.25rem;
+            border-top-right-radius: 0.25rem;
+        }
+
+        /* Corps de la carte (titre + boutons) */
+        .card-body {
+            flex-grow: 1;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        /* Titre */
+        .card-title {
+            color: #000;
+            margin-bottom: 1rem;
+            transition: color 0.3s;
+        }
+
+        /* Groupe de boutons côte à côte */
+        .card-body .btn-group {
+            display: flex;
+            justify-content: space-between;
+            gap: 0.5rem;
+            margin-top: auto;
+        }
+
+        /* Bouton Détails en bleu */
+        .card-body .btn-primary {
+            background-color: #007bff;
+            border-color: #007bff;
+            color: white;
+            padding: 0.375rem 0.75rem;
+            flex: 1;
+            text-align: center;
+            text-decoration: none;
+            border-radius: 0.25rem;
+            transition: background-color 0.3s, border-color 0.3s;
+        }
+
+        .card-body .btn-primary:hover {
+            background-color: #0056b3;
+            border-color: #0056b3;
+            color: white;
+        }
+
+        /* Bouton S'inscrire en vert */
+        .card-body .btn-secondary {
+            background-color: #28a745;
+            border-color: #28a745;
+            color: white;
+            padding: 0.375rem 0.75rem;
+            flex: 1;
+            text-align: center;
+            text-decoration: none;
+            border-radius: 0.25rem;
+            transition: background-color 0.3s, border-color 0.3s;
+        }
+
+        .card-body .btn-secondary:hover {
+            background-color: #218838;
+            border-color: #1e7e34;
+            color: white;
+        }
+
+        /* Hover sur carte */
+        .card:hover {
+            transform: scale(1.03);
+            background-color: white;
+            color: #800000;
+        }
+
+        .card:hover .card-title {
+            color: #800000 !important;
+        }
+
+        .card:hover .btn-primary {
+            background-color: #800000;
+            border-color: #800000;
+            color: white;
+        }
+
+        /* topbar */
+        .topbar {
+            background: linear-gradient(90deg, #0b3a13, #800000);
+        }
+
+        /* Pour que le texte soit bien visible */
+        .topbar a {
+            color: #f8f9fa;
+            text-decoration: none;
+        }
+
+        .topbar a:hover {
+            color: #ffd6d6;
+        }
+
+        /* Petite amélioration des icônes */
+        .topbar i {
+            margin-right: 5px;
+        }
+
+        /* style des contenu details */
+
+        /* Centrer et styliser le titre du modal */
+        #detailsModal .modal-title {
+            text-align: center;
+            font-weight: bold;
+            color: #800000;
+            width: 100%;
+        }
+
+        #detailsModal .modal-dialog {
+            max-width: 600px;
+            width: 95%;
+            margin: auto;
+        }
+
+        #detailsModal .modal-body ul {
+            text-align: left;
+            margin: 0 0 1rem 0;
+            padding-left: 1.2rem;
+            list-style: disc inside;
+        }
+
+        #detailsModal .modal-body strong {
+            display: block;
+            margin-top: 1.2em;
+            margin-bottom: 0.5em;
+            font-size: 1.08em;
+            color: #800000;
+            text-align: left;
+        }
+
+        #detailsModal .modal-body {
+            text-align: center;
+            font-size: 1rem;
+            line-height: 1.6;
+            padding: 2rem;
+        }
+
+        /* Styliser le code */
+        #detailsModal .modal-body strong {
+            color: #111;
+            font-weight: bold;
+        }
+
+        /* Icônes pour durée et date */
+        #detailsModal .fa-clock,
+        #detailsModal .fa-calendar-alt {
+            color: #800000;
+            margin-right: 6px;
+            font-size: 1.1em;
+            vertical-align: middle;
+        }
+
+        #detailsModal .modal-content {
+            padding: 0.5rem 0;
+        }
+
+        /* Bouton Détails stylisé */
+        .btn-details {
+            font-weight: bold;
+            letter-spacing: 1px;
+            background: #fff;
+            color: #fefefe !important;
+            border: 2px solid #800000;
+            transition: background 0.3s, color 0.3s;
+        }
+
+        .btn-details:hover {
+            background: #800000;
+            color: #fff !important;
+        }
+
+        /* style du formulaire */
+
+        /* À placer dans ton fichier CSS ou dans un <style> */
+        .bg-light {
+            background: #f8f9fa !important;
+        }
+
+        .shadow {
+            box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, .10) !important;
+        }
+
+        .rounded {
+            border-radius: 1rem !important;
+        }
+
+        input,
+        select,
+        textarea {
+            background: #fff !important;
+        }
+
+        .form-wrapper {
+            background-color: #f8f9fa;
+            border-radius: 1rem;
+            padding: 2rem;
+            width: 100%;
+            max-width: 700px;
+            box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.1);
+            margin: 0 auto;
+        }
+
+        /* MODALE (POP-UP) GÉNÉRALE */
+        .modal {
+            display: none;
+            position: fixed;
+            z-index: 9999;
+            left: 0;
+            top: 0;
+            width: 100%;
+            height: 100%;
+            overflow: auto;
+            background-color: rgba(0, 0, 0, 0.6);
+
+
+        }
+
+        /* CONTENU DE LA MODALE */
+        .modal-content {
+            background-color: #fff;
+            padding: 30px;
+            padding: 30px;
+            border-radius: 10px;
+            width: 90%;
+            max-width: 500px;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+            font-family: 'Arial', sans-serif;
+        }
+
+        /* TITRE DE LA MODALE */
+        .modal-content h2 {
+            margin-bottom: 20px;
+            text-align: center;
+            color: #800000;
+        }
+
+        /* FORMULAIRE */
+        .modal-content form {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        /* LABELS */
+        .modal-content label {
+            font-weight: bold;
+            color: #333;
+        }
+
+        /* INPUTS */
+        .modal-content input,
+        .modal-content select {
+            padding: 10px;
+            border: 1px solid #ccc;
+            border-radius: 6px;
+            font-size: 14px;
+        }
+
+        /* BOUTON DE SOUMISSION */
+        .modal-content button {
+            background-color: #800000;
+            color: white;
+            border: none;
+            padding: 12px;
+            border-radius: 6px;
+            cursor: pointer;
+            font-weight: bold;
+            transition: background-color 0.3s ease;
+        }
+
+        .modal-content button:hover {
+            background-color: #a00000;
+        }
+
+        /* BOUTON FERMER */
+        .close {
+            color: #aaa;
+            float: right;
+            font-size: 28px;
+            font-weight: bold;
+            margin-top: -20px;
+            cursor: pointer;
+        }
+
+        .close:hover {
+            color: black;
+        }
+
+        /* pour les icones  */
+
+
+
+        .info-header {
+            background: #f8f9fa;
+            border-radius: 8px;
+            padding: 1.5rem;
+            margin-bottom: 2rem;
+        }
+
+        .info-row {
+            margin-bottom: 1rem;
+            text-align: left;
+        }
+
+        .info-row:last-child {
+            margin-bottom: 0;
+        }
+
+        .info-item {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .info-item i {
+            color: #800000;
+            font-size: 1.2em;
+            width: 25px;
+        }
+
+        .info-item strong {
+            margin-right: 0.5rem;
+            color: #333;
+        }
+
+        .section-block {
+            margin-bottom: 2rem;
+        }
+
+        .section-title {
+            display: flex;
+            align-items: center;
+            color: #800000;
+            border-bottom: 2px solid #800000;
+            padding-bottom: 0.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .section-title i {
+            margin-right: 0.5rem;
+            font-size: 1.2em;
+        }
+    </style>
+
+    <!-- autre style -->
+    <style>
+        /* Style pour la modale des détails */
+        .modal-info-header {
+            background-color: #f8f9fa;
+            border-radius: 8px;
+        }
+
+        .info-item {
+            color: #333;
+        }
+
+        .info-item i {
+            color: #800000;
+            width: 24px;
+        }
+
+        .section-block {
+            margin-bottom: 2rem;
+        }
+
+        .section-title {
+            display: flex;
+            align-items: center;
+            color: #800000;
+            border-bottom: 2px solid #800000;
+            padding-bottom: 0.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .section-title i {
+            margin-right: 0.5rem;
+            font-size: 1.2em;
+        }
+
+        .section-block ul {
+            margin-bottom: 0;
+        }
+
+        .section-block li {
+            margin-bottom: 0.5rem;
+            position: relative;
+            padding-left: 1.5rem;
+        }
+
+        .section-block li:before {
+            content: "•";
+            color: #800000;
+            position: absolute;
+            left: 0;
+        }
+
+
+
+        /* Style pour la modale d'inscription */
+        .modal-dialog.modal-dialog-centered {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            max-width: 800px;
+            /* Ajustez selon vos besoins */
+            margin: 1.75rem auto;
+        }
+
+        .modal-content {
+            width: 100%;
+            margin: auto;
+            border-radius: 15px;
+        }
+
+        .modal-body {
+            width: 100%;
+            max-width: 600px;
+            /* Ajustez selon vos besoins */
+            margin: auto;
+            padding: 2rem !important;
+        }
+
+        /* Assurer que le contenu du formulaire est bien centré */
+        .modal-body .w-100 {
+            max-width: 100%;
+            margin: auto;
+        }
+
+        /* Style pour le conteneur du formulaire */
+        .bg-light {
+            border-radius: 10px;
+            padding: 2rem;
+        }
+
+        /* Style responsive */
+        @media (max-width: 768px) {
+            .modal-dialog {
+                margin: 1rem;
+            }
+
+            .modal-body {
+                padding: 1rem !important;
+            }
+        }
+    </style>
+    <!-- couleurs des polices  -->
+
+    <style>
+        /* Texte général en noir */
+        #detailsModal .modal-body {
+            color: #000000;
+            /* Noir */
+            font-family: 'Arial', sans-serif;
+            font-size: 15px;
+        }
+
+        /* Titres en gras et bien visibles */
+        #detailsModal .modal-body strong {
+            color: #000000;
+            font-weight: bold;
+            display: block;
+            margin-top: 15px;
+            font-size: 16px;
+        }
+
+        /* Listes bien espacées */
+        #detailsModal .modal-body ul {
+            padding-left: 20px;
+            color: #000000;
+            margin-bottom: 15px;
+        }
+
+        #detailsModal .modal-body ul li {
+            margin-bottom: 6px;
+        }
+
+        /* Icônes et dates */
+        #detailsModal .modal-body i {
+            color: #000000;
+            margin-right: 6px;
+        }
+
+        /* Centrage du haut */
+        #detailsModal .modal-body div[style*="text-align:center"] {
+            margin-bottom: 15px;
+        }
+
+        /* Paragraphes */
+        #detailsModal .modal-body p {
+            color: #000000;
+        }
+    </style>
+
+
+</head>
+
+<body>
+
+    <!-- Spinner Start -->
+    <div id="spinner"
+        class="show bg-white position-fixed translate-middle w-100 vh-100 top-50 start-50 d-flex align-items-center justify-content-center">
+        <div class="spinner-border text-primary" style="width: 3rem; height: 3rem;" role="status">
+            <span class="sr-only">Loading...</span>
+        </div>
+    </div>
+    <!-- Spinner End -->
+
+    <!-- Topbar Start -->
+    <div class="container-fluid topbar bg-secondary d-none d-xl-block w-100">
+        <div class="container">
+            <div class="row gx-0 align-items-center" style="height: 45px;">
+                <div class="col-lg-6 text-center text-lg-start mb-lg-0">
+                    <div class="d-flex flex-wrap">
+                        <a href="#" class="text-muted me-4"><i class="fas fa-envelope"></i>Contactez-nous</a>
+                        <a href="tel:+216 55 968 927" class="text-muted me-4"><i
+                                class="fas fa-phone-alt text-primary me-2"></i> +216 55 968 927 </a>
+                        <a href="CATALOGUE IEC -2024 IEC.pdf" class="text-muted me-0" target="_blank"><i
+                                class="fas fa-download"></i>Catalogue Des Formations 2024</a>
+                    </div>
+                </div>
+                <div class="col-lg-6 text-center text-lg-end">
+                    <div class="d-flex align-items-center justify-content-end">
+                        <a href="https://www.facebook.com/InternationalEliteConsulting/"
+                            class="btn btn-light btn-sm-square rounded-circle me-3"><i
+                                class="fab fa-facebook-f"></i></a>
+                        <a href="https://x.com/iecconsulting" class="btn btn-light btn-sm-square rounded-circle me-3"><i
+                                class="fab fa-twitter"></i></a>
+                        <a href="https://www.instagram.com/internationaleliteconsulting/?hl=fr"
+                            class="btn btn-light btn-sm-square rounded-circle me-3"><i class="fab fa-instagram"></i></a>
+                        <a href="https://www.linkedin.com/company/international-%C3%A9lite-consulting/?originalSubdomain=tn"
+                            class="btn btn-light btn-sm-square rounded-circle me-3"><i
+                                class="fab fa-linkedin-in"></i></a>
+                        <a href="https://www.youtube.com/channel/UCd79H53vNvVFnfIXey6L8IA"
+                            class="btn btn-light btn-sm-square rounded-circle me-0"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Topbar End -->
+
+    <!-- Navbar & Hero Start -->
+    <div class="container-fluid nav-bar sticky-top px-0 px-lg-4 py-2 py-lg-0">
+        <div class="container">
+            <nav class="navbar navbar-expand-lg navbar-light">
+                <a href="" class="navbar-brand p-0">
+                    <img src="img/LOGO IEC COVE 01.png" alt="Logo" width="150" height="150">
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse">
+                    <span class="fa fa-bars"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarCollapse">
+                    <div class="navbar-nav d-flex align-items-center mx-auto py-0">
+                        <a href="index.html" class="nav-item nav-link">Accueil</a>
+
+                        <!-- liste déroulante de Domaine des Formations -->
+                        <div class="nav-item dropdown">
+                            <a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown">Domaines des
+                                Formations</a>
+                            <div class="dropdown-menu m-0">
+                                <a href="Assistance_des_entreprises.html" class="dropdown-item">assistance des
+                                    entreprises</a>
+                                <a href="Formations_entrepreneuriales.html" class="dropdown-item">Formations
+                                    entrepreneuriales</a>
+                                <a href="formation_technique.html" class="dropdown-item">Formations techniques</a>
+                                <a href="informatique.html" class="dropdown-item">Informatique</a>
+                                <a href="Ingenierie_telecommunications.html" class="dropdown-item">Ingénierie de la
+                                    télécommunications</a>
+                                <a href="Cyber_security_Data_analyst.html" class="dropdown-item">Cyber security & Data
+                                    analyst</a>
+                                <a href="BTP_Génie_civil.html" class="dropdown-item">BTP & Génie civil</a>
+                                <a href="#" class="dropdown-item">Audit, Comptabilité & Finance</a>
+                                <a href="Gestion_des_projets.html" class="dropdown-item">Gestion des projets</a>
+                                <a href="Marchée_publics.html" class="dropdown-item">Marchés publics</a>
+                                <a href="Secretariat_Archive_Bureau_ordre.html" class="dropdown-item">Sécretariat,
+                                    Archives & Bureau d'ordre</a>
+                                <a href="GRH_Leadership_Management_des_organisations.html" class="dropdown-item">GRH,
+                                    Leadership & Management des organisations</a>
+                                <a href="QUALITE_HYGIÈNE_SÉCURITE_ENVIRONNEMENTALE.html" class="dropdown-item">Qualité,
+                                    Hygiène & Sécurité environnementale</a>
+                                <a href="Droit_travail_Securite_Sociale.html" class="dropdown-item">Droit de travail &
+                                    Sécurité sociale</a>
+                                <a href="Digitalisation_administration_publique.html"
+                                    class="dropdown-item">Digitalisation de l'administration publique</a>
+                                <a href="Douanes_Logistique_Transport.html" class="dropdown-item">Douanes, Logistiques &
+                                    Transports</a>
+                                <a href="Marketing_Communication_Distribution.html" class="dropdown-item">Marketing,
+                                    Communication & Distribution</a>
+                            </div>
+                        </div>
+
+                        <!-- liste déroulante de Formations en ligne -->
+                        <div class="nav-item dropdown">
+                            <a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown">Formations en
+                                ligne</a>
+                            <div class="dropdown-menu m-0">
+                                <a href="#" class="dropdown-item">
+                                    <i class="fas fa-laptop-code me-2"></i> Formations E-learning
+                                </a>
+                                <a href="#" class="dropdown-item">
+                                    <i class="fas fa-chalkboard-teacher me-2"></i> Réservation salle virtuelle
+                                </a>
+                                <a href="#" class="dropdown-item">
+                                    <i class="fas fa-id-card me-2"></i> Abonnement E-learning
+                                </a>
+                            </div>
+                        </div>
+
+                        <!-- liste déroulante de Normes ISO -->
+                        <div class="nav-item dropdown">
+                            <a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown">Normes ISO</a>
+                            <div class="dropdown-menu m-0">
+                                <a href="#" class="dropdown-item">En partenariat avec PECB</a>
+                            </div>
+                        </div>
+
+                        <a href="#" class="nav-item nav-link">Exécutive MBA</a>
+                        <a href="#" class="nav-item nav-link">Formations personnalisées</a>
+                    </div>
+                </div>
+            </nav>
+        </div>
+    </div>
+    <!-- Navbar & Hero End -->
+
+
+    <!-- code start -->
+    <div class="container py-5">
+        <h2 class="text-center mb-4">BTP & G&Eacute;NIE CIVIL</h2>
+
+
+
+        <div class="row category-section active" data-category="all">
+
+            <!-- Microsoft -->
+            <div class="card-wrapper" data-category-item="Microsoft">
+                <div class="card text-center">
+                    <img src="img/btp_genie_civil/GC2.jpg" class="card-img-top"
+                        alt="Dimensionnement des ouvrages en béton armé & en charpente" />
+                    <div class="card-body">
+                        <h5 class="card-title">Dimensionnement des ouvrages en béton armé & en charpente</h5>
+                        <div class="btn-group">
+                            <button type="button" class="btn btn-primary btn-sm btn-details" data-bs-toggle="modal"
+                                data-bs-target="#detailsModal"
+                                data-title="Dimensionnement des ouvrages en béton armé & en charpente" data-description='
+                                    <div style="text-align:center;">
+                                        <strong>CODE:</strong> IEC-BG01<br>
+                                        <span style="display:inline-block;margin:8px 0;">
+                                            <i class="fas fa-clock"></i> <span style="font-weight:500;">Durée:</span> 02 semaines
+                                        </span><br>
+                                        <span style="display:inline-block;margin-bottom:8px;">
+                                            <i class="fas fa-calendar-alt"></i> <span style="font-weight:500;">Date:</span>Du 14 au 25 Mars
+                                        </span>
+                                    </div>
+                                    <strong>OBJECTIFS</strong>
+                                    <ul>
+                                        <li>⦁ Pr&eacute;-dimensionner ou v&eacute;rifier rapidement la bonne tenue d&rsquo;&eacute;l&eacute;ments de
+                                structures en B&eacute;ton Arm&eacute; (BA), m&eacute;tal ou bois</li>
+                                <li>⦁ Acqu&eacute;rir les ordres de grandeurs (r&eacute;sistances, dimensions, ratios d&rsquo; armatures)
+                                </li>
+                                <li>⦁ Acqu&eacute;rir les bases des Eurocodes structuraux</li>
+                                </ul>
+                                <strong>CIBLE</strong>
+                                 <ul>
+                                    <li> Techniciens et ingénieurs des Bureaux d’Études (BE)</li>
+                                    <li> Dessinateurs, projeteurs</li>
+                                    <li> Utilisateurs de logiciels à la recherche de méthodes rapides de validation des calculs</li>
+                                    <li> Vérificateurs chargés de la conception et du calcul des structures de bâtiment,etc.</li>
+                                 </ul>
+                                <strong>SUIVI POST FORMATION:</strong>
+                                <ul>
+                                    <li>Les services d’IEC ne s’arrêtent pas au moment de la remise du certificat.
+                                        L&apos;institut met à votre disposition un accompagnement personnalisé continu
+                                        qui prendra effet à compte de la clôture de la session des formations</li>
+                                </ul>
+
+                                <strong>PRE-REQUISSS</strong>
+                                 
+                                '>Détails
+                            </button>
+                            <button type="button" class="btn btn-secondary btn-sm btn-inscrire" data-bs-toggle="modal"
+                                data-bs-target="#inscriptionModal"
+                                data-title="Dimensionnement des ouvrages en béton armé & en charpente">S'inscrire</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- Modal Détails -->
+            <div class="modal fade" id="detailsModal" tabindex="-1" aria-labelledby="detailsModalLabel"
+                aria-hidden="true">
+                <div class="modal-dialog modal-dialog-centered">
+                    <div class="modal-content">
+                        <div class="modal-header">
+                            <h5 class="modal-title" id="detailsModalLabel">Détails</h5>
+                            <button type="button" class="btn-close" data-bs-dismiss="modal"
+                                aria-label="Fermer"></button>
+                        </div>
+                        <div class="modal-body" id="detailsModalBody"></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Modal S'inscrire -->
+            <div class="modal fade" id="inscriptionModal" tabindex="-1" aria-labelledby="inscriptionModalLabel"
+                aria-hidden="true">
+                <div class="modal-dialog modal-dialog-centered modal-lg">
+                    <div class="modal-content">
+                        <div class="modal-header">
+                            <h5 class="modal-title" id="inscriptionModalLabel">S'inscrire</h5>
+                            <button type="button" class="btn-close" data-bs-dismiss="modal"
+                                aria-label="Fermer"></button>
+                        </div>
+                        <div class="d-flex justify-content-center">
+                            <div class="modal-body p-0">
+                                <div class="w-100 h-100">
+                                    <div class="p-4 shadow-none bg-light ">
+                                        <h5 class="text-uppercase fw-bold mb-4 " style="color:#800000;">
+                                            Formation demandée</h5>
+                                        <form>
+                                            <!-- Sélection séminaire -->
+                                            <div class="mb-3">
+                                                <select class="form-select">
+                                                    <option>Entreprenariat a l'état pure</option>
+                                                </select>
+                                            </div>
+                                            <!-- Type -->
+                                            <div class="mb-3">
+                                                <label class="form-label">Type*</label>
+                                                <div class="d-flex gap-3">
+                                                    <div>
+                                                        <input type="radio" id="civiliteP" name="civilite"
+                                                            value="Presientiel">
+                                                        <label for="civiliteP">Présentiel</label>
+                                                    </div>
+                                                    <div>
+                                                        <input type="radio" id="civiliteL" name="civilite"
+                                                            value="ligne">
+                                                        <label for="civiliteL">En ligne</label>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <!-- Civilité -->
+                                            <div class="mb-3">
+                                                <label class="form-label">Civilité*</label>
+                                                <div class="d-flex gap-3">
+                                                    <div>
+                                                        <input type="radio" id="civiliteM" name="civilite2" value="M">
+                                                        <label for="civiliteM">M.</label>
+                                                    </div>
+                                                    <div>
+                                                        <input type="radio" id="civiliteMme" name="civilite2"
+                                                            value="Mme">
+                                                        <label for="civiliteMme">Mme</label>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <!-- Champs avec icônes -->
+                                            <div class="mb-3 input-group">
+                                                <span class="input-group-text"><i class="fas fa-user"></i></span>
+                                                <input type="text" class="form-control" placeholder="Nom*" required>
+                                            </div>
+                                            <div class="mb-3 input-group">
+                                                <span class="input-group-text"><i class="fas fa-user"></i></span>
+                                                <input type="text" class="form-control" placeholder="Prénom*" required>
+                                            </div>
+                                            <div class="mb-3 input-group">
+                                                <span class="input-group-text"><i class="fas fa-flag"></i></span>
+                                                <select name="pays" class="form-select" required>
+                                                    <option value="">-- Sélectionnez un pays --</option>
+                                                    <option value="">-- Choisir un pays --</option>
+                                                    <option value="Afghanistan">Afghanistan</option>
+                                                    <option value="Afrique du Sud">Afrique du Sud</option>
+                                                    <option value="Albanie">Albanie</option>
+                                                    <option value="Algérie">Algérie</option>
+                                                    <option value="Allemagne">Allemagne</option>
+                                                    <option value="Andorre">Andorre</option>
+                                                    <option value="Angola">Angola</option>
+                                                    <option value="Arabie Saoudite">Arabie Saoudite</option>
+                                                    <option value="Argentine">Argentine</option>
+                                                    <option value="Arménie">Arménie</option>
+                                                    <option value="Australie">Australie</option>
+                                                    <option value="Autriche">Autriche</option>
+                                                    <option value="Azerbaïdjan">Azerbaïdjan</option>
+                                                    <option value="Bahamas">Bahamas</option>
+                                                    <option value="Bahreïn">Bahreïn</option>
+                                                    <option value="Bangladesh">Bangladesh</option>
+                                                    <option value="Belgique">Belgique</option>
+                                                    <option value="Bénin">Bénin</option>
+                                                    <option value="Bhoutan">Bhoutan</option>
+                                                    <option value="Biélorussie">Biélorussie</option>
+                                                    <option value="Bolivie">Bolivie</option>
+                                                    <option value="Bosnie-Herzégovine">Bosnie-Herzégovine</option>
+                                                    <option value="Botswana">Botswana</option>
+                                                    <option value="Brésil">Brésil</option>
+                                                    <option value="Brunei">Brunei</option>
+                                                    <option value="Bulgarie">Bulgarie</option>
+                                                    <option value="Burkina Faso">Burkina Faso</option>
+                                                    <option value="Burundi">Burundi</option>
+                                                    <option value="Cameroun">Cameroun</option>
+                                                    <option value="Canada">Canada</option>
+                                                    <option value="Chili">Chili</option>
+                                                    <option value="Chine">Chine</option>
+                                                    <option value="Chypre">Chypre</option>
+                                                    <option value="Colombie">Colombie</option>
+                                                    <option value="Comores">Comores</option>
+                                                    <option value="Congo">Congo</option>
+                                                    <option value="Corée du Sud">Corée du Sud</option>
+                                                    <option value="Côte d'Ivoire">Côte d'Ivoire</option>
+                                                    <option value="Croatie">Croatie</option>
+                                                    <option value="Danemark">Danemark</option>
+                                                    <option value="Djibouti">Djibouti</option>
+                                                    <option value="Égypte">Égypte</option>
+                                                    <option value="Émirats arabes unis">Émirats arabes unis</option>
+                                                    <option value="Équateur">Équateur</option>
+                                                    <option value="Espagne">Espagne</option>
+                                                    <option value="Estonie">Estonie</option>
+                                                    <option value="États-Unis">États-Unis</option>
+                                                    <option value="Éthiopie">Éthiopie</option>
+                                                    <option value="Finlande">Finlande</option>
+                                                    <option value="France">France</option>
+                                                    <option value="Gabon">Gabon</option>
+                                                    <option value="Gambie">Gambie</option>
+                                                    <option value="Géorgie">Géorgie</option>
+                                                    <option value="Ghana">Ghana</option>
+                                                    <option value="Grèce">Grèce</option>
+                                                    <option value="Guinée">Guinée</option>
+                                                    <option value="Guinée-Bissau">Guinée-Bissau</option>
+                                                    <option value="Guinée équatoriale">Guinée équatoriale</option>
+                                                    <option value="Haïti">Haïti</option>
+                                                    <option value="Hongrie">Hongrie</option>
+                                                    <option value="Inde">Inde</option>
+                                                    <option value="Indonésie">Indonésie</option>
+                                                    <option value="Irak">Irak</option>
+                                                    <option value="Iran">Iran</option>
+                                                    <option value="Irlande">Irlande</option>
+                                                    <option value="Islande">Islande</option>
+                                                    <option value="Israël">Israël</option>
+                                                    <option value="Italie">Italie</option>
+                                                    <option value="Japon">Japon</option>
+                                                    <option value="Jordanie">Jordanie</option>
+                                                    <option value="Kazakhstan">Kazakhstan</option>
+                                                    <option value="Kenya">Kenya</option>
+                                                    <option value="Koweït">Koweït</option>
+                                                    <option value="Lettonie">Lettonie</option>
+                                                    <option value="Liban">Liban</option>
+                                                    <option value="Libye">Libye</option>
+                                                    <option value="Lituanie">Lituanie</option>
+                                                    <option value="Luxembourg">Luxembourg</option>
+                                                    <option value="Madagascar">Madagascar</option>
+                                                    <option value="Malaisie">Malaisie</option>
+                                                    <option value="Mali">Mali</option>
+                                                    <option value="Maroc">Maroc</option>
+                                                    <option value="Maurice">Maurice</option>
+                                                    <option value="Mauritanie">Mauritanie</option>
+                                                    <option value="Mexique">Mexique</option>
+                                                    <option value="Monaco">Monaco</option>
+                                                    <option value="Mongolie">Mongolie</option>
+                                                    <option value="Mozambique">Mozambique</option>
+                                                    <option value="Namibie">Namibie</option>
+                                                    <option value="Népal">Népal</option>
+                                                    <option value="Niger">Niger</option>
+                                                    <option value="Nigéria">Nigéria</option>
+                                                    <option value="Norvège">Norvège</option>
+                                                    <option value="Nouvelle-Zélande">Nouvelle-Zélande</option>
+                                                    <option value="Oman">Oman</option>
+                                                    <option value="Ouzbékistan">Ouzbékistan</option>
+                                                    <option value="Pakistan">Pakistan</option>
+                                                    <option value="Palestine">Palestine</option>
+                                                    <option value="Panama">Panama</option>
+                                                    <option value="Pays-Bas">Pays-Bas</option>
+                                                    <option value="Pérou">Pérou</option>
+                                                    <option value="Philippines">Philippines</option>
+                                                    <option value="Pologne">Pologne</option>
+                                                    <option value="Portugal">Portugal</option>
+                                                    <option value="Qatar">Qatar</option>
+                                                    <option value="République centrafricaine">République centrafricaine
+                                                    </option>
+                                                    <option value="République tchèque">République tchèque</option>
+                                                    <option value="Roumanie">Roumanie</option>
+                                                    <option value="Royaume-Uni">Royaume-Uni</option>
+                                                    <option value="Russie">Russie</option>
+                                                    <option value="Rwanda">Rwanda</option>
+                                                    <option value="Sénégal">Sénégal</option>
+                                                    <option value="Serbie">Serbie</option>
+                                                    <option value="Singapour">Singapour</option>
+                                                    <option value="Slovaquie">Slovaquie</option>
+                                                    <option value="Slovénie">Slovénie</option>
+                                                    <option value="Somalie">Somalie</option>
+                                                    <option value="Soudan">Soudan</option>
+                                                    <option value="Sri Lanka">Sri Lanka</option>
+                                                    <option value="Suède">Suède</option>
+                                                    <option value="Suisse">Suisse</option>
+                                                    <option value="Syrie">Syrie</option>
+                                                    <option value="Tadjikistan">Tadjikistan</option>
+                                                    <option value="Tanzanie">Tanzanie</option>
+                                                    <option value="Tchad">Tchad</option>
+                                                    <option value="Thaïlande">Thaïlande</option>
+                                                    <option value="Tunisie">Tunisie</option>
+                                                    <option value="Turquie">Turquie</option>
+                                                    <option value="Ukraine">Ukraine</option>
+                                                    <option value="Uruguay">Uruguay</option>
+                                                    <option value="Venezuela">Venezuela</option>
+                                                    <option value="Vietnam">Vietnam</option>
+                                                    <option value="Yémen">Yémen</option>
+                                                    <option value="Zambie">Zambie</option>
+                                                    <option value="Zimbabwe">Zimbabwe</option>
+                                                </select>
+                                            </div>
+                                            <div class="mb-3 input-group">
+                                                <span class="input-group-text"><i class="fas fa-phone"></i></span>
+                                                <input type="text" class="form-control" placeholder="N° Téléphone"
+                                                    required>
+                                            </div>
+                                            <div class="mb-3 input-group">
+                                                <span class="input-group-text"><i class="fas fa-envelope"></i></span>
+                                                <input type="email" class="form-control" placeholder="Email*" required>
+                                            </div>
+                                            <div class="mb-3 input-group">
+                                                <span class="input-group-text"><i class="fas fa-briefcase"></i></span>
+                                                <input type="text" class="form-control" placeholder="Poste occupé*"
+                                                    required>
+                                            </div>
+                                            <div class="mb-3 input-group">
+                                                <span class="input-group-text"><i class="fas fa-building"></i></span>
+                                                <input type="text" class="form-control"
+                                                    placeholder="Organisme/Employeur*" required>
+                                            </div>
+                                            <div class="mb-3 input-group">
+                                                <span class="input-group-text"><i
+                                                        class="fas fa-calendar-alt"></i></span>
+                                                <input type="date" class="form-control" required>
+                                            </div>
+                                            <div class="mb-3 input-group">
+                                                <span class="input-group-text"><i
+                                                        class="fas fa-comment-dots"></i></span>
+                                                <textarea class="form-control" rows="3"
+                                                    placeholder="Commentaire"></textarea>
+                                            </div>
+                                            <!-- Captcha factice -->
+                                            <div class="form-check mb-3">
+                                                <input class="form-check-input" type="checkbox" id="notRobot">
+                                                <label class="form-check-label" for="notRobot">
+                                                    <i class="fa-solid fa-robot"
+                                                        style="color:#4CAF50; margin-right: 8px;"></i>
+                                                    Je ne suis pas un robot
+                                                </label>
+                                            </div>
+                                            <!-- Bouton -->
+                                            <div class="text-center">
+                                                <button class="btn btn-secondary px-5" type="submit">S'inscrire</button>
+                                            </div>
+                                        </form>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+
+                    </div>
+                </div>
+            </div>
+
+
+            <div class="card-wrapper" data-category-item="Microsoft">
+                <div class="card text-center">
+                    <img src="img/btp_genie_civil/GC3.jpg" width="10" height="10" class="card-img-top"
+                        alt=" Planification urbaine" />
+                    <div class="card-body">
+                        <h5 class="card-title">Planification urbaine</h5>
+                        <!-- ...existing code... -->
+                        <div class="btn-group">
+                            <button type="button" class="btn btn-primary btn-sm btn-details" data-bs-toggle="modal"
+                                data-bs-target="#detailsModal" data-title="Planification urbaine" data-description="
+                                    <strong>CODE :</strong>   IEC-BG02<br>
+                                    <strong>Durée :</strong> 02 Semaine<br>
+                                    <strong>Date :</strong> Du 04 au 15 Avril<br>
+                                    <strong>OBJECTIFS</strong><br>
+                                    <p>À l'issue de cette formation, vous serez en mesure de :
+                                    <ul>
+                                     <li> Appréhender les différentes compétences indispensables à la construction d’un projet urbain</li>
+                                     <li> Maîtriser les différentes étapes de construction du projet</li>
+                                     <li> Diagnostic des problèmes-clés rencontrés dans les villes</li>
+                                     <li> Approche systémique en matière de planification intégrée de la mobilité</li>
+                                     <li> Combiner les approches théoriques de la planification et les savoirs-faire pratiques des acteurs/trices</li>
+                                     <li> Organisation et gestion des corridors de transport</li>
+                                     <li> Planification des transports publics et évaluation des options alternatives</li>
+                                     <li> Rôle et coordination des différentes autorités publiques</li>
+                                     <li> Modes de financement et partenariat public-privé</li>
+                                     <li> Evaluer différents projets urbains et en tirer des leçons pour la pratique de l’urbanisme</li>
+                                    </ul>
+                                    </p>
+                                    <strong>SUIVI POST FORMATION :</strong>
+                                        <ul>
+                                            <li> Les services d’IEC ne s’arrêtent pas au moment de la remise du certificat. l'institut met à votre disposition un accompagnement personnalisé continu qui prendra effet à compte de la cloture de la session des formations</li>
+                                         </ul>
+                                    <strong>CIBLES</strong>
+                                     <ul>
+                                        <li> Toute personne intéressée à acquérir des méthodes et des compétences pour la construction du projet d’urbanisme</li>
+                                     </ul>
+                                    <strong>PRE-REQUISS</strong>
+                                    
+                                    ">Détails</button>
+                            <button type="button" class="btn btn-secondary btn-sm btn-inscrire" data-bs-toggle="modal"
+                                data-bs-target="#inscriptionModal"
+                                data-title="Planification urbaine">S'inscrire</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card-wrapper" data-category-item="Microsoft">
+                <div class="card text-center">
+                    <img src="img/btp_genie_civil/GC4.jpeg" class="card-img-top"
+                        alt="Controles techniques du chantier & du batiments" />
+                    <div class="card-body">
+                        <h5 class="card-title">Controles techniques du chantier & du batiments</h5>
+                        <!-- ...existing code... -->
+                        <div class="btn-group">
+                            <button type="button" class="btn btn-primary btn-sm btn-details" data-bs-toggle="modal"
+                                data-bs-target="#detailsModal"
+                                data-title="Controles techniques du chantier & du batiments" data-description="
+                                        <strong>CODE :</strong> IEC-BG03<br>
+                                        <strong>Durée :</strong> 02 Semaines<br>
+                                        <strong>Date :</strong>Du Du 18 au 29 Avril<br>
+                                        <strong>OBJECTIFS</strong><br>
+                                        
+                                       <li> Vérifier le respect des règles de l’art en matière de construction</li>
+                                       <li> Veiller à sa mise en œuvre</li>
+                                       <li> Recense et analyse les documents techniques du bâtiment</li>
+                                       <li> Examiner le site et localise les produits, matériaux, constructions à contrôler (faux plafond, poutres, peintures, revêtements, murs, …)</li>
+                                       <li> Effectuer les prélèvements d’échantillons, les mesures d’eau, d’air, de poussières, …</li>
+                                       <li> Analyser les résultats.</li>
+                                       <li> Identifier des risques sanitaires et environnementaux</li>
+                                       <li> Etablir un diagnostic de l’état de produits, de matériaux ou de constructions.</li>
+                                        <strong>CIBLESS</strong>
+                                        
+                                        <strong>SUIVI POST FORMATION :</strong>
+                                        <ul>
+                                        <li> Les services d’IEC ne s’arrêtent pas au moment de la remise du certificat. l'institut met à votre disposition un accompagnement personnalisé continu qui prendra effet à compte de la cloture de la session des formations</li>
+                                        </ul>
+                                        <strong>PRE-REQUISS</strong>
+                                         
+                                        ">Détails</button>
+                            <button type="button" class="btn btn-secondary btn-sm btn-inscrire" data-bs-toggle="modal"
+                                data-bs-target="#inscriptionModal"
+                                data-title="Controles techniques du chantier & du batiments">S'inscrire</button>
+                        </div>
+                        <!-- ...existing code... -->
+                    </div>
+                </div>
+            </div>
+
+            <div class="card-wrapper" data-category-item="Microsoft">
+                <div class="card text-center">
+                    <img src="img/btp_genie_civil/GC5.jpg" class="card-img-top" alt="Métré et budget de chantier" />
+                    <div class="card-body">
+                        <h5 class="card-title">Métré et budget de chantier</h5>
+                        <div class="btn-group">
+                            <button type="button" class="btn btn-primary btn-sm btn-details" data-bs-toggle="modal"
+                                data-bs-target="#detailsModal" data-title="Métré et budget de chantier"
+                                data-description="
+                                        <strong>CODE :</strong>  IEC-BG04<br>
+                                        <strong>Durée :</strong> 02 semaines<br>
+                                        <strong>Date :</strong> Du 16 au 27 Mai<br>
+                                        <strong>OBJECTIFS</strong><br>
+                                        <ul>
+                                           <li> Savoir les techniques traditionnelles de métrés et d’étude de prix en entreprise de BTP.</li>
+                                           <li> Comment Définir le budget travaux</li>
+                                           <li> Suivre le budget du chantier</li>
+                                           <li> Établir des situations d'avancement de travaux</li>
+                                           <li> Gérer les différents contrats et conventions (prorata, sous-traitance, ...)</li>
+                                        </ul>
+                                        <strong>CIBLE</strong>
+                                        <ul>
+                                         <li>Technicien supérieur du BTP, de l’immobilier et de l’architecture, etc. </li>
+                                        </ul>
+                                        <strong>SUIVI POST FORMATION :</strong>
+                                        <ul>
+                                        <li>Les services d’IEC ne s’arrêtent pas au moment de la remise du certificat. l'institut met à votre disposition un accompagnement personnalisé continu qui prendra effet à compte de la cloture de la session des formations</li>
+                                        </ul>
+                                        <strong>PRE-REQUISS</strong>
+                                        
+                                        ">Détails</button>
+                            <button type="button" class="btn btn-secondary btn-sm btn-inscrire" data-bs-toggle="modal"
+                                data-bs-target="#inscriptionModal"
+                                data-title="Métré et budget de chantier">S'inscrire</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+
+            <div class="card-wrapper" data-category-item="Microsoft">
+                <div class="card text-center">
+                    <img src="img/btp_genie_civil/GC6.jpg" class="card-img-top"
+                        alt="Mécanique des sols, calcul & choix d'une technique de fondation" />
+                    <div class="card-body">
+                        <h5 class="card-title">Mécanique des sols, calcul & choix d'une technique de fondation</h5>
+                        <div class="btn-group">
+                            <button type="button" class="btn btn-primary btn-sm btn-details" data-bs-toggle="modal"
+                                data-bs-target="#detailsModal"
+                                data-title="Mécanique des sols, calcul & choix d'une technique de fondation"
+                                data-description="
+                            <strong>CODE :</strong> IEC-BG05<br>
+                            <strong>Durée :</strong> 02 Semaines<br>
+                            <strong>Date :</strong> 06 au 17 Juin<br>
+                            <strong>OBJECTIFS</strong><br>
+                             <ul>
+                                <li> Acquérir une culture générale en mécanique des sols et en géotechnique</li>
+                                <li> Savoir les Éléments de géologie</li>
+                                <li> Avoir des Connaissances de base : identification, classification, comportement des sols hydraulique, essais de laboratoire et in situ ⦁ Être capable de dimensionner les ouvrages courants de soutènement et de fondation ⦁ Savoir rédiger un appel d'offres et être capable d'exploiter un rapport géotechnique</li>
+                             </ul>
+                             
+                            <strong>  CIBLES</strong>
+                            <ul>
+                            <li> Cadre, manager, employé…</li>
+                            <li>Toute personne dont la fonction a une forte composante relationnelle et qui souhaite comprendre le mécanisme des émotions et comment les mieux maîtriser dans le cadre professionnel.</li>
+                            </ul>
+                            <strong>SUIVI POST FORMATION :</strong>
+                            <ul>
+                            <li>Les services d’IEC ne s’arrêtent pas au moment de la remise du certificat. l'institut met à votre disposition un accompagnement personnalisé continu qui prendra effet à compte de la cloture de la session des formations</li>
+                            </ul>
+                            <strong>PRE-REQUISS</strong>
+                             
+                            ">Détails</button>
+                            <a href="Formation_e_inscription.html" class="btn btn-secondary btn-sm">S'inscrire</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card-wrapper" data-category-item="Microsoft">
+                <div class="card text-center">
+                    <img src="img/btp_genie_civil/GC7.jpg" class="card-img-top" alt="Apprendre AUTOCAD" />
+                    <div class="card-body">
+                        <h5 class="card-title">Apprendre AUTOCAD</h5>
+                        <div class="btn-group">
+                            <button type="button" class="btn btn-primary btn-sm btn-details" data-bs-toggle="modal"
+                                data-bs-target="#detailsModal" data-title="Apprendre AUTOCAD" data-description="
+                                        <strong>CODE :</strong> IEC-BG06<br>
+                                        <strong>Durée :</strong> 01 Semaines<br>
+                                        <strong>Date :</strong>  Du 20 au 24 Juin<br>
+                                        <strong>OBJECTIFS</strong><br>
+                                         <ul>
+                                            <li> Soutènements et parois</li>
+                                            <li> Stabilité de pentes / Mouvements de terrains</li>
+                                            <li> Fondations superficielles</li>
+                                            <li> Fondations profondes</li>
+                                            <li> Rédiger un appel d’offres de rapports de sol</li>
+                                            <li> Exploiter un rapport géotechnique</li>
+                                         </ul>
+                                        <strong>CIBLE</strong>
+                                        <ul>
+                                            <li>  Contrôleurs techniques. </li>
+                                            <li>  Architectes. </li>
+                                            <li>  Experts construction.</li>
+                                            
+                                        </ul>
+                                        <strong>SUIVI POST FORMATION :</strong>
+                                        <ul>
+                                        <li>Les services d’IEC ne s’arrêtent pas au moment de la remise du certificat. l'institut met à votre disposition un accompagnement personnalisé continu qui prendra effet à compte de la cloture de la session des formations</li>
+                                        </ul>
+                                        <strong>PRE-REQUIS</strong>
+                                        <ul>
+                                            <li>Aucun niveau de connaissances prérequis particulier.</li>
+                                        </ul>
+                                        ">Détails</button>
+                            <button type="button" class="btn btn-secondary btn-sm btn-inscrire" data-bs-toggle="modal"
+                                data-bs-target="#inscriptionModal" data-title="Apprendre AUTOCAD">S'inscrire</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card-wrapper" data-category-item="Microsoft">
+                <div class="card text-center">
+                    <img src="img/btp_genie_civil/GC8.jpg" class="card-img-top"
+                        alt="Renforcement des sols: Techniques & améliorations" />
+                    <div class="card-body">
+                        <h5 class="card-title">Renforcement des sols: Techniques & améliorations</h5>
+                        <div class="btn-group">
+                            <button type="button" class="btn btn-primary btn-sm btn-details" data-bs-toggle="modal"
+                                data-bs-target="#detailsModal"
+                                data-title="Renforcement des sols: Techniques & améliorations" data-description="
+                                        <strong>CODE :</strong>IEC-BG07<br>
+                                        <strong>Durée :</strong> 02 semaines<br>
+                                        <strong>Date :</strong> Du 04 au 15 Juillet<br>
+                                        <strong>OBJECTIFS</strong><br>
+                                        <ul>
+                                         <li> acquérir des connaissances de base pour intégrer le volet géotechnique dans vos projets</li>
+                                         <li> être en mesure de dialoguer avec les spécialistes.</li>
+                                         <li> monter en compétences sur des sujets plus pointus tels que les méthodes de conception ou  de modélisation d’ouvrages ou  les techniques spécifiques d’exécution.</li>
+                                        </ul>
+                                        <strong>CIBLESS</strong>
+                                         
+                                        <strong>SUIVI POST FORMATION :</strong>
+                                        <ul>
+                                        <li>Les services d’IEC ne s’arrêtent pas au moment de la remise du certificat. l'institut met à votre disposition un accompagnement personnalisé continu qui prendra effet à compte de la cloture de la session des formations</li>
+                                        </ul>
+                                        <strong>PRE-REQUIS</strong>
+                                        <ul>
+                                            <li>Aucune connaissance particulière.</li>
+                                        </ul>
+                                        ">Détails</button>
+                            <button type="button" class="btn btn-secondary btn-sm btn-inscrire" data-bs-toggle="modal"
+                                data-bs-target="#inscriptionModal"
+                                data-title="Renforcement des sols: Techniques & améliorations">S'inscrire</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+
+
+
+            <div class="card-wrapper" data-category-item="Microsoft">
+                <div class="card text-center">
+                    <img src="img/btp_genie_civil/GC11.jpg" class="card-img-top"
+                        alt="Diagnostic, Pathologie, Entretien & Réhabitation aux constructions" />
+                    <div class="card-body">
+                        <h5 class="card-title">Diagnostic, Pathologie, Entretien & Réhabitation aux constructions</h5>
+                        <div class="btn-group">
+                            <button type="button" class="btn btn-primary btn-sm btn-details" data-bs-toggle="modal"
+                                data-bs-target="#detailsModal"
+                                data-title=" Diagnostic, Pathologie, Entretien & Réhabitation aux constructions"
+                                data-description="
+                                        <strong>CODE :</strong>   IEC-BG08<br>
+                                        <strong>Durée :</strong>01 Semaine<br>
+                                        <strong>Date :</strong> Du 15 au 26 Aout<br>
+                                        <strong>OBJECTIFS</strong><br>
+                                         <ul>
+                                            <li> Préciser les connaissances techniques nécessaires dans les différents domaines, la réhabilitation et la maintenance du patrimoine existant afin de faciliter le dialogue avec les entreprises, les maîtres d’œuvre, BET et experts.</li>
+                                            <li> Acquérir les notions indispensables afin de maîtriser et prévenir les risques,</li>
+                                            <li> connaître les grands principes techniques de construction </li>
+                                            <li> être en mesure de dialoguer et de négocier avec une entreprise, un bureau d’études, un expert en assurance</li>
+                                            <li> savoir prévenir, analyser et comprendre la nature d’un désordre</li>
+                                            <li> connaître les pathologies en fonction des techniques employées</li>
+                                            <li> établir un diagnostic et informer les locataires de la nature des travaux.</li>
+                                         </ul>
+                                        <strong>CIBLES</strong>
+                                         <ul><li>Responsable de travaux de réhabilitations</li></ul>
+                                        <strong>SUIVI POST FORMATION :</strong>
+                                        <ul>
+                                        <li>Les services d’IEC ne s’arrêtent pas au moment de la remise du certificat. l'institut met à votre disposition un accompagnement personnalisé continu qui prendra effet à compte de la cloture de la session des formations</li>
+                                        </ul>
+                                        ">Détails</button>
+                            <button type="button" class="btn btn-secondary btn-sm btn-inscrire" data-bs-toggle="modal"
+                                data-bs-target="#inscriptionModal"
+                                data-title="Diagnostic, Pathologie, Entretien & Réhabitation aux constructions">S'inscrire</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+
+
+
+
+
+            <div class="card-wrapper" data-category-item="Microsoft">
+                <div class="card text-center">
+                    <img src="img/btp_genie_civil/GC12.png" class="card-img-top"
+                        alt="Exploitation du logiciel des calculs des structures Robot BAT" />
+                    <div class="card-body">
+                        <h5 class="card-title">Exploitation du logiciel des calculs des structures Robot BAT</h5>
+                        <div class="btn-group">
+                            <button type="button" class="btn btn-primary btn-sm btn-details" data-bs-toggle="modal"
+                                data-bs-target="#detailsModal"
+                                data-title=" Exploitation du logiciel des calculs des structures Robot BAT"
+                                data-description="
+                                        <strong>CODE :</strong>  IEC-BG09<br>
+                                        <strong>Durée :</strong> 02 semaines<br>
+                                        <strong>Date :</strong> Du 05 au 16 Septembre<br>
+                                        <strong>OBJECTIFSS</strong><br>
+                                        <ul>
+                                             <li> Maîtriser le dimensionnement des bâtiments en béton armé de A à Z avec le logiciel Robot Structural Analysis. </li>
+                                        </ul>
+                                        <strong>CIBLESS</strong>
+                                        <ul>
+                                           <li> Tout professionnel du domaine du Génie Civil (Cadre, Ingénieur, technicien, étudiant…) toute personne intéressé par le dimensionnement des bâtiments en béton armé. </li>
+                                        </ul>
+                                        <strong>SUIVI POST FORMATION :</strong>
+                                        <ul>
+                                        <li>Les services d’IEC ne s’arrêtent pas au moment de la remise du certificat. l'institut met à votre disposition un accompagnement personnalisé continu qui prendra effet à compte de la cloture de la session des formations</li>
+                                        </ul>
+                                        <strong>PRE-REQUISS</strong>
+                                         
+                                        ">Détails</button>
+                            <button type="button" class="btn btn-secondary btn-sm btn-inscrire" data-bs-toggle="modal"
+                                data-bs-target="#inscriptionModal"
+                                data-title="Exploitation du logiciel des calculs des structures Robot BAT">S'inscrire</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+
+            <!-- Développement -->
+
+            <div class="card-wrapper" data-category-item="Développement">
+                <div class="card text-center">
+                    <img src="img/btp_genie_civil/GC13.jpg" class="card-img-top"
+                        alt="Expertise technique des bâtiments : diagnostic, fondations, structures & enveloppe AUTOCAD III (3D)" />
+                    <div class="card-body">
+                        <h5 class="card-title">Expertise technique des bâtiments : diagnostic, fondations, structures &
+                            enveloppe AUTOCAD III (3D)</h5>
+                        <div class="btn-group">
+                            <button type="button" class="btn btn-primary btn-sm btn-details" data-bs-toggle="modal"
+                                data-bs-target="#detailsModal"
+                                data-title=" Expertise technique des bâtiments : diagnostic, fondations, structures & enveloppe AUTOCAD III (3D)"
+                                data-description="
+                                        <strong>CODE :</strong>  IEC-BG10<br>
+                                        <strong>Durée :</strong> 03 semaines<br>
+                                        <strong>Date :</strong>Du 05 au 23 Septembre<br>
+                                        <strong>OBJECTIFS</strong><br>
+                                        <ul>
+                                          <li> maîtriser les fonctions avancées d'AutoCAD.</li>
+                                          <li> Modéliser et concevoir un modèle en 3D avec les fonctions avancées d’Autocad</li>
+                                          <li> Créer et exploiter des blocs 3D</li>
+                                          <li> Créer des plans de coupe, des contours, des calculs de surfaces</li>
+                                          <li> Travailler sur le rendu (lumière et matériaux)</li>
+                                        </ul>
+                                        <strong>CIBLE</strong>
+                                        <ul>
+                                         <li>être capable de maîtriser entièrement tous les outils d’autocad 3D pour assurer la production</li>
+                                        </ul>
+                                        <strong>SUIVI POST FORMATION :</strong>
+                                        <ul>
+                                        <li>Les services d’IEC ne s’arrêtent pas au moment de la remise du certificat. l'institut met à votre disposition un accompagnement personnalisé continu qui prendra effet à compte de la cloture de la session des formations</li>
+                                        </ul>
+                                        ">Détails</button>
+                            <button type="button" class="btn btn-secondary btn-sm btn-inscrire" data-bs-toggle="modal"
+                                data-bs-target="#inscriptionModal"
+                                data-title="Expertise technique des bâtiments : diagnostic, fondations, structures & enveloppe AUTOCAD III (3D)">S'inscrire</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+
+            <div class="card-wrapper" data-category-item="Développement">
+                <div class="card text-center">
+                    <img src="img/btp_genie_civil/GC14.jpg" class="card-img-top" alt="Budget du chantier" />
+                    <div class="card-body">
+                        <h5 class="card-title">Budget du chantier
+                        </h5>
+                        <div class="btn-group">
+                            <button type="button" class="btn btn-primary btn-sm btn-details" data-bs-toggle="modal"
+                                data-bs-target="#detailsModal" data-title="Budget du chantier" data-description="
+                                        <strong>CODE :</strong> IEC-BG11<br>
+                                        <strong>Durée :</strong> 02 semaines<br>
+                                        <strong>Date :</strong>  Du 19 au 23 Septembre<br>
+                                        <strong>OBJECTIFS</strong><br>
+                                         <ul>
+                                            <li>Évaluer de manière précise le budget financier du chantier,</li>
+                                            <li> Analyser le budget chantier et le budget commercial en définir la marge objectif,</li>
+                                            <li> Effectuer un contrôle budgétaire pour s’assurer de la santé financière de l’opération</li>
+                                            <li> Maîtriser et mettre en place une méthodologie de suivi et contrôle de gestion,</li>
+                                            <li> Établir des tableaux de bords afin d’identifier les dérives,</li>
+                                            <li> Facturer les prestations au client et connaître son coût de revient</li>
+                                         </ul>
+                                       <strong>CIBLES </strong>
+                                        <ul>
+                                            <li> Architectes</li>
+                                            <li>entreprises de construction</li>
+                                            <li>tout collaborateur souhaitant suivre un budget sur le chantier</li>
+                                        </ul>
+                                        <strong>SUIVI POST FORMATION :</strong>
+                                        <ul>
+                                        <li>Les services d’IEC ne s’arrêtent pas au moment de la remise du certificat. l'institut met à votre disposition un accompagnement personnalisé continu qui prendra effet à compte de la cloture de la session des formations</li>
+                                        </ul>
+                                        ">Détails</button>
+                            <button type="button" class="btn btn-secondary btn-sm btn-inscrire" data-bs-toggle="modal"
+                                data-bs-target="#inscriptionModal" data-title="Budget du chantier">S'inscrire</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card-wrapper" data-category-item="Développement">
+                <div class="card text-center">
+                    <img src="img/btp_genie_civil/GC15.jpg" class="card-img-top" alt="Les bêtons" />
+                    <div class="card-body">
+                        <h5 class="card-title">Les bêtons</h5>
+                        <div class="btn-group">
+                            <button type="button" class="btn btn-primary btn-sm btn-details" data-bs-toggle="modal"
+                                data-bs-target="#detailsModal" data-title="Les bêtons" data-description="
+                                        <strong>CODE :</strong>  IEC-BG12<br>
+                                        <strong>Durée :</strong> 02 semaines<br>
+                                        <strong>Date :</strong>Du 03 au 14 Octobre<br>
+                                        <strong>OBJECTIFS</strong><br>
+                                        <ul>
+                                         <li> Choisir un béton en fonction des constituants qui en optimisent les caractéristiques (ouvrabilité, résistance, durabilité)</li>
+                                         <li> Prévenir la dégradation du béton (réactions internes, facteurs externes, réactions physicochimiques), de la corrosion des armatures</li>
+                                         <li> Repérer les erreurs à éviter et les moyens de confectionner des bétons durables</li>
+                                        </ul>
+                                        <strong>CIBLE</strong>
+                                        <ul>
+                                        <li> Ingénieurs et techniciens études et travaux en bâtiment et génie civil</li>
+                                        <li> Chefs de projets</li>
+                                        <li> Contrôleurs et surveillants de travaux</li>
+                                        </ul>
+                                        <strong>SUIVI POST FORMATION :</strong>
+                                        <ul>
+                                        <li>Les services d’IEC ne s’arrêtent pas au moment de la remise du certificat. l'institut met à votre disposition un accompagnement personnalisé continu qui prendra effet à compte de la cloture de la session des formations</li>
+                                        </ul>
+                                        <strong>PRE-REQUISS</strong>
+                                         
+                                        ">Détails</button>
+                            <button type="button" class="btn btn-secondary btn-sm btn-inscrire" data-bs-toggle="modal"
+                                data-bs-target="#inscriptionModal" data-title="Les bêtons">S'inscrire</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card-wrapper" data-category-item="Développement">
+                <div class="card text-center">
+                    <img src="img/btp_genie_civil/GC16.jpg" class="card-img-top"
+                        alt="Controle de la qualité dans un chantier de batiment" />
+                    <div class="card-body">
+                        <h5 class="card-title">Controle de la qualité dans un chantier de batiment</h5>
+                        <div class="btn-group">
+                            <button type="button" class="btn btn-primary btn-sm btn-details" data-bs-toggle="modal"
+                                data-bs-target="#detailsModal"
+                                data-title="Controle de la qualité dans un chantier de batiment" data-description="
+                                    <strong>CODE :</strong> IEC-BG13<br>
+                                    <strong>Durée :</strong> 02 semaines<br>
+                                    <strong>Date :</strong> Du 03 au 14 Octobre<br>
+                                    <strong>OBJECTIFS</strong><br>
+                                    <ul>
+                                        <li> Connaitre la qualité sur chantier</li>
+                                        <li> Etre à l’écoute du client</li>
+                                        <li> Construire un système documentaire chantier</li>
+                                        <li> Maîtriser les non-conformités sur chantier</li>
+                                        <li> Mettre en place une démarche qualité sur chantier</li>
+                                        <li> Rechercher la qualité totale</li>
+                                    </ul>
+                                    <strong>CIBLE</strong>
+                                    <ul>
+                                         <li> Chef de Projet</li>
+                                         <li> Chef de chantier</li>
+                                         <li> Conducteur de travaux</li>
+                                         <li> Responsable du contrôle qualité</li>
+                                         <li> Contrôleur qualité chantier</li>
+                                         <li> Auditeurs internes qualité</li>
+                                    </ul>
+                                    
+                                    <strong>SUIVI POST FORMATION :</strong>
+                                    <ul>
+                                    <li>Les services d’IEC ne s’arrêtent pas au moment de la remise du certificat. l'institut met à votre disposition un accompagnement personnalisé continu qui prendra effet à compte de la cloture de la session des formations</li>
+                                    </ul>
+                                    <strong>PRE-REQUISS</strong>
+                                     
+                                    ">Détails</button>
+                            <button type="button" class="btn btn-secondary btn-sm btn-inscrire" data-bs-toggle="modal"
+                                data-bs-target="#inscriptionModal"
+                                data-title="Controle de la qualité dans un chantier de batiment">S'inscrire</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+
+
+            <div class="card-wrapper" data-category-item="Développement">
+                <div class="card text-center">
+                    <img src="img/btp_genie_civil/GC17.jpg" class="card-img-top"
+                        alt="Calcul des structures par ordinateur" />
+                    <div class="card-body">
+                        <h5 class="card-title">Calcul des structures par ordinateur</h5>
+                        <div class="btn-group">
+                            <button type="button" class="btn btn-primary btn-sm btn-details" data-bs-toggle="modal"
+                                data-bs-target="#detailsModal" data-title="Cloud, SDN & NFV" data-description="
+                                        <strong>CODE :</strong>  IEC-BG14<br>
+                                        <strong>Durée :</strong> 02 semaines<br>
+                                        <strong>Date :</strong>  Du 17 au 28 Octobre<br>
+                                        <strong>OBJECTIFS</strong><br>
+                                        <ul>
+                                            <li> Etablir des méthodes de suivi des opérations de travaux</li>
+                                            <li>Organiser et gérer les tâches administratives des phases de préparation des marchés et d'exécution des travaux</li>
+                                            <li>Assurer la passation et le suivi des marchés de travaux.</li>
+                                            <li>Connaître les rôles et responsabilités de chaque intervenant, identifier les obligations et limites contractuelles de la maîtrise d'œuvre. Destinataires:</li>
+                                        </ul>
+                                        <strong>CIBLE</strong>
+                                        <ul>
+                                             <li>chargé d'encadrer des responsables d'opérations</li>
+                                             <li>Chef de projet</li>
+                                             <li>chargé d'opérations</li>
+                                             <li>responsable d'établissement public</li>
+                                             <li>ingénieur</li>
+                                             <li>responsable de cellules marchés publics</li>
+                                             <li>architecte</li>
+                                             <li>bureau d'études</li>
+                                             <li>Agent ou tout personnel récemment ou prochainement nommé responsable d'opérations</li>
+                                        </ul>
+                                        <strong>SUIVI POST FORMATION :</strong>
+                                        <ul>
+                                        <li>Les services d’IEC ne s’arrêtent pas au moment de la remise du certificat. l'institut met à votre disposition un accompagnement personnalisé continu qui prendra effet à compte de la cloture de la session des formations</li>
+                                        </ul>
+                                        <strong>PRE-REQUISS</strong>
+                                         
+                                        ">Détails</button>
+                            <button type="button" class="btn btn-secondary btn-sm btn-inscrire" data-bs-toggle="modal"
+                                data-bs-target="#inscriptionModal"
+                                data-title="Calcul des structures par ordinateur">S'inscrire</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Logiciels -->
+
+            <div class="card-wrapper" data-category-item="Logiciels">
+                <div class="card text-center">
+                    <img src="img/btp_genie_civil/GC19.jpg" class="card-img-top"
+                        alt="Conception & montage de projet en aménagement de territoire" />
+                    <div class="card-body">
+                        <h5 class="card-title">Conception & montage de projet en aménagement de territoire</h5>
+                        <div class="btn-group">
+                            <button type="button" class="btn btn-primary btn-sm btn-details" data-bs-toggle="modal"
+                                data-bs-target="#detailsModal"
+                                data-title="Conception & montage de projet en aménagement de territoire"
+                                data-description="
+                                            <strong>CODE :</strong> IEC-BG15<br>
+                                            <strong>Durée :</strong> 02 semaines<br>
+                                            <strong>Date :</strong> Du 05 au 16 Décembre<br>
+                                            <strong>OBJECTIFS</strong><br>
+                                             <ul>
+                                                <li>Déterminer les acteurs, leur rôle, le mode de gouvernance de son projet</li>
+                                                <li>Définir une stratégie et le mode de financement</li>
+                                                <li> Conduire son opération de la maîtrise foncière à son achèvement</li>
+                                             </ul>
+                                            <strong>CIBLES</strong>
+                                             <ul>
+                                                <li>Responsables d'opérations d'aménagement</li>
+                                                <li>Toute personne amenée à participer à la conception et à la réalisation d'une opération d'aménagement</li>
+                                             </ul>
+                                            <strong>SUIVI POST FORMATION :</strong>
+                                            <ul>
+                                            <li>Les services d’IEC ne s’arrêtent pas au moment de la remise du certificat. l'institut met à votre disposition un accompagnement personnalisé continu qui prendra effet à compte de la cloture de la session des formations</li>
+                                            </ul>
+                                            <strong>PRE-REQUIS</strong>
+                                            <ul>
+                                                <li>Connaître les règles de base encadrant l'aménagement urbain</li>
+                                            </ul>
+                                            ">Détails</button>
+                            <button type="button" class="btn btn-secondary btn-sm btn-inscrire" data-bs-toggle="modal"
+                                data-bs-target="#inscriptionModal"
+                                data-title="Conception & montage de projet en aménagement de territoire">S'inscrire</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+
+            <div class="card-wrapper" data-category-item="Logiciels">
+                <div class="card text-center">
+                    <img src="img/btp_genie_civil/GC20.jpeg" class="card-img-top"
+                        alt="Travaux des métaux en feuille & chaudronnerie construction" />
+                    <div class="card-body">
+                        <h5 class="card-title">Travaux des métaux en feuille & chaudronnerie construction</h5>
+                        <div class="btn-group">
+                            <button type="button" class="btn btn-primary btn-sm btn-details" data-bs-toggle="modal"
+                                data-bs-target="#detailsModal"
+                                data-title="Travaux des métaux en feuille & chaudronnerie construction"
+                                data-description="
+                                            <strong>CODE :</strong> IEC-BG16<br>
+                                            <strong>Durée :</strong> 02 semaines<br>
+                                            <strong>Date :</strong> Du 12 au 23 Décembre<br>
+                                            <strong>OBJECTIFS</strong><br>
+                                             <ul>
+                                                 <li> Être capable de construire (organisation, découpe, perçage, assemblage, réglementation...).</li>
+                                                 <li> Savoir entretenir ou adapter son matériel.</li>
+                                                 <li>  Préparer la fabrication de pièces primaires avant mise en forme</li>
+                                                 <li>  Réaliser des débits de pièces primaires</li>
+                                                 <li>  Conformer des éléments primaires</li>
+                                                 <li>  Assembler par pointage (ou petits cordons) un sous-ensemble chaudronnés</li>
+                                                 <li>  Contrôler la conformité d’un sous-ensemble chaudronné</li>
+                                             </ul>
+                                            <strong>CIBLES</strong>
+                                             <ul>
+                                                <li>Technicien et ouvriers ayant des connaissances en soudage</li>
+                                             </ul>
+                                            <strong>SUIVI POST FORMATION :</strong>
+                                            <ul>
+                                            <li>Les services d’IEC ne s’arrêtent pas au moment de la remise du certificat. l'institut met à votre disposition un accompagnement personnalisé continu qui prendra effet à compte de la cloture de la session des formations</li>
+                                            </ul>
+                                            <strong>PRE-REQUISS</strong>
+                                            
+                                            ">Détails</button>
+                            <button type="button" class="btn btn-secondary btn-sm btn-inscrire" data-bs-toggle="modal"
+                                data-bs-target="#inscriptionModal"
+                                data-title="Travaux des métaux en feuille & chaudronnerie construction">S'inscrire</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+
+
+
+
+
+    <!-- code end -->
+
+
+
+    <!-- Footer Start -->
+    <div class="footer-video-wrapper position-relative overflow-hidden text-white">
+        <!-- Vidéo en arrière-plan -->
+        <video class="footer-video position-absolute w-100 h-100 object-fit-cover" autoplay muted loop playsinline>
+            <source src="videos_IEC/videos_footer.mp4" type="video/mp4">
+            Votre navigateur ne supporte pas la vidéo.
+        </video>
+
+        <!-- Contenu réel du footer -->
+        <div class="footer-content position-relative" style="z-index: 1;">
+            <div class="container py-5">
+                <div class="row g-5">
+                    <!-- Colonne 1 -->
+                    <div class="col-md-6 col-lg-6 col-xl-3 d-flex justify-content-end align-items-start">
+                        <img src="img/LOGO_IEC_COVE_011_IEC png.png" alt="Description de l'image" class="img-fluid"
+                            style="color: white;" width="250" height="250">
+                    </div>
+
+                    <!-- Colonne 2 -->
+                    <div class="col-md-6 col-lg-6 col-xl-3">
+                        <div class="footer-item d-flex flex-column">
+                            <h4 class="text-white mb-4">EXPLORER</h4>
+                            <a href="index.html" class="text-white mb-2">Accueil</a>
+                            <a href="Formation.html" class="text-white mb-2">Formations</a>
+                            <a href="nos_cycles.html" class="text-white mb-2">Cycles</a>
+                            <a href="nos-seminaires.html" class="text-white mb-2">Séminaires</a>
+                            <a href="contact.html" class="text-white">Contact</a>
+                        </div>
+                    </div>
+
+                    <!-- Colonne 3 -->
+                    <div class="col-md-6 col-lg-6 col-xl-3">
+                        <div class="footer-item d-flex flex-column">
+                            <h4 class="text-white mb-4">CONTACTS</h4>
+                            <a href="#" class="text-white"><i class="fa fa-map-marker-alt me-2"></i> 53-55
+                                Avenue de
+                                Paris, Tunis</a>
+                            <a href="mailto:contact@internationaleliteconsulting.com" class="text-white"><i
+                                    class="fas fa-envelope me-2"></i>
+                                contact@internationaleliteconsulting.com</a>
+                            <a href="tel:+21655968927" class="text-white"><i class="fas fa-phone me-2"></i> +216
+                                55
+                                968
+                                927</a>
+                            <a href="#" class="text-white"><i class="fas fa-lock me-2"></i> Lundi - Samedi</a>
+                            <a href="#" class="text-white"><i class="fas fa-clock me-2"></i> 08:00 – 20:00</a>
+                        </div>
+                    </div>
+
+                    <!-- Colonne 4 -->
+                    <div class="col-md-6 col-lg-6 col-xl-3">
+                        <div class="footer-item d-flex flex-column align-items-end">
+                            <p class="mb-3">S'INSCRIRE A LA NEWSLETTER</p>
+                            <div class="position-relative w-100" style="max-width: 400px;">
+                                <input class="form-control rounded-pill w-100 py-3 ps-4 pe-5" type="text"
+                                    placeholder="Enter your email">
+                                <button type="button"
+                                    class="btn btn-secondary rounded-pill position-absolute top-0 end-0 py-2 mt-2 me-2">Subscribe</button>
+                            </div>
+                            <div class="mt-4 d-flex justify-content-end w-100" style="max-width: 400px;">
+                                <a class="btn btn-secondary btn-md-square rounded-circle me-3"
+                                    href="https://www.facebook.com/InternationalEliteConsulting/"><i
+                                        class="fab fa-facebook-f text-white"></i></a>
+                                <a class="btn btn-secondary btn-md-square rounded-circle me-3"
+                                    href="https://x.com/iecconsulting"><i class="fab fa-twitter text-white"></i></a>
+                                <a class="btn btn-secondary btn-md-square rounded-circle me-3"
+                                    href="https://www.instagram.com/internationaleliteconsulting/?hl=fr"><i
+                                        class="fab fa-instagram text-white"></i></a>
+                                <a class="btn btn-secondary btn-md-square rounded-circle me-3"
+                                    href="https://www.linkedin.com/company/international-%C3%A9lite-consulting/?originalSubdomain=tn"><i
+                                        class="fab fa-linkedin-in text-white"></i></a>
+                                <a class="btn btn-secondary btn-md-square rounded-circle me-0"
+                                    href="https://www.youtube.com/channel/UCd79H53vNvVFnfIXey6L8IA"><i
+                                        class="fab fa-youtube text-white"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer End -->
+
+    <!-- Copyright Start -->
+    <div class="container-fluid copyright py-4">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-auto text-center">
+                    <span class="text-body">
+                        <a href="#" class="border-bottom text-white">
+                            <i class="fas fa-copyright text-light me-2"></i>
+                            International Elite Consulting
+                        </a>, Tous droits réservés.
+                    </span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <!-- Copyright End -->
+
+
+    <!-- Back to Top -->
+    <a href="#" class="btn btn-secondary btn-lg-square rounded-circle back-to-top"><i class="fa fa-arrow-up"></i></a>
+
+
+    <!-- JavaScript Libraries -->
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.4/jquery.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="lib/wow/wow.min.js"></script>
+    <script src="lib/easing/easing.min.js"></script>
+    <script src="lib/waypoints/waypoints.min.js"></script>
+    <script src="lib/counterup/counterup.min.js"></script>
+    <script src="lib/owlcarousel/owl.carousel.min.js"></script>
+
+
+    <!-- Template Javascript -->
+    <script src="js/main.js"></script>
+
+
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            const filterBtns = document.querySelectorAll('.filter-btn');
+            // Cibler maintenant les .card-wrapper à l'intérieur de .category-section[data-category="all"]
+            const allCardWrappers = document.querySelectorAll('.category-section[data-category="all"] .card-wrapper');
+
+            // Function to filter content
+            function filterContent(category) {
+                allCardWrappers.forEach(cardWrapper => {
+                    const cardCategory = cardWrapper.getAttribute('data-category-item');
+                    if (category === 'all' || cardCategory === category) {
+                        cardWrapper.style.display = 'flex'; // Use flex to maintain card layout
+                        setTimeout(() => {
+                            cardWrapper.style.opacity = '1';
+                        }, 50); // Small delay for fade-in effect
+                    } else {
+                        cardWrapper.style.display = 'none';
+                        cardWrapper.style.opacity = '0';
+                    }
+                });
+            }
+
+            // Initial display: show all content when the page loads
+            filterContent('all');
+
+            // Add event listeners to filter buttons
+            filterBtns.forEach(btn => {
+                btn.addEventListener('click', function () {
+                    // Remove 'active' class from all buttons
+                    filterBtns.forEach(b => b.classList.remove('active'));
+                    // Add 'active' class to the clicked button
+                    this.classList.add('active');
+
+                    const category = this.getAttribute('data-category');
+                    filterContent(category);
+                });
+            });
+        });
+    </script>
+
+
+    <script>
+        document.querySelectorAll('.btn-details').forEach(btn => {
+            btn.addEventListener('click', function () {
+                const titre = this.getAttribute('data-title');
+                let description = this.getAttribute('data-description');
+                document.getElementById('detailsModalLabel').textContent = titre;
+                if (description) {
+                    // Ajout des icônes pour Durée et Date
+                    description = description
+                        .replace(/Durée\s*:/gi, '<i class="fas fa-clock"></i> <strong>Durée :</strong>')
+                        .replace(/Date\s*:/gi, '<i class="fas fa-calendar-alt"></i> <strong>Date :</strong>');
+                    document.getElementById('detailsModalBody').innerHTML = description;
+                } else {
+                    document.getElementById('detailsModalBody').innerHTML = "<p>Contenu détaillé pour <b>" + titre + "</b>.</p>";
+                }
+            });
+        });
+        document.querySelectorAll('.btn-inscrire').forEach(btn => {
+            btn.addEventListener('click', function () {
+                const titre = this.getAttribute('data-title');
+                document.getElementById('inscriptionModalLabel').textContent = "S'inscrire à " + titre;
+            });
+        });
+    </script>
+
+
+    <!-- les icones -->
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            document.querySelectorAll('.btn-details').forEach(btn => {
+                btn.addEventListener('click', function () {
+                    const titre = this.getAttribute('data-title');
+                    const description = this.getAttribute('data-description');
+
+                    const modalTitle = document.getElementById('detailsModalLabel');
+                    modalTitle.textContent = titre;
+
+                    const modalBody = document.getElementById('detailsModalBody');
+                    if (modalBody && description) {
+                        const codeMatch = description.match(/<strong>\s*CODE\s*:?\s*<\/strong>\s*([^<]*)/i);
+                        const dureeMatch = description.match(/<(strong|span)[^>]*>\s*Durée\s*:?\s*<\/\1>\s*([^<]*)/i);
+                        const dateMatch = description.match(/<(strong|span)[^>]*>\s*Date\s*:?\s*<\/\1>\s*([^<]*)/i);
+                        const objectifsMatch = description.match(/<strong>\s*OBJECTIFS\s*<\/strong>(.*?)<ul>(.*?)<\/ul>/is);
+                        const cibleMatch = description.match(/<strong>\s*CIBLE[S]?\s*<\/strong>(.*?)<ul>(.*?)<\/ul>/is);
+                        const suiviMatch = description.match(/<strong>\s*SUIVI POST FORMATION\s*:?\s*<\/strong>(.*?)<ul>(.*?)<\/ul>/is);
+                        const PRE_REQUIS = description.match(/<strong>\s*PRE-REQUIS\s*:?\s*<\/strong>(.*?)<ul>(.*?)<\/ul>/is);
+
+                        const formattedContent = `
+                                                                                            <div class="modal-info-header bg-light p-4 mb-4 rounded">
+                                                                                                <div class="info-item mb-3 d-flex align-items-center">
+                                                                                                    <i class="fas fa-bookmark text-primary me-2"></i>
+                                                                                                    <span><strong>CODE:</strong> ${codeMatch ? codeMatch[1].trim() : ''}</span>
+                                                                                                </div>
+                                                                                                <div class="info-item mb-3 d-flex align-items-center">
+                                                                                                    <i class="fas fa-clock text-primary me-2"></i>
+                                                                                                    <span><strong>Durée:</strong> ${dureeMatch ? dureeMatch[2].trim() : ''}</span>
+                                                                                                </div>
+                                                                                                <div class="info-item d-flex align-items-center">
+                                                                                                    <i class="fas fa-calendar-alt text-primary me-2"></i>
+                                                                                                    <span><strong>Date:</strong> ${dateMatch ? dateMatch[2].trim() : ''}</span>
+                                                                                                </div>
+                                                                                            </div>
+
+                                                                                            <div class="section-block">
+                                                                                                <div class="section-title">
+                                                                                                    <i class="fas fa-bullseye"></i>
+                                                                                                    <h5 class="mb-0">OBJECTIFS</h5>
+                                                                                                </div>
+                                                                                                <ul class="list-unstyled ps-4">
+                                                                                                    ${objectifsMatch ? objectifsMatch[2] : ''}
+                                                                                                </ul>
+                                                                                            </div>
+
+                                                                                            <div class="section-block">
+                                                                                                <div class="section-title">
+                                                                                                    <i class="fas fa-users"></i>
+                                                                                                    <h5 class="mb-0">CIBLE</h5>
+                                                                                                </div>
+                                                                                                <ul class="list-unstyled ps-4">
+                                                                                                    ${cibleMatch ? cibleMatch[2] : ''}
+                                                                                                </ul>
+                                                                                            </div>
+
+                                                                                            <div class="section-block">
+                                                                                                <div class="section-title">
+                                                                                                    <i class="fas fa-graduation-cap"></i>
+                                                                                                    <h5 class="mb-0">SUIVI POST FORMATION</h5>
+                                                                                                </div>
+                                                                                                <ul class="list-unstyled ps-4">
+                                                                                                    ${suiviMatch ? suiviMatch[2] : ''}
+                                                                                                </ul>
+                                                                                            </div>
+
+                                                                                            <div class="section-block">
+                                                                                                <div class="section-title">
+                                                                                                    <i class="fas fa-graduation-cap"></i>
+                                                                                                    <h5 class="mb-0">PRE-REQUIS</h5>
+                                                                                                </div>
+                                                                                                <ul class="list-unstyled ps-4">
+                                                                                                    ${PRE_REQUIS ? PRE_REQUIS[2] : ''}
+                                                                                                </ul>
+                                                                                            </div>
+                                                                                        `;
+
+                        modalBody.innerHTML = formattedContent;
+                    }
+                });
+            });
+        });
+
+    </script>
+
+
+    <script>
+        // Sélectionne tous les boutons "Détails"
+        document.querySelectorAll('.btn-details').forEach(button => {
+            button.addEventListener('click', () => {
+                // Récupère le titre et la description
+                const title = button.getAttribute('data-title');
+                const description = button.getAttribute('data-description');
+
+                // Met à jour le contenu de la modale
+                document.getElementById('detailsModalLabel').innerHTML = title;
+                document.getElementById('detailsModalBody').innerHTML = description;
+            });
+        });
+    </script>
+
+</body>
+
+</html>
